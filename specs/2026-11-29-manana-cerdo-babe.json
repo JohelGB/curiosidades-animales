@@ -1,0 +1,78 @@
+{
+ "slug": "2026-11-29-manana-cerdo-babe",
+ "style": "classic",
+ "animal": "cerdo",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el cerdito de Babe no fue uno, sino 48? Los cerditos crecen tan rápido que usaron 48 cerditas Large White (todas hembras) y un cerdito robot para las tomas lejanas. En total actuaron 970 animales y la película ganó el Óscar a mejores efectos visuales. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #cerdos #babe #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Cerdo real vs Babe: ¿cuántos cerditos hicieron falta? 🎬",
+ "ytTitle": "Cerdo real: Babe fue interpretado por 48 cerditas (Babe, el puerquito valiente) 🎬 #Shorts",
+ "ytText": "¿Sabías que en Babe, el puerquito valiente (1995) actuaron 48 cerditos distintos? Los cerdos crecen tan rápido que cada uno solo servía unas semanas; eran cerditas Large White (todas hembras) y para las tomas lejanas usaron un cerdito robot. En total trabajaron 970 animales, entre ellos 550 ovejas, y la película ganó el Óscar a mejores efectos visuales. Curiosidades y datos de animales del cine.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #cerdos #babe #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<g class='tail' data-cx='395' data-cy='430'><path d='M395 430 q40 -10 35 -40 q-5 -25 -25 -12 q-15 15 10 22' fill='none' stroke='#e58fa0' stroke-width='10' stroke-linecap='round'/></g><ellipse cx='300' cy='440' rx='130' ry='100' fill='#ffc4cf' stroke='#2b2420' stroke-width='6'/><rect x='212' y='490' width='40' height='60' rx='14' fill='#ffc4cf' stroke='#2b2420' stroke-width='6'/><rect x='348' y='490' width='40' height='60' rx='14' fill='#ffc4cf' stroke='#2b2420' stroke-width='6'/><path d='M212 538 h40 M348 538 h40' stroke='#2b2420' stroke-width='6'/><g class='wiggle' data-cx='215' data-cy='190'><path d='M195 215 L180 95 L265 165 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><path d='M205 185 L198 130 L242 165 Z' fill='#f58aa0'/></g><g class='wiggle' data-cx='385' data-cy='190'><path d='M405 215 L420 95 L335 165 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><path d='M395 185 L402 130 L358 165 Z' fill='#f58aa0'/></g><ellipse cx='300' cy='270' rx='140' ry='120' fill='#ffc4cf' stroke='#2b2420' stroke-width='6'/><g class='blink' data-cx='245' data-cy='240'><circle cx='245' cy='240' r='24' fill='#fff' stroke='#2b2420' stroke-width='5'/><circle cx='248' cy='244' r='15' fill='#1d1410'/><circle cx='254' cy='237' r='6' fill='#fff'/></g><g class='blink' data-cx='355' data-cy='240'><circle cx='355' cy='240' r='24' fill='#fff' stroke='#2b2420' stroke-width='5'/><circle cx='352' cy='244' r='15' fill='#1d1410'/><circle cx='358' cy='237' r='6' fill='#fff'/></g><ellipse cx='300' cy='310' rx='55' ry='38' fill='#ff9fb2' stroke='#2b2420' stroke-width='6'/><ellipse cx='282' cy='310' rx='9' ry='14' fill='#b4506a'/><ellipse cx='318' cy='310' rx='9' ry='14' fill='#b4506a'/><path d='M270 358 Q300 378 330 358' fill='none' stroke='#2b2420' stroke-width='5' stroke-linecap='round'/><ellipse cx='200' cy='300' rx='20' ry='11' fill='#ff7f9a' opacity='0.55'/><ellipse cx='400' cy='300' rx='20' ry='11' fill='#ff7f9a' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "El cerdito de Babe <span class='hl'>no era uno</span> 🐷",
+   "narration": "¿Sabías que el cerdito de Babe no era uno, sino cuarenta y ocho?",
+   "anim": "pop",
+   "badge": "48"
+  },
+  {
+   "text": "En la película: <span class='hl'>un cerdito pastor</span>",
+   "sub": "Babe, el puerquito valiente (1995)",
+   "narration": "En la película, un cerdito pastorea ovejas.",
+   "anim": "walk"
+  },
+  {
+   "text": "Los cerdos <span class='hl'>crecen rapidísimo</span>",
+   "narration": "Pero los cerdos crecen tan rápido que cada uno servía pocas semanas.",
+   "anim": "zoom",
+   "prop": "<rect x='60' y='70' width='180' height='170' rx='16' fill='#fff' stroke='#2b2420' stroke-width='6'/><rect x='60' y='70' width='180' height='45' rx='16' fill='#e85d5d' stroke='#2b2420' stroke-width='6'/><path d='M100 55 v30 M200 55 v30' stroke='#2b2420' stroke-width='8' stroke-linecap='round'/><rect x='85' y='130' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='123' y='130' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='161' y='130' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='199' y='130' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='85' y='165' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='123' y='165' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='161' y='165' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='199' y='165' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='85' y='200' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='123' y='200' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='161' y='200' width='26' height='24' rx='4' fill='#ffd3dc'/><rect x='199' y='200' width='26' height='24' rx='4' fill='#ffd3dc'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>48 cerditos</span> en equipos de 6",
+   "narration": "Por eso usaron cuarenta y ocho cerditos, de seis en seis.",
+   "anim": "left",
+   "prop": "<g transform='translate(70 90) scale(0.8)'><ellipse cx='0' cy='10' rx='40' ry='30' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><circle cx='0' cy='-20' r='32' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><path d='M-24 -40 L-30 -66 L-8 -48 Z M24 -40 L30 -66 L8 -48 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><circle cx='-11' cy='-26' r='5' fill='#1d1410'/><circle cx='11' cy='-26' r='5' fill='#1d1410'/><ellipse cx='0' cy='-8' rx='13' ry='9' fill='#ff9fb2' stroke='#2b2420' stroke-width='3'/></g><g transform='translate(150 90) scale(0.8)'><ellipse cx='0' cy='10' rx='40' ry='30' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><circle cx='0' cy='-20' r='32' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><path d='M-24 -40 L-30 -66 L-8 -48 Z M24 -40 L30 -66 L8 -48 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><circle cx='-11' cy='-26' r='5' fill='#1d1410'/><circle cx='11' cy='-26' r='5' fill='#1d1410'/><ellipse cx='0' cy='-8' rx='13' ry='9' fill='#ff9fb2' stroke='#2b2420' stroke-width='3'/></g><g transform='translate(230 90) scale(0.8)'><ellipse cx='0' cy='10' rx='40' ry='30' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><circle cx='0' cy='-20' r='32' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><path d='M-24 -40 L-30 -66 L-8 -48 Z M24 -40 L30 -66 L8 -48 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><circle cx='-11' cy='-26' r='5' fill='#1d1410'/><circle cx='11' cy='-26' r='5' fill='#1d1410'/><ellipse cx='0' cy='-8' rx='13' ry='9' fill='#ff9fb2' stroke='#2b2420' stroke-width='3'/></g><g transform='translate(70 200) scale(0.8)'><ellipse cx='0' cy='10' rx='40' ry='30' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><circle cx='0' cy='-20' r='32' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><path d='M-24 -40 L-30 -66 L-8 -48 Z M24 -40 L30 -66 L8 -48 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><circle cx='-11' cy='-26' r='5' fill='#1d1410'/><circle cx='11' cy='-26' r='5' fill='#1d1410'/><ellipse cx='0' cy='-8' rx='13' ry='9' fill='#ff9fb2' stroke='#2b2420' stroke-width='3'/></g><g transform='translate(150 200) scale(0.8)'><ellipse cx='0' cy='10' rx='40' ry='30' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><circle cx='0' cy='-20' r='32' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><path d='M-24 -40 L-30 -66 L-8 -48 Z M24 -40 L30 -66 L8 -48 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><circle cx='-11' cy='-26' r='5' fill='#1d1410'/><circle cx='11' cy='-26' r='5' fill='#1d1410'/><ellipse cx='0' cy='-8' rx='13' ry='9' fill='#ff9fb2' stroke='#2b2420' stroke-width='3'/></g><g transform='translate(230 200) scale(0.8)'><ellipse cx='0' cy='10' rx='40' ry='30' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><circle cx='0' cy='-20' r='32' fill='#ffc4cf' stroke='#2b2420' stroke-width='5'/><path d='M-24 -40 L-30 -66 L-8 -48 Z M24 -40 L30 -66 L8 -48 Z' fill='#ffb3c1' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><circle cx='-11' cy='-26' r='5' fill='#1d1410'/><circle cx='11' cy='-26' r='5' fill='#1d1410'/><ellipse cx='0' cy='-8' rx='13' ry='9' fill='#ff9fb2' stroke='#2b2420' stroke-width='3'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Todas eran <span class='hl'>hembras</span>!",
+   "narration": "Y todas eran hembras.",
+   "anim": "jump"
+  },
+  {
+   "text": "En tomas lejanas: <span class='hl'>un cerdito robot</span>",
+   "narration": "Para las tomas lejanas usaron un cerdito robot.",
+   "anim": "left",
+   "prop": "<rect x='80' y='90' width='140' height='110' rx='20' fill='#b8c4d0' stroke='#2b2420' stroke-width='6'/><circle cx='120' cy='135' r='14' fill='#5ad1ff' stroke='#2b2420' stroke-width='4'/><circle cx='180' cy='135' r='14' fill='#5ad1ff' stroke='#2b2420' stroke-width='4'/><rect x='120' y='165' width='60' height='16' rx='6' fill='#7a8896'/><path d='M150 90 v-35' stroke='#2b2420' stroke-width='6'/><circle cx='150' cy='50' r='10' fill='#ffd84d' stroke='#2b2420' stroke-width='4'/><g transform='translate(150 245)'><circle r='30' fill='#ffd84d' stroke='#2b2420' stroke-width='6'/><circle r='10' fill='#fff' stroke='#2b2420' stroke-width='4'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>970 animales</span> en el rodaje",
+   "badge": "550 ovejas",
+   "narration": "Actuaron novecientos setenta animales, ¡quinientas cincuenta ovejas!",
+   "anim": "left",
+   "prop": "<g transform='translate(80 90)'><circle cx='-18' cy='0' r='22' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='12' cy='-8' r='24' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='22' cy='14' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='-8' cy='16' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><ellipse cx='-38' cy='4' rx='14' ry='17' fill='#3a3030'/></g><g transform='translate(200 80)'><circle cx='-18' cy='0' r='22' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='12' cy='-8' r='24' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='22' cy='14' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='-8' cy='16' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><ellipse cx='-38' cy='4' rx='14' ry='17' fill='#3a3030'/></g><g transform='translate(140 170)'><circle cx='-18' cy='0' r='22' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='12' cy='-8' r='24' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='22' cy='14' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='-8' cy='16' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><ellipse cx='-38' cy='4' rx='14' ry='17' fill='#3a3030'/></g><g transform='translate(260 180)'><circle cx='-18' cy='0' r='22' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='12' cy='-8' r='24' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='22' cy='14' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='-8' cy='16' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><ellipse cx='-38' cy='4' rx='14' ry='17' fill='#3a3030'/></g><g transform='translate(60 240)'><circle cx='-18' cy='0' r='22' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='12' cy='-8' r='24' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='22' cy='14' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='-8' cy='16' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><ellipse cx='-38' cy='4' rx='14' ry='17' fill='#3a3030'/></g><g transform='translate(200 260)'><circle cx='-18' cy='0' r='22' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='12' cy='-8' r='24' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='22' cy='14' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><circle cx='-8' cy='16' r='20' fill='#fff' stroke='#2b2420' stroke-width='4'/><ellipse cx='-38' cy='4' rx='14' ry='17' fill='#3a3030'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Ganó el <span class='hl'>Óscar</span> a efectos visuales!",
+   "sub": "le ganó a Apolo 13",
+   "narration": "¡Y ganó el Óscar a efectos visuales, por encima de Apolo trece!",
+   "anim": "left",
+   "prop": "<path d='M100 70 h100 v40 q0 70 -50 80 q-50 -10 -50 -80 Z' fill='#ffd84d' stroke='#2b2420' stroke-width='6'/><path d='M100 90 q-45 0 -35 40 q10 25 40 25 M200 90 q45 0 35 40 q-10 25 -40 25' fill='none' stroke='#2b2420' stroke-width='6'/><rect x='138' y='190' width='24' height='40' fill='#ffd84d' stroke='#2b2420' stroke-width='5'/><rect x='100' y='230' width='100' height='30' rx='6' fill='#8a5a2b' stroke='#2b2420' stroke-width='5'/><path d='M150 100 l10 22 24 2 -18 15 6 24 -22 -13 -22 13 6 -24 -18 -15 24 -2 Z' fill='#fff6c2'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span>? 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
