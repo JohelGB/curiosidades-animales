@@ -1,0 +1,81 @@
+{
+ "slug": "2026-11-30-tarde-tiburon-blanco-tiburon",
+ "style": "classic",
+ "animal": "tiburón blanco",
+ "habitat": "ocean",
+ "rate": "+22%",
+ "caption": "🎬 ¿Sabías que el autor de Tiburón se arrepintió de haberlo escrito? El gran tiburón blanco real no caza personas: come focas y peces, y se cree que muchas mordidas son de curiosidad. En 2021 los tiburones mataron a 11 personas en el mundo… y se calcula que los humanos matamos unos 100 millones de tiburones al año. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #tiburon #tiburonblanco #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Tiburón blanco real vs Tiburón: ¿de verdad nos caza? 🎬",
+ "ytTitle": "Tiburón blanco real: el autor de Tiburón se arrepintió (Tiburón, 1975) 🎬 #Shorts",
+ "ytText": "¿Sabías que Peter Benchley, autor de Tiburón, dijo que hoy no podría escribir ese libro? El gran tiburón blanco real no caza personas: come sobre todo focas y peces, y se cree que muchas mordidas son de curiosidad. En 2021 los tiburones mataron a 11 personas en todo el mundo, mientras se calcula que los humanos matamos unos 100 millones de tiburones al año. Curiosidades y datos del tiburón blanco en el cine.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #tiburon #tiburonblanco #tiburon1975 #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<g class='tail' data-cx='130' data-cy='300'><path d='M140 300 L50 190 Q40 182 48 200 L85 300 L52 395 Q44 412 56 404 Z' fill='#7d8fa3' stroke='#2b3a4a' stroke-width='8' stroke-linejoin='round'/></g><path d='M300 205 L345 105 Q352 95 358 108 L380 210 Z' fill='#7d8fa3' stroke='#2b3a4a' stroke-width='8' stroke-linejoin='round'/><path d='M120 300 Q200 195 360 200 Q470 205 530 285 Q540 300 528 312 Q470 380 340 390 Q200 395 120 300 Z' fill='#7d8fa3' stroke='#2b3a4a' stroke-width='8' stroke-linejoin='round'/><path d='M150 318 Q240 330 360 322 Q460 316 527 305 Q470 380 340 390 Q210 393 150 318 Z' fill='#f4f7fa'/><path d='M120 300 Q200 195 360 200 Q470 205 530 285 Q540 300 528 312 Q470 380 340 390 Q200 395 120 300 Z' fill='none' stroke='#2b3a4a' stroke-width='8' stroke-linejoin='round'/><path d='M395 265 Q392 290 398 312 M378 268 Q374 292 380 316 M361 272 Q357 295 363 318' fill='none' stroke='#2b3a4a' stroke-width='5' stroke-linecap='round'/><g class='flap' data-cx='320' data-cy='350'><path d='M335 345 Q300 420 250 455 Q240 462 250 445 Q275 400 290 350 Z' fill='#6c7e92' stroke='#2b3a4a' stroke-width='8' stroke-linejoin='round'/></g><path d='M205 370 L190 405 L230 380 Z' fill='#6c7e92' stroke='#2b3a4a' stroke-width='6' stroke-linejoin='round'/><g class='blink' data-cx='450' data-cy='270'><circle cx='450' cy='270' r='24' fill='#1b2430'/><circle cx='442' cy='262' r='8' fill='#ffffff'/><circle cx='456' cy='279' r='4' fill='#ffffff'/></g><ellipse cx='462' cy='315' rx='18' ry='10' fill='#ff8fa3' opacity='0.7'/><path d='M470 330 Q495 340 515 322' fill='none' stroke='#2b3a4a' stroke-width='6' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "El autor de Tiburón <span class='hl'>¡se arrepintió!</span>",
+   "sub": "Tiburón (1975)",
+   "narration": "¿Sabías que el autor de Tiburón se arrepintió de escribirlo?",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película, <span class='hl'>caza personas</span>",
+   "narration": "En la película, un tiburón blanco caza personas.",
+   "anim": "walk"
+  },
+  {
+   "text": "En la vida real <span class='hl'>come focas y peces</span>",
+   "narration": "Pero en la vida real come focas y peces, no personas.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='170' rx='110' ry='60' fill='#8a7a6a' stroke='#3a2e22' stroke-width='8'/><circle cx='235' cy='140' r='48' fill='#8a7a6a' stroke='#3a2e22' stroke-width='8'/><circle cx='222' cy='130' r='9' fill='#1b1b1b'/><circle cx='255' cy='130' r='9' fill='#1b1b1b'/><circle cx='219' cy='127' r='3' fill='#fff'/><circle cx='252' cy='127' r='3' fill='#fff'/><ellipse cx='245' cy='152' rx='10' ry='7' fill='#3a2e22'/><path d='M45 170 l-35 -30 v60 Z' fill='#8a7a6a' stroke='#3a2e22' stroke-width='7' stroke-linejoin='round'/><path d='M150 222 l-20 45 l45 -30 Z' fill='#8a7a6a' stroke='#3a2e22' stroke-width='6'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Muchas mordidas son <span class='hl'>de curiosidad</span>",
+   "sub": "se cree que muerde para investigar y suele soltar",
+   "narration": "Se cree que muchas mordidas son de curiosidad, y suele soltar.",
+   "anim": "bob",
+   "prop": "<circle cx='150' cy='150' r='95' fill='#ffd447' stroke='#8a5a00' stroke-width='8'/><path d='M115 120 Q115 80 150 80 Q190 80 190 118 Q190 145 155 158 L155 185' fill='none' stroke='#8a5a00' stroke-width='18' stroke-linecap='round'/><circle cx='155' cy='218' r='12' fill='#8a5a00'/>",
+   "propPos": "top"
+  },
+  {
+   "text": "Ellos: 11. <span class='hl'>Nosotros: 100 millones</span>",
+   "sub": "personas muertas en 2021 vs tiburones que matamos al año (estimado)",
+   "narration": "En 2021 mataron a once personas; nosotros, unos cien millones de tiburones al año.",
+   "anim": "left",
+   "prop": "<rect x='140' y='60' width='20' height='190' fill='#8a5a00'/><rect x='90' y='245' width='120' height='22' rx='8' fill='#8a5a00'/><path d='M30 90 L270 130' stroke='#8a5a00' stroke-width='12' stroke-linecap='round'/><path d='M30 90 l-25 70 h50 Z' fill='#ffd447' stroke='#8a5a00' stroke-width='6'/><path d='M270 130 l-25 70 h50 Z' fill='#ffd447' stroke='#8a5a00' stroke-width='6'/><text x='30' y='150' font-size='34' font-weight='900' text-anchor='middle' fill='#a3264a' font-family='Arial'>11</text><text x='270' y='190' font-size='26' font-weight='900' text-anchor='middle' fill='#1d3366' font-family='Arial'>100M</text>",
+   "propPos": "right"
+  },
+  {
+   "text": "Tras la película, <span class='hl'>cazas de trofeo</span>",
+   "sub": "miles salieron a pescar tiburones",
+   "narration": "Tras la película, miles salieron a cazar tiburones como trofeo.",
+   "anim": "shake"
+  },
+  {
+   "text": "«Hoy <span class='hl'>no podría escribirlo</span>»",
+   "sub": "Peter Benchley, autor de Tiburón",
+   "narration": "Su autor, Peter Benchley, dijo: hoy no podría escribirlo.",
+   "anim": "left",
+   "prop": "<rect x='60' y='50' width='180' height='220' rx='10' fill='#3d6fd1' stroke='#1d3366' stroke-width='8'/><rect x='80' y='70' width='140' height='180' rx='6' fill='#f4f7fa'/><path d='M100 110 h100 M100 140 h100 M100 170 h80 M100 200 h90' stroke='#9aa6b5' stroke-width='9' stroke-linecap='round'/><path d='M60 30 L250 280' stroke='#e23b3b' stroke-width='18' stroke-linecap='round' opacity='.9'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Y dedicó su vida a <span class='hl'>protegerlos</span>",
+   "narration": "Y pasó sus últimos años defendiendo a los tiburones.",
+   "anim": "left",
+   "prop": "<path d='M150 260 C40 180 40 80 105 70 C135 66 150 90 150 105 C150 90 165 66 195 70 C260 80 260 180 150 260 Z' fill='#ff6f91' stroke='#a3264a' stroke-width='8' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra película <span class='hl'>revisamos</span>?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "pop",
+   "prop": "<circle cx='150' cy='150' r='95' fill='#ffd447' stroke='#8a5a00' stroke-width='8'/><path d='M115 120 Q115 80 150 80 Q190 80 190 118 Q190 145 155 158 L155 185' fill='none' stroke='#8a5a00' stroke-width='18' stroke-linecap='round'/><circle cx='155' cy='218' r='12' fill='#8a5a00'/>",
+   "propPos": "top"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
