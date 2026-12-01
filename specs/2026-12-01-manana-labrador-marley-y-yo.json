@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-01-manana-labrador-marley-y-yo",
+ "style": "classic",
+ "animal": "labrador",
+ "habitat": "farm",
+ "rate": "+20%",
+ "caption": "🎬 ¿Sabías que Marley no era un perro… sino 22? Para grabar Marley y yo (2008) usaron 22 labradores de distintos tamaños y caracteres. Y lo de comérselo todo tiene base real: cerca de 1 de cada 4 labradores tiene una mutación que les da más hambre y les hace gastar ~25 % menos calorías en reposo (U. de Cambridge). ¿Tu perro también pide comida todo el tiempo? 👇 #curiosidades #animales #labrador #perros #marleyyyo #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Labrador real vs Marley y yo: ¿por qué siempre tiene hambre? 🎬",
+ "ytTitle": "Labrador real: 1 de cada 4 nace con más hambre (Marley y yo) 🎬 #Shorts",
+ "ytText": "¿Sabías que en Marley y yo (2008) a Marley lo hicieron 22 labradores distintos? Y su fama de comérselo todo tiene base científica: según la Universidad de Cambridge, cerca de 1 de cada 4 labradores tiene una mutación en el gen POMC que les da hambre más rápido y les hace gastar alrededor de 25 % menos calorías en reposo. Curiosidades y datos de perros en el cine.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #labrador #perros #marleyyyo #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<g class='tail' data-cx='395' data-cy='440'><path d='M392 450 Q470 440 488 380 Q494 362 478 360 Q462 362 458 380 Q446 420 388 425 Z' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5' stroke-linejoin='round'/></g><ellipse cx='300' cy='465' rx='115' ry='92' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='300' cy='480' rx='56' ry='66' fill='#fbe3a8'/><rect x='236' y='500' width='34' height='72' rx='15' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><rect x='330' y='500' width='34' height='72' rx='15' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='253' cy='570' rx='25' ry='12' fill='#fbe3a8' stroke='#6b4a1f' stroke-width='4'/><ellipse cx='347' cy='570' rx='25' ry='12' fill='#fbe3a8' stroke='#6b4a1f' stroke-width='4'/><ellipse cx='300' cy='265' rx='128' ry='115' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><g class='wiggle' data-cx='190' data-cy='215'><path d='M195 195 Q150 200 145 260 Q142 320 175 330 Q200 330 210 290 Q218 240 205 200 Z' fill='#e0b053' stroke='#6b4a1f' stroke-width='5' stroke-linejoin='round'/></g><g class='wiggle' data-cx='410' data-cy='215'><path d='M405 195 Q450 200 455 260 Q458 320 425 330 Q400 330 390 290 Q382 240 395 200 Z' fill='#e0b053' stroke='#6b4a1f' stroke-width='5' stroke-linejoin='round'/></g><ellipse cx='300' cy='320' rx='70' ry='52' fill='#fbe3a8' stroke='#6b4a1f' stroke-width='4'/><g class='blink' data-cx='252' data-cy='250'><ellipse cx='252' cy='250' rx='23' ry='25' fill='#2b1d16'/><circle cx='261' cy='240' r='9' fill='#fff'/><circle cx='245' cy='260' r='4' fill='#fff'/></g><g class='blink' data-cx='348' data-cy='250'><ellipse cx='348' cy='250' rx='23' ry='25' fill='#2b1d16'/><circle cx='357' cy='240' r='9' fill='#fff'/><circle cx='341' cy='260' r='4' fill='#fff'/></g><path d='M272 292 Q300 280 328 292 Q326 316 300 320 Q274 316 272 292 Z' fill='#3a2418'/><ellipse cx='290' cy='294' rx='6' ry='3' fill='#fff' opacity='.6'/><path d='M300 320 L300 332 M300 332 Q286 346 270 336 M300 332 Q314 346 330 336' stroke='#3a2418' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M288 340 Q300 372 312 340 Z' fill='#ff7b93' stroke='#c94a63' stroke-width='3'/><ellipse cx='222' cy='305' rx='17' ry='10' fill='#ff8fab' opacity='.6'/><ellipse cx='378' cy='305' rx='17' ry='10' fill='#ff8fab' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "Marley no era un perro… <span class='hl'>¡eran 22!</span>",
+   "narration": "¿Sabías que Marley no era un perro… sino veintidós?",
+   "anim": "pop",
+   "sub": "Marley y yo (2008)"
+  },
+  {
+   "text": "Un labrador <span class='hl'>que se come todo</span>",
+   "narration": "En Marley y yo, el labrador más travieso se come todo lo que encuentra.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='230' rx='120' ry='26' fill='#c43b3b' stroke='#6e1a1a' stroke-width='8'/><path d='M40 200 Q150 300 260 200 Z' fill='#e04848' stroke='#6e1a1a' stroke-width='8' stroke-linejoin='round'/><ellipse cx='150' cy='200' rx='110' ry='22' fill='#8a5a2b' stroke='#6e1a1a' stroke-width='6'/><circle cx='120' cy='195' r='10' fill='#b07a3c'/><circle cx='160' cy='190' r='10' fill='#b07a3c'/><circle cx='190' cy='200' r='9' fill='#b07a3c'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>22 labradores</span> en el rodaje",
+   "badge": "22",
+   "sub": "de distintos tamaños y caracteres",
+   "narration": "Para grabarlo usaron veintidós labradores de distintos tamaños y caracteres.",
+   "anim": "left",
+   "prop": "<g transform='translate(60 60) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(150 60) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#e6b85a' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#e6b85a' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(240 60) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#f5d98c' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#f5d98c' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(60 150) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(150 150) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#e6b85a' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#e6b85a' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(240 150) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#f5d98c' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#f5d98c' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(60 240) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#f0c96e' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(150 240) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#e6b85a' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#e6b85a' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g><g transform='translate(240 240) scale(1)'><ellipse cx='0' cy='30' rx='34' ry='24' fill='#f5d98c' stroke='#6b4a1f' stroke-width='5'/><circle cx='0' cy='-10' r='26' fill='#f5d98c' stroke='#6b4a1f' stroke-width='5'/><ellipse cx='-24' cy='-6' rx='9' ry='16' fill='#c9963e'/><ellipse cx='24' cy='-6' rx='9' ry='16' fill='#c9963e'/><circle cx='-9' cy='-14' r='4' fill='#222'/><circle cx='9' cy='-14' r='4' fill='#222'/><ellipse cx='0' cy='-2' rx='6' ry='4' fill='#222'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Uno travieso, <span class='hl'>otro tranquilo</span>",
+   "sub": "Clyde hacía las travesuras; Jonah, las escenas calmadas",
+   "narration": "Clyde hacía las travesuras, y Jonah, las escenas tranquilas.",
+   "anim": "jump",
+   "prop": "<rect x='50' y='110' width='200' height='130' rx='10' fill='#333' stroke='#111' stroke-width='6'/><g transform='rotate(-14 50 110)'><rect x='50' y='70' width='200' height='40' fill='#fff' stroke='#111' stroke-width='6'/><path d='M80 70 l30 40 M140 70 l30 40 M200 70 l30 40' stroke='#111' stroke-width='16'/></g><rect x='70' y='140' width='160' height='12' rx='6' fill='#777'/><rect x='70' y='175' width='120' height='12' rx='6' fill='#777'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Y el hambre? <span class='hl'>¡Es real!</span>",
+   "narration": "Y lo de tener hambre siempre… tiene base científica.",
+   "anim": "shake"
+  },
+  {
+   "text": "<span class='hl'>1 de cada 4</span> labradores",
+   "sub": "tiene una mutación en el gen POMC",
+   "badge": "1 de 4",
+   "narration": "Uno de cada cuatro labradores tiene una mutación que le da más hambre.",
+   "anim": "left",
+   "prop": "<path d='M110 30 Q190 90 110 150 Q30 210 110 270' fill='none' stroke='#4c7dff' stroke-width='14' stroke-linecap='round'/><path d='M190 30 Q110 90 190 150 Q270 210 190 270' fill='none' stroke='#ff5c8a' stroke-width='14' stroke-linecap='round'/><g stroke='#888' stroke-width='8'><line x1='125' y1='55' x2='175' y2='55'/><line x1='140' y1='105' x2='160' y2='105'/><line x1='125' y1='195' x2='175' y2='195'/><line x1='140' y1='245' x2='160' y2='245'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Gastan <span class='hl'>25 % menos</span> calorías",
+   "sub": "en reposo (U. de Cambridge)",
+   "badge": "-25 %",
+   "narration": "Y en reposo gastan cerca de un veinticinco por ciento menos calorías.",
+   "anim": "sleep",
+   "prop": "<path d='M150 40 Q220 120 205 190 Q195 260 150 265 Q100 260 92 195 Q85 140 130 110 Q125 160 150 165 Q175 120 150 40 Z' fill='#ff8a1f' stroke='#a3420a' stroke-width='8' stroke-linejoin='round'/><path d='M150 150 Q185 200 165 240 Q150 255 135 240 Q120 210 150 150 Z' fill='#ffd447'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "No es drama: <span class='hl'>es genética</span>",
+   "sub": "¿Tu perro también pide comida siempre?",
+   "narration": "No es drama, es genética. ¿Tu perro también pide comida siempre?",
+   "anim": "pop",
+   "prop": "<circle cx='150' cy='150' r='95' fill='#ffd447' stroke='#8a5a00' stroke-width='8'/><text x='150' y='190' font-size='130' text-anchor='middle' font-weight='900' fill='#8a5a00'>?</text>",
+   "propPos": "top"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
