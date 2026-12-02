@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-02-tarde-mamut-la-era-de-hielo",
+ "style": "classic",
+ "animal": "mamut lanudo",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que los últimos mamuts seguían vivos cuando ya existían las pirámides de Egipto? El mamut lanudo de La era de hielo es real: medía hasta 3,5 m, tenía pelo de hasta 50 cm y orejas chicas para no perder calor. En el continente se extinguió hace ~10.500 años, pero en la isla Wrangel sobrevivió hasta hace ~4.000 años. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #mamut #prehistoria #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Mamut real vs La era de hielo: ¿vivió con las pirámides? 🎬",
+ "animalSvg": "<ellipse cx='300' cy='550' rx='210' ry='22' fill='rgba(0,0,0,.18)'/>\n<g class='tail' data-cx='105' data-cy='330'><path d='M105 330 q-30 40 -22 80' fill='none' stroke='#2a170a' stroke-width='12' stroke-linecap='round'/><ellipse cx='84' cy='415' rx='14' ry='20' fill='#3d2312'/></g>\n<rect x='150' y='420' width='62' height='125' rx='26' fill='#3d2312' stroke='#2a170a' stroke-width='5'/>\n<rect x='355' y='420' width='62' height='125' rx='26' fill='#3d2312' stroke='#2a170a' stroke-width='5'/>\n<path d='M100 380 Q90 250 220 210 Q330 150 420 200 L470 330 Q470 440 400 470 L140 470 Q95 450 100 380 Z' fill='#6b3f22' stroke='#2a170a' stroke-width='6'/>\n<path d='M125 440 L125 462 L140 500 L155 466 L170 500 L185 466 L200 500 L215 466 L230 500 L245 466 L260 500 L275 466 L290 500 L305 466 L320 500 L335 466 L350 500 L365 466 L380 500 L395 466 L410 500 L425 466 L440 500 L455 466 L470 440 Z' fill='#6b3f22' stroke='#2a170a' stroke-width='5' stroke-linejoin='round'/>\n<path d='M170 260 q20 -12 40 0 M240 230 q20 -12 40 0 M310 215 q20 -12 40 0 M200 330 q20 -12 40 0 M280 300 q20 -12 40 0 M180 400 q20 -12 40 0 M270 380 q20 -12 40 0' fill='none' stroke='#3d2312' stroke-width='5' stroke-linecap='round'/>\n<rect x='200' y='440' width='62' height='105' rx='26' fill='#6b3f22' stroke='#2a170a' stroke-width='5'/>\n<rect x='400' y='440' width='62' height='105' rx='26' fill='#6b3f22' stroke='#2a170a' stroke-width='5'/>\n<ellipse cx='231' cy='540' rx='30' ry='9' fill='#d8c3a0'/><ellipse cx='431' cy='540' rx='30' ry='9' fill='#d8c3a0'/>\n<circle cx='455' cy='175' r='58' fill='#6b3f22' stroke='#2a170a' stroke-width='6'/>\n<ellipse cx='450' cy='255' rx='92' ry='88' fill='#6b3f22' stroke='#2a170a' stroke-width='6'/>\n<path d='M420 128 q12 -22 26 -6 q10 -20 24 0' fill='none' stroke='#3d2312' stroke-width='6' stroke-linecap='round'/>\n<ellipse cx='395' cy='250' rx='20' ry='28' fill='#3d2312' stroke='#2a170a' stroke-width='5'/>\n<g class='wiggle' data-cx='505' data-cy='290'><path d='M500 270 Q545 340 525 420 Q512 480 545 500' fill='none' stroke='#2a170a' stroke-width='50' stroke-linecap='round'/><path d='M500 270 Q545 340 525 420 Q512 480 545 500' fill='none' stroke='#6b3f22' stroke-width='38' stroke-linecap='round'/><path d='M520 350 h22 M512 400 h22 M512 445 h20' stroke='#3d2312' stroke-width='4' stroke-linecap='round'/></g>\n<path d='M478 315 Q470 420 545 430 Q590 425 575 375' fill='none' stroke='#2a170a' stroke-width='24' stroke-linecap='round'/><path d='M478 315 Q470 420 545 430 Q590 425 575 375' fill='none' stroke='#f4ead2' stroke-width='14' stroke-linecap='round'/>\n<g class='blink' data-cx='470' data-cy='232'><circle cx='470' cy='232' r='20' fill='#2a170a'/><circle cx='476' cy='225' r='7' fill='#fff'/><circle cx='465' cy='239' r='3' fill='#fff'/></g>\n<ellipse cx='445' cy='280' rx='18' ry='11' fill='#ffb3c1' opacity='.7'/>",
+ "scenes": [
+  {
+   "text": "Había mamuts cuando ya existían <span class='hl'>las pirámides</span>",
+   "sub": "La era de hielo (2002)",
+   "narration": "Los últimos mamuts seguían vivos cuando ya existían las pirámides de Egipto.",
+   "anim": "pop"
+  },
+  {
+   "text": "El mamut lanudo <span class='hl'>real</span>",
+   "badge": "3–3,5 m",
+   "sub": "de alto al hombro, hasta 6 toneladas",
+   "narration": "El de La era de hielo es real: medía hasta tres metros y medio, como un elefante.",
+   "anim": "bob"
+  },
+  {
+   "text": "Pelo de hasta <span class='hl'>50 cm</span>",
+   "badge": "50 cm",
+   "sub": "dos capas de pelo contra el frío",
+   "narration": "Su pelo de afuera medía hasta medio metro.",
+   "anim": "shake"
+  },
+  {
+   "text": "Orejas chicas y <span class='hl'>cola corta</span>",
+   "sub": "así perdía menos calor",
+   "narration": "Sus orejas pequeñas y su cola corta le ayudaban a no perder calor.",
+   "anim": "zoom"
+  },
+  {
+   "text": "En el continente se extinguió hace <span class='hl'>10.500 años</span>",
+   "narration": "En el continente desapareció hace diez mil quinientos años.",
+   "anim": "walkback"
+  },
+  {
+   "text": "Pero en la isla <span class='hl'>Wrangel</span>…",
+   "badge": "hace 4.000 años",
+   "sub": "isla del Ártico, al norte de Siberia",
+   "narration": "Pero en una isla del Ártico sobrevivió hasta hace cuatro mil años.",
+   "anim": "hover"
+  },
+  {
+   "text": "¡La Gran Pirámide <span class='hl'>ya estaba construida</span>!",
+   "sub": "tiene unos 4.500 años",
+   "narration": "¡Para entonces la Gran Pirámide de Guiza ya estaba construida!",
+   "anim": "jump",
+   "prop": "<path d='M20 270 L150 60 L280 270 Z' fill='#f2c66d' stroke='#8a5a00' stroke-width='8' stroke-linejoin='round'/><path d='M150 60 L190 270 L280 270 Z' fill='#d9a441'/><path d='M60 210 h180 M95 150 h110' stroke='#8a5a00' stroke-width='5'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra película <span class='hl'>revisamos</span>?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "pop"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
