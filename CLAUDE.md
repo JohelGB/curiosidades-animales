@@ -35,7 +35,7 @@ Se publica en TikTok con Buffer usando el enlace `raw.githubusercontent.com` del
    texto, ningún texto se sale. Corrige y repite.
 7. `python3 engine/build.py specs/<slug>.json` → `videos/<slug>.mp4` (30–45 s; si pasa de 45 s, acorta narraciones y repite).
 8. Agrega una línea a `publicados.md`, luego `git add specs videos publicados.md && git commit && git push origin main`.
-9. Publica con Buffer `create_post` en **los dos canales** (dos llamadas), ambos con `schedulingType: "automatic"`, `mode: "shareNow"`
+9. Publica con Buffer `create_post` en **los dos canales** (dos llamadas; **en la franja `tarde`, YouTube lleva el clip corto: ver "Clips cortos para YouTube"**), ambos con `schedulingType: "automatic"`, `mode: "shareNow"`
    y `assets: [{video:{url:<URL raw>, metadata:{title, thumbnailOffset:1500}}}]`:
    - **TikTok** (`6ae8ff41e29c69a1713efa8f`): `text` = `caption` del spec; `metadata: {tiktok: {title, isAiGenerated: true}}`.
    - **YouTube Shorts** (`6ae91564e29c69a171401081`): `text` = 2–3 frases que resuman la curiosidad + línea "Síguenos para más
@@ -43,6 +43,32 @@ Se publica en TikTok con Buffer usando el enlace `raw.githubusercontent.com` del
      categoryId: "15", privacy: "public", madeForKids: false, isAiGenerated: true, notifySubscribers: true}}`.
 10. Espera ~1–2 min y verifica con `get_post` que ambos queden `sent`; anota los dos `externalLink` en la línea de `publicados.md`
     (commit + push). Si uno queda en `error`, reporta el mensaje; no reintentes más de una vez. Que falle uno no impide el otro.
+
+## 🎞️ Clips cortos para YouTube en la franja TARDE (pedido de Johel, desde el 2 dic 2026)
+YouTube (vía Buffer) acepta ~3 subidas por cada 24 h; más da el error "daily posting limit". Por eso, **en la franja `tarde`**
+el video completo se publica **solo en TikTok** y en YouTube Shorts va un **clip corto con videos reales de uso libre**
+(Wikimedia Commons, licencias CC). Mañana y mediodía siguen igual (TikTok + YouTube). **Nunca uses clips de otros canales
+ni videos sin licencia libre** (derechos de autor: strikes y contenido reutilizado).
+Pasos (después de publicar el video de la tarde en TikTok):
+1. Especie = la del video de la tarde; dato = el más fuerte ya verificado en ese video (no inventes datos nuevos).
+2. Si no existe `media/<carpeta>/creditos.json`, agrega a `media/pedidos.txt` la línea
+   `<carpeta>|<nombre científico>|4|5|<búsqueda en inglés para videos>` (ej. `pez-payaso|Amphiprion ocellaris|4|5|clownfish anemone`),
+   commit + push (dispara la acción "Descargar fotos y videos reales"). Espera con
+   `gh api repos/JohelGB/curiosidades-animales/actions/runs?per_page=1` hasta `completed` (máx. ~12 min), `git pull` y mira
+   `media/<carpeta>/hoja.jpg` con Read. Usa solo tomas donde se vea bien la especie real (nada del personaje de la película).
+3. Spec `specs/clips/<AAAA-MM-DD>-clip-<animal>.json` para `engine/build_real.py` (modelo: `specs/clips/2026-12-02-clip-pez-payaso.json`):
+   `"style":"real"`, `"rate":"+15%"`, `"credit"` con los autores de `creditos.json` + "Wikimedia Commons (CC BY-SA)".
+   4–6 escenas, **12–20 s**, empieza con un clip `.mp4` (movimiento en el primer segundo); gancho en la 1.ª frase y `text` ≤ 5 palabras
+   sin emojis; una sola idea; **sin escena CTA**; la última narración termina en algo que empalma con el inicio ("Así que…") para que se vea en bucle.
+4. `--frames` → revisa `work/<slug>/sheet.jpg`; luego construye, `git add specs/clips videos media` + commit + push.
+5. Buffer YouTube (`6ae91564e29c69a171401081`), igual que el paso 9 pero con el clip: `text` = 2–3 frases con el dato +
+   "Síguenos para más curiosidades animales." + línea "Videos y fotos: <autores>, Wikimedia Commons (<licencias>)." + hashtags con `#Shorts`;
+   título ≤ 100 caracteres con el nombre del animal + emoji + `#Shorts`.
+6. En `publicados.md`, en la columna YouTube de la línea de la tarde escribe `clip: <externalLink>`.
+7. Respaldo: si la acción falla o no hay tomas útiles, publica en YouTube el video completo de la tarde como antes.
+**Pendiente 2026-12-02 tarde**: el clip del pez payaso ya está hecho (`videos/2026-12-02-clip-pez-payaso.mp4`, aprobado por Johel);
+ese día publícalo en YouTube en vez de hacer uno nuevo (título "Si la mamá del pez payaso muere, el papá se vuelve mamá 🐠 #Shorts";
+créditos: Nick Hobgood, Amada44 y Diego Delso, Wikimedia Commons, CC BY-SA 3.0 / 4.0) y luego borra este párrafo.
 
 ## Objetivo: crecer en seguidores y vistas (curioso + educativo)
 Cada video debe enganchar en 1–2 segundos y dejar algo aprendido. Al elegir tema y escribir el spec:
