@@ -238,7 +238,7 @@ Muestra aprobada por Johel: `specs/_muestra-cancion-pulpo.json` (úsala de model
 ## publicados.md
 Una línea por video: `| fecha | franja | animal | tema | link TikTok | link YouTube |`.
 
-## Formato del spec REAL (engine/build_real.py) — EN PAUSA desde el 27 nov 2026 (Johel volvió a los dibujos); no usar
+## Formato del spec REAL (engine/build_real.py) — EN PAUSA para los videos principales desde el 27 nov 2026 (Johel volvió a los dibujos); SÍ se usa para los clips de YouTube de la tarde
 ```json
 {"slug":"2026-11-23-manana-guepardo-vs-perezoso","style":"real","rate":"+12%","animal":"guepardo","animal2":"perezoso",
  "caption":"…","title":"…","ytTitle":"…",
