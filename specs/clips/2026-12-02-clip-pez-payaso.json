@@ -1,0 +1,9 @@
+{"slug":"2026-12-02-clip-pez-payaso","style":"real","rate":"+15%","animal":"pez payaso",
+ "credit":"Videos y fotos: Nick Hobgood, Amada44, Diego Delso · Wikimedia Commons (CC BY-SA)",
+ "scenes":[
+  {"media":"media/pez-payaso/v02.mp4","start":0,"text":"¿Y si la mamá muere?","narration":"Si la mamá de este pez muere…"},
+  {"media":"media/pez-payaso/f03.jpg","move":"in","badge":"papá ➜ mamá","narration":"el papá se convierte en mamá."},
+  {"media":"media/pez-payaso/v05.mp4","start":1,"narration":"Todos los peces payaso nacen machos, y en cada anémona manda la hembra más grande."},
+  {"media":"media/pez-payaso/f01.jpg","move":"left","narration":"Si ella muere, el macho cambia de sexo para siempre…"},
+  {"media":"media/pez-payaso/v03.mp4","start":0,"narration":"y el joven más grande se vuelve el nuevo papá. Así que…"}
+ ]}
