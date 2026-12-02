@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-02-manana-guacamayo-spix-rio",
+ "style": "classic",
+ "animal": "guacamayo de Spix",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el guacamayo azul de Rio existe de verdad? Es el guacamayo de Spix: el último libre desapareció en 2000 y en 2019 lo declararon extinto en la naturaleza. En 2022 soltaron 20 en Bahía (Brasil) y ya nacieron pollitos en libertad. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #guacamayo #aves #rio #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Guacamayo de Spix real vs Rio: ¿se extinguió? 🎬",
+ "ytTitle": "Guacamayo de Spix real: extinto en la naturaleza y volvió a volar (Rio) 🦜 #Shorts",
+ "ytText": "¿Sabías que el guacamayo azul de la película Rio existe de verdad? El último guacamayo de Spix silvestre desapareció en 2000 y en 2019 la especie fue declarada extinta en la naturaleza. En 2022 soltaron 20 guacamayos de Spix en Bahía (Brasil) y en 2023 nacieron pollitos en libertad por primera vez en una generación. Curiosidades y datos del guacamayo de Spix en el cine.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #guacamayo #guacamayodespix #aves #rio #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<ellipse cx='300' cy='560' rx='150' ry='18' fill='rgba(0,0,0,.18)'/>\n<rect x='110' y='455' width='380' height='26' rx='13' fill='#8a5a2b' stroke='#5a3612' stroke-width='5'/>\n<path d='M450 468 q30 -30 60 -25 q-20 25 -60 25 Z' fill='#7cc243' stroke='#3e7a1c' stroke-width='4'/>\n<g class='tail' data-cx='250' data-cy='400'><path d='M255 380 L150 560 L190 570 L285 410 Z' fill='#1f4fa8' stroke='#12306a' stroke-width='5' stroke-linejoin='round'/><path d='M270 395 L200 575 L235 575 L295 420 Z' fill='#2a63c4' stroke='#12306a' stroke-width='5' stroke-linejoin='round'/></g>\n<ellipse cx='300' cy='340' rx='95' ry='130' fill='#2f6fd6' stroke='#12306a' stroke-width='6' transform='rotate(18 300 340)'/>\n<ellipse cx='325' cy='360' rx='52' ry='90' fill='#4a86e8' opacity='.8' transform='rotate(18 325 360)'/>\n<g class='flap' data-cx='290' data-cy='280'><path d='M285 270 Q190 300 215 440 Q250 430 290 400 Q330 340 285 270 Z' fill='#1e56b8' stroke='#12306a' stroke-width='6' stroke-linejoin='round'/><path d='M230 420 q20 -10 40 -30 M240 380 q20 -10 35 -30 M255 340 q15 -10 25 -25' fill='none' stroke='#12306a' stroke-width='4' stroke-linecap='round'/></g>\n<path d='M280 450 v28 M310 445 v32' stroke='#4a4a55' stroke-width='12' stroke-linecap='round'/>\n<circle cx='355' cy='190' r='92' fill='#8fb1d9' stroke='#12306a' stroke-width='6'/>\n<path d='M290 140 q30 -30 75 -38 q-20 25 -15 40 Z' fill='#a9c3e3'/>\n<ellipse cx='392' cy='185' rx='42' ry='38' fill='#3b3f4a'/>\n<g class='blink' data-cx='392' data-cy='183'><circle cx='392' cy='183' r='26' fill='#fff'/><circle cx='395' cy='184' r='17' fill='#f2c94c'/><circle cx='396' cy='185' r='10' fill='#1b1b1b'/><circle cx='400' cy='179' r='4.5' fill='#fff'/></g>\n<path d='M425 205 Q480 200 485 250 Q486 285 462 300 Q470 260 440 245 Z' fill='#26272e' stroke='#111' stroke-width='5' stroke-linejoin='round'/>\n<path d='M425 245 Q448 250 455 272 Q435 270 420 258 Z' fill='#3b3d45' stroke='#111' stroke-width='4'/>\n<ellipse cx='365' cy='238' rx='18' ry='11' fill='#ffb3c1' opacity='.7'/>",
+ "scenes": [
+  {
+   "text": "El guacamayo de Rio… <span class='hl'>existe de verdad</span>",
+   "sub": "Rio (2011)",
+   "narration": "¿Sabías que el guacamayo azul de Rio existe… y desapareció de la naturaleza?",
+   "anim": "pop"
+  },
+  {
+   "text": "2000: desaparece <span class='hl'>el último libre</span>",
+   "badge": "2000",
+   "sub": "era un macho, en Bahía (Brasil)",
+   "narration": "En dos mil desapareció el último guacamayo de Spix libre: un macho.",
+   "anim": "tiny",
+   "prop": "<circle cx='150' cy='150' r='110' fill='#fff' stroke='#e23b3b' stroke-width='14'/><text x='150' y='185' font-size='110' text-anchor='middle'>❓</text>",
+   "propPos": "right"
+  },
+  {
+   "text": "Le soltaron <span class='hl'>una novia</span>… y desapareció",
+   "sub": "1995: una hembra criada en cautiverio",
+   "narration": "En el noventa y cinco le soltaron una novia… y también desapareció.",
+   "anim": "left",
+   "prop": "<path d='M150 260 C40 180 40 80 100 70 C130 65 150 90 150 110 C150 90 170 65 200 70 C260 80 260 180 150 260 Z' fill='#ff8fa3' stroke='#c2405c' stroke-width='8'/><path d='M150 110 L130 160 L165 190 L140 250' fill='none' stroke='#fff' stroke-width='10' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>Extinto</span> en la naturaleza",
+   "badge": "2019",
+   "sub": "solo quedaban en cautiverio",
+   "narration": "En dos mil diecinueve lo declararon extinto en la naturaleza.",
+   "anim": "sleep"
+  },
+  {
+   "text": "Como en la película: <span class='hl'>uno vivía en EE. UU.</span>",
+   "sub": "Presley, devuelto a Brasil en 2002",
+   "narration": "Y como en la película, uno vivía en Estados Unidos: Presley.",
+   "anim": "fly"
+  },
+  {
+   "text": "2022: <span class='hl'>¡vuelven a volar libres!</span>",
+   "badge": "20 guacamayos",
+   "sub": "en Bahía, Brasil",
+   "narration": "En dos mil veintidós soltaron veinte en Brasil.",
+   "anim": "fly"
+  },
+  {
+   "text": "<span class='hl'>Pollitos</span> nacidos en libertad",
+   "sub": "primera vez en una generación",
+   "narration": "¡Y en dos mil veintitrés nacieron pollitos en libertad!",
+   "anim": "jump",
+   "prop": "<ellipse cx='150' cy='230' rx='120' ry='40' fill='#8a5a2b' stroke='#5a3612' stroke-width='8'/><path d='M40 225 q110 -50 220 0' fill='none' stroke='#5a3612' stroke-width='6'/><ellipse cx='110' cy='195' rx='34' ry='40' fill='#f6efe0' stroke='#b5a57f' stroke-width='5'/><circle cx='185' cy='170' r='40' fill='#8fb1d9' stroke='#12306a' stroke-width='5'/><circle cx='198' cy='162' r='8' fill='#1b1b1b'/><path d='M222 170 q18 4 14 22 q-10 -6 -18 -8 Z' fill='#26272e'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra película <span class='hl'>revisamos</span>?",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "pop",
+   "prop": "<circle cx='150' cy='150' r='95' fill='#ffd447' stroke='#8a5a00' stroke-width='8'/><path d='M115 120 Q115 80 150 80 Q190 80 190 118 Q190 145 155 158 L155 185' fill='none' stroke='#8a5a00' stroke-width='18' stroke-linecap='round'/><circle cx='155' cy='218' r='12' fill='#8a5a00'/>",
+   "propPos": "top"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
