@@ -26,3 +26,4 @@ musarana-etrusca|Suncus etruscus|8|0
 milpies-gigante|Archispirostreptus gigas|8|0
 arthropleura|Arthropleura|8|0
 pez-payaso|Amphiprion ocellaris|4|5|clownfish anemone
+perezoso-tres-dedos|Bradypus variegatus|4|5|three-toed sloth
