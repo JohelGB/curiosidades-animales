@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-04-tarde-delfin-flipper",
+ "style": "classic",
+ "animal": "delfín nariz de botella",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que los delfines tienen nombre propio? En la vida real cada delfín nariz de botella crea su propio silbido de firma y los demás lo imitan para llamarlo. En 2013, científicos le pusieron a delfines salvajes su propio silbido y respondieron. ¡Y recuerdan el silbido de un amigo después de 20 años sin verlo! ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #delfin #animalesmarinos #flipper #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Delfín real vs Flipper: ¿tienen nombre propio? 🎬",
+ "ytTitle": "Delfín real: ¡tiene nombre propio! (Flipper) 🎬 #Shorts",
+ "animalSvg": "<g class='tail' data-cx='150' data-cy='330'><path d='M165 322 Q120 330 85 326 Q60 306 25 304 Q50 330 28 360 Q62 356 85 342 Q120 342 165 350 Z' fill='#7d8fa3' stroke='#2b2d42' stroke-width='6' stroke-linejoin='round'/></g><path d='M150 320 Q220 220 360 230 Q425 228 455 250 Q475 272 505 282 Q535 286 565 292 Q572 302 560 310 Q520 318 480 322 Q420 380 320 385 Q220 385 150 345 Z' fill='#8fa2b6' stroke='#2b2d42' stroke-width='6' stroke-linejoin='round'/><path d='M190 345 Q260 380 330 378 Q420 372 470 322 Q520 316 556 308 Q520 330 470 335 Q410 395 320 392 Q240 390 190 345 Z' fill='#e6eef4'/><path d='M330 234 Q320 190 280 162 Q345 175 370 232 Z' fill='#7d8fa3' stroke='#2b2d42' stroke-width='6' stroke-linejoin='round'/><g class='flap' data-cx='360' data-cy='355'><path d='M370 350 Q350 400 320 425 Q365 410 395 360 Z' fill='#7d8fa3' stroke='#2b2d42' stroke-width='5' stroke-linejoin='round'/></g><path d='M482 304 Q520 312 558 304' fill='none' stroke='#2b2d42' stroke-width='4' stroke-linecap='round'/><ellipse cx='395' cy='238' rx='9' ry='5' fill='#2b2d42'/><g class='blink' data-cx='452' data-cy='282'><circle cx='452' cy='282' r='15' fill='#fff' stroke='#2b2d42' stroke-width='3'/><circle cx='455' cy='283' r='10' fill='#1c1c24'/><circle cx='459' cy='278' r='4' fill='#fff'/></g><ellipse cx='470' cy='312' rx='12' ry='6' fill='#f4a3a8' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "¿Los delfines tienen <span class='hl'>nombre propio</span>?",
+   "narration": "¿Sabías que los delfines tienen su propio nombre?",
+   "anim": "pop"
+  },
+  {
+   "text": "En <span class='hl'>Flipper</span> un delfín parecía entenderlo todo",
+   "sub": "Flipper (1963)",
+   "narration": "En Flipper, un delfín nariz de botella parecía entender todo.",
+   "anim": "jump"
+  },
+  {
+   "text": "Cada uno crea su <span class='hl'>silbido de firma</span>",
+   "narration": "En la vida real, cada delfín crea su propio silbido en sus primeros meses.",
+   "anim": "left",
+   "propPos": "right",
+   "prop": "<g fill='none' stroke='#ffe066' stroke-width='14' stroke-linecap='round'><path d='M60 150 Q90 60 120 150 T180 150 T240 150'/><path d='M80 220 Q110 190 140 220 T200 220'/></g><circle cx='255' cy='150' r='14' fill='#ffe066'/>"
+  },
+  {
+   "text": "Los demás lo <span class='hl'>imitan para llamarlo</span>",
+   "narration": "Y los demás lo imitan para llamarlo, como cuando dices el nombre de un amigo.",
+   "anim": "bob"
+  },
+  {
+   "text": "Prueba en <span class='hl'>Escocia</span>: ¡respondieron!",
+   "badge": "2013",
+   "sub": "Universidad de St Andrews",
+   "narration": "En dos mil trece, a delfines salvajes de Escocia les pusieron su propio silbido, y respondieron.",
+   "anim": "left",
+   "propPos": "right",
+   "prop": "<rect x='70' y='110' width='70' height='80' rx='10' fill='#ffd166' stroke='#2b2d42' stroke-width='7'/><path d='M140 110 L210 60 L210 240 L140 190 Z' fill='#ffd166' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/><g fill='none' stroke='#ffffff' stroke-width='9' stroke-linecap='round'><path d='M235 120 Q255 150 235 180'/><path d='M258 100 Q290 150 258 200'/></g>"
+  },
+  {
+   "text": "Recuerdan a un amigo <span class='hl'>20 años</span> después",
+   "badge": "20 años",
+   "narration": "Y lo más increíble: reconocen el silbido de un compañero después de veinte años sin oírlo.",
+   "anim": "zoom"
+  },
+  {
+   "text": "La memoria social más larga fuera de los <span class='hl'>humanos</span>",
+   "narration": "Es la memoria social más larga conocida en un animal que no es humano. ¿Qué otra película revisamos?",
+   "anim": "hover"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
