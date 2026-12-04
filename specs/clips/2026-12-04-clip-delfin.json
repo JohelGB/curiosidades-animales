@@ -1,0 +1,8 @@
+{"slug":"2026-12-04-clip-delfin","style":"real","rate":"+15%","animal":"delfín nariz de botella",
+ "credit":"Videos y fotos: Adam Fish, NASA, Charles J. Sharp, Giles Laurent · Wikimedia Commons (CC BY / CC BY-SA / dominio público)",
+ "scenes":[
+  {"media":"media/delfin-nariz-botella/v01.mp4","start":0,"text":"Los delfines tienen nombre","narration":"Cada delfín nariz de botella tiene su propio nombre…"},
+  {"media":"media/delfin-nariz-botella/f02.jpg","move":"in","badge":"silbido de firma","narration":"¡un silbido único que inventa en sus primeros meses de vida!"},
+  {"media":"media/delfin-nariz-botella/f04.jpg","move":"left","narration":"Los demás lo imitan para llamarlo, como tú cuando dices el nombre de un amigo."},
+  {"media":"media/delfin-nariz-botella/f01.jpg","move":"right","badge":"20 años","narration":"Y lo reconocen hasta veinte años después. Así que…"}
+ ]}
