@@ -1,0 +1,9 @@
+{"slug":"2026-12-03-clip-perezoso","style":"real","rate":"+15%","animal":"perezoso",
+ "credit":"Videos y fotos: Peter Chen, Gail's Pictures, Stefan Laube, Christian Mehlführer, Charles J. Sharp · Wikimedia Commons (CC BY / CC BY-SA)",
+ "scenes":[
+  {"media":"media/perezoso-c/v01.mp4","start":0,"text":"Baja una vez por semana","narration":"Este animal baja de su árbol solo una vez por semana…"},
+  {"media":"media/perezoso-tres-dedos/f01.jpg","move":"in","badge":"1 vez por semana","narration":"¡y es solo para hacer popó!"},
+  {"media":"media/perezoso-tres-dedos/f02.jpg","move":"left","narration":"Come hojas que le dan muy poca energía, y digerirlas le toma días."},
+  {"media":"media/perezoso-c/v02.mp4","start":0,"badge":"37 m al día","narration":"Por eso avanza apenas unos treinta y siete metros al día."},
+  {"media":"media/perezoso-tres-dedos/f04.jpg","move":"right","narration":"Pasa casi toda su vida arriba, en los árboles. Así que…"}
+ ]}
