@@ -28,3 +28,4 @@ arthropleura|Arthropleura|8|0
 pez-payaso|Amphiprion ocellaris|4|5|clownfish anemone
 perezoso-tres-dedos|Bradypus variegatus|4|5|three-toed sloth
 perezoso-b|Bradypus variegatus|2|5|Bradypus sloth
+perezoso-c|Bradypus|1|6|sloth
