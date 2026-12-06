@@ -1,0 +1,76 @@
+{
+ "slug": "2026-12-05-tarde-cirujano-azul-dory",
+ "style": "classic",
+ "animal": "cirujano azul",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que, en la vida real, Dory de bebé no sería azul sino amarilla? Las crías del cirujano azul son amarillo brillante y se vuelven azules al crecer. Además tiene una espina filosa como bisturí a cada lado de la cola (por eso se llama pez cirujano) y, si un depredador lo ve, se acuesta de lado y se hace el muerto. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #cirujanoazul #animalesmarinos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Cirujano azul real vs Buscando a Dory: ¿de bebé era amarillo? 🎬",
+ "animalSvg": "<defs><clipPath id='tb'><path d='M130 300 Q150 175 310 165 Q450 160 505 265 Q520 300 505 335 Q450 440 310 435 Q150 425 130 300 Z'/></clipPath></defs><g class='tail' data-cx='135' data-cy='300'><path d='M140 300 Q95 215 55 195 Q75 300 55 405 Q95 385 140 300 Z' fill='#ffd21f' stroke='#1b2a4a' stroke-width='6' stroke-linejoin='round'/><path d='M58 200 Q100 225 132 290' fill='none' stroke='#111' stroke-width='9' stroke-linecap='round'/><path d='M58 400 Q100 375 132 310' fill='none' stroke='#111' stroke-width='9' stroke-linecap='round'/></g><path d='M180 195 Q300 120 450 200 L420 215 Q300 160 200 215 Z' fill='#1f4fd1' stroke='#111' stroke-width='6' stroke-linejoin='round'/><path d='M185 405 Q300 470 430 400 L410 385 Q300 430 205 388 Z' fill='#1f4fd1' stroke='#111' stroke-width='6' stroke-linejoin='round'/><path d='M130 300 Q150 175 310 165 Q450 160 505 265 Q520 300 505 335 Q450 440 310 435 Q150 425 130 300 Z' fill='#2f6bff'/><g clip-path='url(#tb)'><path d='M140 270 Q150 205 260 200 Q380 195 430 250 Q440 275 420 285 Q370 240 280 245 Q215 250 210 300 Q215 345 280 355 Q350 362 400 340 Q420 360 395 380 Q300 420 210 395 Q140 370 140 330 Z' fill='#0d1430'/><path d='M130 270 L175 285 L175 315 L130 330 Z' fill='#ffd21f'/></g><path d='M152 293 L178 300 L152 307 Z' fill='#f4f1e6' stroke='#111' stroke-width='3'/><path d='M130 300 Q150 175 310 165 Q450 160 505 265 Q520 300 505 335 Q450 440 310 435 Q150 425 130 300 Z' fill='none' stroke='#111' stroke-width='6' stroke-linejoin='round'/><g class='flap' data-cx='405' data-cy='315'><path d='M405 315 Q360 330 362 372 Q392 370 412 340 Z' fill='#ffd21f' stroke='#111' stroke-width='5' stroke-linejoin='round'/></g><path d='M500 322 Q510 330 516 318' fill='none' stroke='#111' stroke-width='5' stroke-linecap='round'/><g class='blink' data-cx='462' data-cy='270'><circle cx='462' cy='270' r='21' fill='#fff' stroke='#111' stroke-width='5'/><circle cx='466' cy='272' r='13' fill='#111'/><circle cx='470' cy='266' r='4.5' fill='#fff'/></g><ellipse cx='478' cy='308' rx='11' ry='7' fill='#ff5a8a' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "De bebé… <span class='hl'>¡era amarilla!</span> 🐟",
+   "narration": "¿Sabías que Dory, de bebé, en la vida real sería amarilla?",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película: <span class='hl'>bebé azul</span>",
+   "sub": "Buscando a Dory (2016)",
+   "narration": "En Buscando a Dory, la pequeña Dory es azul.",
+   "anim": "left",
+   "prop": "<rect x='55' y='120' width='190' height='130' rx='12' fill='#222' stroke='#000' stroke-width='6'/><g transform='rotate(-14 55 120)'><rect x='55' y='75' width='190' height='42' rx='6' fill='#fff' stroke='#000' stroke-width='6'/><path d='M85 77 L110 115 M135 77 L160 115 M185 77 L210 115' stroke='#000' stroke-width='14'/></g><path d='M80 165 H220 M80 200 H190' stroke='#fff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Las crías reales: <span class='hl'>amarillas</span>",
+   "sub": "con manchas azules junto a los ojos",
+   "narration": "Pero las crías del cirujano azul real son amarillo brillante…",
+   "anim": "left",
+   "prop": "<g transform='translate(165 150) scale(2.0)'><path d='M-55 0 Q-40 -40 10 -40 Q50 -38 62 0 Q50 38 10 40 Q-40 40 -55 0 Z' fill='#ffe11a' stroke='#6b5300' stroke-width='5'/><path d='M-52 0 L-80 -26 L-80 26 Z' fill='#ffe11a' stroke='#6b5300' stroke-width='5' stroke-linejoin='round'/><circle cx='38' cy='-8' r='8' fill='#fff' stroke='#6b5300' stroke-width='3'/><circle cx='40' cy='-8' r='5' fill='#111'/><path d='M22 -22 Q30 -28 40 -24' fill='none' stroke='#2f6bff' stroke-width='5' stroke-linecap='round'/><path d='M24 8 Q34 12 44 6' fill='none' stroke='#2f6bff' stroke-width='5' stroke-linecap='round'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Se vuelven <span class='hl'>azules al crecer</span>",
+   "narration": "y se vuelven azules al crecer.",
+   "anim": "bob"
+  },
+  {
+   "text": "¡Un <span class='hl'>bisturí</span> en la cola!",
+   "sub": "una espina filosa a cada lado",
+   "narration": "Y a cada lado de la cola tiene una espina filosa, como un bisturí.",
+   "anim": "left",
+   "prop": "<path d='M30 150 Q160 70 290 150 Q160 230 30 150 Z' fill='#e9eef5' stroke='#333' stroke-width='8'/><path d='M70 150 Q160 120 260 150' fill='none' stroke='#b8c2cf' stroke-width='7' stroke-linecap='round'/><path d='M30 150 Q20 150 15 165 L45 175 Z' fill='#ffd21f' stroke='#333' stroke-width='5'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Por eso: <span class='hl'>pez cirujano</span>",
+   "narration": "Por eso se llama pez cirujano: la usa para defenderse.",
+   "anim": "zoom"
+  },
+  {
+   "text": "Su espina tiene <span class='hl'>toxinas</span>",
+   "sub": "causa un dolor fuerte, también a personas",
+   "narration": "Su espina tiene toxinas que duelen mucho, incluso a personas.",
+   "anim": "shake"
+  },
+  {
+   "text": "¿Lo ve un depredador? <span class='hl'>¡Se hace el muerto!</span>",
+   "sub": "se acuesta de lado sin moverse",
+   "narration": "¿Lo ve un depredador? Se acuesta de lado, quieto, ¡y se hace el muerto!",
+   "anim": "flip"
+  },
+  {
+   "text": "¿Qué otra película <span class='hl'>revisamos</span>?",
+   "sub": "déjala en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "pop",
+   "prop": "<path d='M150 260 Q40 180 40 110 Q40 50 95 50 Q130 50 150 85 Q170 50 205 50 Q260 50 260 110 Q260 180 150 260 Z' fill='#ff6b8a' stroke='#8a1f3a' stroke-width='6'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
