@@ -33,3 +33,4 @@ delfin-nariz-botella|Tursiops truncatus|4|5|bottlenose dolphin
 cirujano-azul|Paracanthurus hepatus|4|5|blue tang Paracanthurus
 cirujano-azul-b|Paracanthurus hepatus|0|5|Paracanthurus
 cirujano-azul-c|Paracanthurus hepatus|0|5|"blue tang" fish
+panda-rojo|Ailurus fulgens|4|5|red panda Ailurus fulgens
