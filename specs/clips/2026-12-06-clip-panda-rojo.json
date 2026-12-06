@@ -1,0 +1,9 @@
+{"slug":"2026-12-06-clip-panda-rojo","style":"real","rate":"+15%","animal":"panda rojo",
+ "credit":"Videos y fotos: Balajijagadesh, MatthiasKabel, H. Zell, Mathias Appel · Wikimedia Commons (CC BY-SA)",
+ "scenes":[
+  {"media":"media/panda-rojo/v02.mp4","start":0,"text":"Este es el panda original","narration":"Este es el panda original, no el blanco y negro."},
+  {"media":"media/panda-rojo/f02.jpg","move":"in","badge":"1825","narration":"La ciencia nombró al panda rojo en mil ochocientos veinticinco…"},
+  {"media":"media/panda-rojo/v04.mp4","start":0,"badge":"44 años antes","narration":"cuarenta y cuatro años antes de conocer al panda gigante."},
+  {"media":"media/panda-rojo/v03.mp4","start":0,"narration":"Y no es un oso: es el último de su propia familia."},
+  {"media":"media/panda-rojo/f01.jpg","move":"right","narration":"Así que, cuando alguien diga panda, recuerda…"}
+ ]}
