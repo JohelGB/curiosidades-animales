@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-06-manana-oso-andino-paddington",
+ "style": "classic",
+ "animal": "oso andino",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que Paddington casi era africano? Su autor, Michael Bond, quería que viniera de África, pero le avisaron que allí no hay osos y lo cambió a Perú. El oso real sería el oso andino u oso de anteojos: el único oso de Sudamérica, con manchas en la cara que son únicas en cada uno, como una huella digital. Arma plataformas en los árboles y es el único oso que come bromelias. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #osoandino #osos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Oso andino real vs Paddington: ¿por qué casi era africano? 🎬",
+ "animalSvg": "<ellipse cx='300' cy='548' rx='175' ry='22' fill='rgba(0,0,0,.18)'/>\n<ellipse cx='300' cy='420' rx='150' ry='135' fill='#26221f' stroke='#0e0c0b' stroke-width='6'/>\n<path d='M255 330 q45 30 90 0 q-10 55 -45 70 q-35 -15 -45 -70 Z' fill='#f1e4c3' opacity='.9'/>\n<ellipse cx='205' cy='522' rx='58' ry='38' fill='#1a1714' stroke='#0e0c0b' stroke-width='5'/><ellipse cx='395' cy='522' rx='58' ry='38' fill='#1a1714' stroke='#0e0c0b' stroke-width='5'/>\n<g class='flap' data-cx='185' data-cy='370'><ellipse cx='172' cy='432' rx='38' ry='76' fill='#26221f' stroke='#0e0c0b' stroke-width='5' transform='rotate(18 172 432)'/></g>\n<ellipse cx='428' cy='432' rx='38' ry='76' fill='#26221f' stroke='#0e0c0b' stroke-width='5' transform='rotate(-18 428 432)'/>\n<g class='wiggle' data-cx='300' data-cy='190'><circle cx='205' cy='118' r='34' fill='#26221f' stroke='#0e0c0b' stroke-width='6'/><circle cx='205' cy='121' r='15' fill='#4a3f38'/><circle cx='395' cy='118' r='34' fill='#26221f' stroke='#0e0c0b' stroke-width='6'/><circle cx='395' cy='121' r='15' fill='#4a3f38'/></g>\n<ellipse cx='300' cy='222' rx='140' ry='122' fill='#26221f' stroke='#0e0c0b' stroke-width='6'/>\n<path d='M200 220 q-5 -60 45 -62 q30 0 38 22 q-35 -12 -55 8 q-14 16 -10 52 Z' fill='#f1e4c3'/>\n<path d='M400 220 q5 -60 -45 -62 q-30 0 -38 22 q35 -12 55 8 q14 16 10 52 Z' fill='#f1e4c3'/>\n<path d='M282 180 q18 -14 36 0 l-8 40 h-20 Z' fill='#f1e4c3' opacity='.85'/>\n<ellipse cx='300' cy='278' rx='62' ry='46' fill='#c9b48e' stroke='#0e0c0b' stroke-width='4'/>\n<g class='blink' data-cx='245' data-cy='208'><circle cx='245' cy='208' r='24' fill='#0e0c0b'/><circle cx='253' cy='199' r='8' fill='#fff'/><circle cx='239' cy='216' r='4' fill='#fff'/></g>\n<g class='blink' data-cx='355' data-cy='208'><circle cx='355' cy='208' r='24' fill='#0e0c0b'/><circle cx='363' cy='199' r='8' fill='#fff'/><circle cx='349' cy='216' r='4' fill='#fff'/></g>\n<ellipse cx='300' cy='258' rx='24' ry='16' fill='#0e0c0b'/><ellipse cx='292' cy='253' rx='8' ry='4' fill='#fff' opacity='.6'/>\n<path d='M300 274 v12 M300 286 q-14 12 -26 4 M300 286 q14 12 26 4' fill='none' stroke='#0e0c0b' stroke-width='5' stroke-linecap='round'/>\n<ellipse cx='212' cy='268' rx='18' ry='10' fill='#ff9fb2' opacity='.6'/><ellipse cx='388' cy='268' rx='18' ry='10' fill='#ff9fb2' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "¿Paddington casi era <span class='hl'>africano</span>?",
+   "narration": "¿Sabías que el oso Paddington casi viene de África?",
+   "anim": "pop"
+  },
+  {
+   "text": "En África <span class='hl'>no hay osos</span>",
+   "sub": "Michael Bond, autor de los libros de Paddington",
+   "narration": "Le avisaron a su autor que en África no hay osos.",
+   "anim": "shake"
+  },
+  {
+   "text": "Así que lo cambió a <span class='hl'>Perú</span> 🇵🇪",
+   "narration": "Así que lo cambió a Perú.",
+   "anim": "bob"
+  },
+  {
+   "text": "El <span class='hl'>único oso</span> de Sudamérica",
+   "sub": "oso andino u oso de anteojos",
+   "narration": "En la vida real sería un oso andino, el único oso de Sudamérica.",
+   "anim": "zoom"
+  },
+  {
+   "text": "Manchas como <span class='hl'>anteojos</span>",
+   "narration": "Le dicen de anteojos por las manchas claras de su cara.",
+   "anim": "bob"
+  },
+  {
+   "text": "Cada cara es <span class='hl'>única</span>",
+   "badge": "como una huella digital",
+   "narration": "Y no hay dos iguales: lo reconocen por su cara, como una huella digital.",
+   "anim": "pop"
+  },
+  {
+   "text": "Arma <span class='hl'>camas en los árboles</span>",
+   "narration": "Trepa muy bien y arma plataformas de ramas para comer y dormir.",
+   "anim": "sleep"
+  },
+  {
+   "text": "¿Mermelada? No: <span class='hl'>bromelias</span>",
+   "sub": "plantas de la familia de la piña",
+   "narration": "¿Y la mermelada? Come frutas y bromelias, y es el único oso que come bromelias.",
+   "anim": "left",
+   "prop": "<g><path d='M150 250 q-60 -40 -110 -120 q70 40 105 95 Z' fill='#3f9d4a'/><path d='M150 250 q60 -40 110 -120 q-70 40 -105 95 Z' fill='#3f9d4a'/><path d='M150 250 q-30 -80 -20 -190 q25 90 30 170 Z' fill='#56b85f'/><path d='M150 250 q30 -80 20 -190 q-25 90 -30 170 Z' fill='#56b85f'/><path d='M150 255 q-80 -10 -130 -60 q70 10 120 45 Z' fill='#2f7f3a'/><path d='M150 255 q80 -10 130 -60 q-70 10 -120 45 Z' fill='#2f7f3a'/><ellipse cx='150' cy='175' rx='22' ry='45' fill='#e8384f'/><ellipse cx='150' cy='150' rx='12' ry='18' fill='#ff7a59'/><rect x='110' y='250' width='80' height='26' rx='8' fill='#7a5230'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra película <span class='hl'>revisamos</span>? 👇",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
