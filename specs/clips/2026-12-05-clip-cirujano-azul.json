@@ -1,0 +1,8 @@
+{"slug":"2026-12-05-clip-cirujano-azul","style":"real","rate":"+15%","animal":"cirujano azul",
+ "credit":"Videos y fotos: Nesnad, Tewy, Holger Krisp, Donald Davesne · Wikimedia Commons (CC BY)",
+ "scenes":[
+  {"media":"media/cirujano-azul-b/v04.mp4","start":0,"text":"De bebé era amarillo","narration":"Este pez azul, el de Buscando a Dory…"},
+  {"media":"media/cirujano-azul/f03.jpg","move":"in","badge":"amarillo ➜ azul","narration":"de bebé no es azul: es amarillo brillante."},
+  {"media":"media/cirujano-azul/f01.jpg","move":"left","narration":"Las crías del cirujano azul tienen manchas azules junto a los ojos…"},
+  {"media":"media/cirujano-azul/f04.jpg","move":"right","narration":"y se vuelven azules al crecer. Así que…"}
+ ]}
