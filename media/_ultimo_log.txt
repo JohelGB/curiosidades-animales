@@ -1,10 +1,11 @@
-== cirujano-azul Paracanthurus hepatus
-  videos encontrados 15
-   video File:Blaues Kompakttelefon mit Wähltasten (ca. 1988).webm rc 0
-   video File:Blue Nile Sudan.webm rc 0
-  reintento 429 e_candle_burning.webm/Blue_candle_burning.webm.240p.vp9.webm
-   video File:Blue candle burning.webm rc 0
-   video File:Blue Jasmine2.ogv rc 0
-  reintento 429 S_Navy_2025.webm/Blue_Angels_US_Navy_2025.webm.480p.vp9.webm
-   video File:Blue Angels US Navy 2025.webm rc 0
-   4 fotos 5 videos
+== cirujano-azul-b Paracanthurus hepatus
+  videos encontrados 4
+   video File:First records of the species Paracanthurus hepatus at t rc 0
+   video File:First records of fish species at the Chesterfield-Bello rc 0
+   video File:Sealife-Munich-Paracanthurus-hepatus.ogv rc 0
+   video File:Paracanthurus - August 14 2021.webm rc 0
+   0 fotos 4 videos
+== cirujano-azul-c Paracanthurus hepatus
+  videos encontrados 1
+   video File:Fish- US and British Virgin Islands, CC BY-SA credit Ki rc 0
+   0 fotos 1 videos
