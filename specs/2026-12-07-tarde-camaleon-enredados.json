@@ -17,21 +17,15 @@
   },
   {
    "text": "En Enredados intenta <span class='hl'>copiar el fondo</span>",
-   "sub": "Enredados (Tangled), 2010",
-   "narration": "En Enredados, un camaleón intenta confundirse con el fondo.",
+   "sub": "el real no puede copiar cualquier fondo",
+   "narration": "En Enredados intenta copiar el fondo. El real no puede copiar cualquiera.",
    "anim": "zoom",
-   "focus": 1
-  },
-  {
-   "text": "Copiar cualquier fondo: <span class='hl'>mito</span>",
-   "narration": "Pero el real no puede copiar cualquier fondo. ¡Es un mito!",
-   "anim": "shake",
    "focus": 1
   },
   {
    "text": "Tranquilo: <span class='hl'>verde</span>",
    "sub": "macho de camaleón pantera",
-   "narration": "Mira a este macho de camaleón pantera: tranquilo, es verde.",
+   "narration": "Mira: un camaleón pantera macho, tranquilo, es verde.",
    "anim": "bob",
    "focus": 1
   },
@@ -67,14 +61,9 @@
   },
   {
    "text": "No se esconde: <span class='hl'>¡habla con colores!</span>",
-   "narration": "Así que no se esconde: ¡está hablando con colores!",
+   "sub": "¿Qué otra película revisamos? 👇",
+   "narration": "No se esconde: ¡habla con colores! ¿Qué otra película revisamos?",
    "anim": "pop"
-  },
-  {
-   "text": "¿Qué otra <span class='hl'>película</span> revisamos? 👇",
-   "narration": "¿Qué otra película quieres que revisemos?",
-   "anim": "bob",
-   "focus": 1
   },
   {
    "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",

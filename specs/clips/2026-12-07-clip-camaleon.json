@@ -1,0 +1,9 @@
+{"slug":"2026-12-07-clip-camaleon","style":"real","rate":"+15%","animal":"camaleón pantera",
+ "credit":"Videos y fotos: MatthiasKabel, NairobiPapel, Charles J. Sharp · Wikimedia Commons (CC BY-SA)",
+ "scenes":[
+  {"media":"media/camaleon-pantera/v04.mp4","start":0,"text":"No se está escondiendo","narration":"Si un camaleón cambia de color, casi nunca se esconde."},
+  {"media":"media/camaleon-pantera/v05.mp4","start":0,"narration":"No puede copiar cualquier fondo: eso es un mito."},
+  {"media":"media/camaleon-pantera/f01.jpg","move":"in","narration":"El macho del camaleón pantera, tranquilo, es verde."},
+  {"media":"media/camaleon-pantera/f03.jpg","move":"left","badge":"en minutos","narration":"Pero si ve a un rival, se enciende de amarillo y naranja."},
+  {"media":"media/camaleon-pantera/v04.mp4","start":4,"narration":"Habla con colores. Así que ya sabes…"}
+ ]}
