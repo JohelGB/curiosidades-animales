@@ -36,3 +36,4 @@ cirujano-azul-c|Paracanthurus hepatus|0|5|"blue tang" fish
 panda-rojo|Ailurus fulgens|4|5|red panda Ailurus fulgens
 camaleon-pantera|Furcifer pardalis|5|6|chameleon
 camaleon-pantera-b|Furcifer pardalis|14|2|Furcifer pardalis
+tigre-bengala|Panthera tigris|6|6|Bengal tiger
