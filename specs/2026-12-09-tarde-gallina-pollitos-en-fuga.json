@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-09-tarde-gallina-pollitos-en-fuga",
+ "style": "classic",
+ "animal": "gallina",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que la gallina es pariente del T. rex? En Pollitos en fuga las gallinas sueñan con volar; su ancestro salvaje, el gallo bankiva, sí vuela a los árboles, y el récord de vuelo de una gallina es de 13 segundos. En 2008, una proteína de un T. rex de 68 millones de años se pareció más a la de la gallina y el avestruz. ¿Qué película revisamos ahora? 👇 #curiosidades #animales #gallina #dinosaurios #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Gallina real vs Pollitos en fuga: ¿pariente del T. rex? 🎬",
+ "ytTitle": "Gallina real: pariente del T. rex (Pollitos en fuga) 🐔 #Shorts",
+ "animalSvg": "<g class='tail' data-cx='175' data-cy='290'><path d='M185 300 Q120 230 140 160 Q175 200 195 240 Q180 180 215 150 Q230 220 230 280 Z' fill='#f4ecdc' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/></g>\n<g stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' fill='none'><path d='M265 440 L258 515 M232 518 L258 515 L282 520' stroke='#f2a81d'/><path d='M325 440 L330 515 M306 520 L330 515 L354 518' stroke='#f2a81d'/></g>\n<path d='M240 520 L258 515' stroke='#2b2d42' stroke-width='0'/>\n<ellipse cx='295' cy='340' rx='150' ry='118' fill='#fffaf0' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<g class='flap' data-cx='250' data-cy='320'><path d='M220 320 Q290 290 345 330 Q330 400 260 395 Q225 380 220 320 Z' fill='#efe2c8' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M250 350 Q285 360 320 345 M245 372 Q280 382 305 372' stroke='#c9b48e' stroke-width='6' fill='none' stroke-linecap='round'/></g>\n<path d='M340 290 Q350 230 395 205 L440 260 Q430 310 380 320 Z' fill='#fffaf0'/>\n<g class='wiggle' data-cx='400' data-cy='150'><circle cx='368' cy='140' r='22' fill='#e63946' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><circle cx='400' cy='124' r='25' fill='#e63946' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><circle cx='432' cy='140' r='22' fill='#e63946' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/></g>\n<circle cx='405' cy='205' r='75' fill='#fffaf0' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M336 240 Q332 300 350 320' fill='none' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M468 198 L525 218 L468 238 Z' fill='#ffb703' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M462 238 Q482 262 470 290 Q448 285 450 255 Z' fill='#e63946' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<circle cx='440' cy='240' r='14' fill='#ffafcc' opacity='0.8'/>\n<g class='blink' data-cx='425' data-cy='195'><circle cx='425' cy='195' r='24' fill='#fff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><circle cx='430' cy='197' r='14' fill='#2b2d42'/><circle cx='435' cy='191' r='5' fill='#fff'/></g>",
+ "scenes": [
+  {
+   "text": "La gallina de <span class='hl'>Pollitos en fuga</span>… ¿pariente del T. rex?",
+   "sub": "Pollitos en fuga (2000)",
+   "narration": "La gallina de Pollitos en fuga tiene un pariente famoso: el tiranosaurio.",
+   "anim": "pop",
+   "prop": "<path d='M40 170 Q90 150 120 160 L150 200 Q120 215 60 195 Z' fill='#6a994e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<ellipse cx='150' cy='190' rx='70' ry='48' fill='#6a994e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M130 225 L125 275 L150 275 M175 225 L180 275 L205 275' fill='none' stroke='#2b2d42' stroke-width='14' stroke-linecap='round'/>\n<path d='M190 160 Q200 110 225 95 L280 100 Q290 130 270 140 L230 145 Q220 170 200 185 Z' fill='#6a994e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M210 185 L225 195 M218 178 L234 186' stroke='#2b2d42' stroke-width='7' stroke-linecap='round'/>\n<circle cx='245' cy='110' r='9' fill='#fff' stroke='#2b2d42' stroke-width='5'/><circle cx='247' cy='111' r='4' fill='#2b2d42'/>\n<path d='M240 132 L275 130' stroke='#2b2d42' stroke-width='5' stroke-linecap='round'/>",
+   "propPos": "left"
+  },
+  {
+   "text": "En la película, <span class='hl'>no pueden volar</span>",
+   "narration": "En la película, las gallinas sueñan con volar para escapar.",
+   "anim": "jump"
+  },
+  {
+   "text": "Su abuela salvaje <span class='hl'>sí vuela</span>",
+   "sub": "gallo bankiva · sudeste de Asia",
+   "narration": "Pero su ancestro salvaje, el gallo bankiva, sí vuela hasta los árboles.",
+   "anim": "left",
+   "prop": "<rect x='130' y='120' width='40' height='170' rx='12' fill='#8d5a3b' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M150 180 L230 140' stroke='#8d5a3b' stroke-width='22' stroke-linecap='round'/><circle cx='150' cy='95' r='80' fill='#52b788' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><circle cx='230' cy='130' r='50' fill='#74c69d' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><circle cx='85' cy='140' r='45' fill='#74c69d' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Récord de vuelo de una gallina",
+   "badge": "13 segundos",
+   "narration": "La gallina de granja casi no vuela, pero su récord es de trece segundos.",
+   "anim": "fly",
+   "prop": "<circle cx='150' cy='165' r='105' fill='#fff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='130' y='35' width='40' height='28' rx='6' fill='#2b2d42'/><path d='M150 165 L150 90' stroke='#2b2d42' stroke-width='10' stroke-linecap='round'/><path d='M150 165 L150 60 A105 105 0 0 1 228 95 Z' fill='#ffd166' opacity='0.8'/><circle cx='150' cy='165' r='10' fill='#e63946'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Una proteína de <span class='hl'>T. rex</span>",
+   "badge": "68 millones de años",
+   "narration": "En dos mil ocho estudiaron una proteína de T. rex de sesenta y ocho millones de años.",
+   "anim": "tiny",
+   "prop": "<path d='M40 170 Q90 150 120 160 L150 200 Q120 215 60 195 Z' fill='#6a994e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<ellipse cx='150' cy='190' rx='70' ry='48' fill='#6a994e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M130 225 L125 275 L150 275 M175 225 L180 275 L205 275' fill='none' stroke='#2b2d42' stroke-width='14' stroke-linecap='round'/>\n<path d='M190 160 Q200 110 225 95 L280 100 Q290 130 270 140 L230 145 Q220 170 200 185 Z' fill='#6a994e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M210 185 L225 195 M218 178 L234 186' stroke='#2b2d42' stroke-width='7' stroke-linecap='round'/>\n<circle cx='245' cy='110' r='9' fill='#fff' stroke='#2b2d42' stroke-width='5'/><circle cx='247' cy='111' r='4' fill='#2b2d42'/>\n<path d='M240 132 L275 130' stroke='#2b2d42' stroke-width='5' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Se parecía a la de la <span class='hl'>gallina</span>",
+   "sub": "y del avestruz, según un estudio en la revista Science",
+   "narration": "Se parecía más a la de la gallina y el avestruz que a ninguna otra.",
+   "anim": "shake"
+  },
+  {
+   "text": "Hay casi <span class='hl'>3 gallinas</span> por persona",
+   "badge": "≈ 24.000 millones",
+   "narration": "Hoy hay unos veinticuatro mil millones de gallinas: casi tres por persona.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='70' r='38' fill='#f4a261' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M95 270 L95 160 Q95 120 150 120 Q205 120 205 160 L205 270 Z' fill='#4ea8de' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
