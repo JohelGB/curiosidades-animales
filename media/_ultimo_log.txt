@@ -1,9 +1,6 @@
-== tigre-bengala Panthera tigris
-  videos encontrados 18
-   video File:Male white tiger in a zoo (Panthera tigris tigris).webm rc 0
-   video File:Panthera tigris8.ogv rc 0
-   video File:Tiger playing with a piece of wood in a pool.webm rc 0
-   video File:Marvelous sighting of tigers in the afternoon safari at rc 0
-   video File:A walk with the Tigress.webm rc 0
-   video File:Walking Tiger in Zoo.webm rc 0
-   6 fotos 6 videos
+== gallina Gallus gallus domesticus
+  videos encontrados 3
+   video File:Wasps eating grilled chicken.ogv rc 0
+   video File:The Sun Rises Over Palm Trees.webm rc 0
+   video File:After the Typhoon Odette.webm rc 0
+   4 fotos 3 videos
