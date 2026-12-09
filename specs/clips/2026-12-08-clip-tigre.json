@@ -1,0 +1,9 @@
+{"slug":"2026-12-08-clip-tigre","style":"real","rate":"+15%","animal":"tigre",
+ "credit":"Videos y fotos: Ismail Shariff (CC BY 3.0), Raul654, Grendelkhan, Charles J. Sharp, Tisha Mukherjee (CC BY-SA) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/tigre-bengala/v05.mp4","start":4.2,"text":"Su presa lo ve verde","narration":"Este tigre es naranja, pero su presa lo ve verde."},
+  {"media":"media/tigre-bengala/v02.mp4","start":0,"narration":"Los venados no distinguen el naranja del verde."},
+  {"media":"media/tigre-bengala/f03.jpg","move":"in","narration":"Para ellos, se confunde con las hojas."},
+  {"media":"media/tigre-bengala/f05.jpg","move":"left","narration":"¿Por qué no es verde? Los mamíferos no fabrican pelo verde."},
+  {"media":"media/tigre-bengala/v03.mp4","start":0,"narration":"Pero no le hace falta. Así que recuerda…"}
+ ]}
