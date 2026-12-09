@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-09-manana-mustang-spirit",
+ "style": "classic",
+ "animal": "mustang",
+ "habitat": "savanna",
+ "rate": "+15%",
+ "caption": "🎬 El caballo de Spirit volvió a casa… ¡después de 10.000 años! La familia del caballo nació en Norteamérica hace 55 millones de años, desapareció de América al final de la Edad de Hielo y los españoles la trajeron de vuelta. ¿Qué película revisamos ahora? 👇 #curiosidades #animales #caballos #mustang #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Mustang real vs Spirit: ¿de dónde vienen los caballos? 🎬",
+ "ytTitle": "Mustang real: el caballo que volvió a América tras 10.000 años (Spirit) 🐎 #Shorts",
+ "animalSvg": "<g class='tail' data-cx='165' data-cy='290'><path d='M168 282 Q100 300 104 385 Q108 432 86 468 Q145 445 156 382 Q164 336 182 300 Z' fill='#3a3330' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/></g>\n<rect x='188' y='345' width='34' height='145' rx='14' fill='#7f746c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='372' y='345' width='34' height='145' rx='14' fill='#7f746c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M160 300 Q165 240 250 238 Q330 236 390 250 Q440 262 442 320 Q440 385 360 392 Q260 398 200 390 Q150 380 160 300 Z' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<rect x='222' y='360' width='38' height='140' rx='15' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='400' y='360' width='38' height='140' rx='15' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<g stroke='#3a3330' stroke-width='5' stroke-linecap='round'><path d='M226 425 h30 M226 440 h30 M404 425 h30 M404 440 h30'/></g>\n<rect x='219' y='478' width='44' height='26' rx='8' fill='#3a3330' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='397' y='478' width='44' height='26' rx='8' fill='#3a3330' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='185' y='470' width='40' height='24' rx='8' fill='#3a3330' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='369' y='470' width='40' height='24' rx='8' fill='#3a3330' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<ellipse cx='300' cy='372' rx='95' ry='16' fill='#b8ada4' opacity='.7'/>\n<path d='M185 260 Q280 234 382 250' stroke='#3a3330' stroke-width='9' fill='none' stroke-linecap='round'/>\n<path d='M368 265 Q382 190 418 136 L472 160 Q456 222 442 305 Z' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<g class='wiggle' data-cx='435' data-cy='115'><path d='M424 122 L414 74 L446 108 Z' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M446 114 L452 70 L468 112 Z' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/></g>\n<path d='M414 128 Q442 98 472 110 L540 186 Q558 214 534 230 Q506 240 486 222 L438 178 Z' fill='#9a8f86' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<ellipse cx='526' cy='210' rx='27' ry='23' fill='#6e625b'/><circle cx='538' cy='204' r='5' fill='#1c1c24'/>\n<path d='M520 228 q9 7 19 0' fill='none' stroke='#1c1c24' stroke-width='4' stroke-linecap='round'/>\n<path d='M416 116 Q392 150 378 200 Q368 240 370 266 Q396 232 406 200 Q420 162 440 130 Z' fill='#3a3330' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/>\n<path d='M444 104 Q460 124 466 144 Q442 138 432 116 Z' fill='#3a3330'/>\n<g class='blink' data-cx='474' data-cy='162'><ellipse cx='474' cy='162' rx='13' ry='15' fill='#1c1c24'/><circle cx='478' cy='156' r='5' fill='#fff'/></g>\n<ellipse cx='494' cy='194' rx='14' ry='9' fill='#ff9aa2' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "¿El mustang de Spirit es <span class='hl'>salvaje</span>?",
+   "narration": "En Spirit, un mustang corre libre. Pero su especie guarda un secreto.",
+   "anim": "pop",
+   "sub": "Spirit, el corcel indomable (2002)"
+  },
+  {
+   "text": "Lo inspiró un <span class='hl'>mustang real</span>",
+   "narration": "Los animadores estudiaron a un mustang real para dibujarlo.",
+   "anim": "walk"
+  },
+  {
+   "text": "Los caballos nacieron en <span class='hl'>América</span>",
+   "badge": "55 millones de años",
+   "narration": "La familia del caballo nació en Norteamérica hace cincuenta y cinco millones de años.",
+   "anim": "bob"
+  },
+  {
+   "text": "El primero era del tamaño de un <span class='hl'>perro</span>",
+   "narration": "El primero era del tamaño de un perro.",
+   "anim": "left",
+   "prop": "<g transform='translate(0 20)'><path d='M70 150 Q52 170 50 200' fill='none' stroke='#2b2d42' stroke-width='8' stroke-linecap='round'/>\n<g stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'><rect x='92' y='170' width='16' height='70' rx='7' fill='#8a5a3b'/><rect x='180' y='170' width='16' height='70' rx='7' fill='#8a5a3b'/>\n<path d='M70 160 Q80 110 140 108 Q200 106 215 150 Q215 185 160 188 Q100 190 80 182 Q66 175 70 160 Z' fill='#a86f47'/>\n<rect x='108' y='175' width='17' height='72' rx='7' fill='#a86f47'/><rect x='196' y='172' width='17' height='72' rx='7' fill='#a86f47'/>\n<path d='M200 140 Q222 100 250 98 Q275 100 272 122 Q262 140 236 140 Q222 155 212 162 Z' fill='#a86f47'/>\n<path d='M236 104 L232 82 L248 98 Z' fill='#a86f47'/></g>\n<g fill='#e9c9a0'><circle cx='110' cy='135' r='6'/><circle cx='140' cy='125' r='6'/><circle cx='170' cy='132' r='6'/><circle cx='128' cy='155' r='5'/><circle cx='160' cy='155' r='5'/></g>\n<circle cx='248' cy='112' r='7' fill='#1c1c24'/><circle cx='250' cy='109' r='2.5' fill='#fff'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Hace 10.000 años <span class='hl'>desaparecieron</span>",
+   "narration": "Pero hace unos diez mil años, se extinguieron en América.",
+   "anim": "ghost"
+  },
+  {
+   "text": "Los <span class='hl'>españoles</span> los trajeron de vuelta",
+   "narration": "Sobrevivieron en Asia, y hace quinientos años los españoles los trajeron en barco.",
+   "anim": "left",
+   "prop": "<g stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'><path d='M30 200 L270 200 L240 250 L60 250 Z' fill='#8a5a3b'/><path d='M150 200 V40 M90 200 V90' fill='none'/>\n<path d='M155 50 Q215 90 155 130 Z M155 135 Q225 160 155 192 Z M95 98 Q140 125 95 150 Z' fill='#f2f4f7'/><path d='M150 40 L190 30 L150 22 Z' fill='#e4572e'/></g>\n<path d='M10 262 Q40 250 70 262 T130 262 T190 262 T250 262 T300 262' fill='none' stroke='#58c4e6' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Mustang viene de <span class='hl'>mesteño</span>",
+   "sub": "caballo sin dueño",
+   "narration": "Mustang viene del español mesteño: sin dueño.",
+   "anim": "jump"
+  },
+  {
+   "text": "El caballo <span class='hl'>volvió a casa</span>",
+   "narration": "El mustang es el caballo que volvió a casa. ¿Qué película revisamos ahora?",
+   "anim": "zoom",
+   "sub": "¿Qué película revisamos ahora? 👇"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
