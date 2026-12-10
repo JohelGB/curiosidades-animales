@@ -12,7 +12,7 @@
   {
    "text": "¿El toro odia el <span class='hl'>rojo</span>?",
    "sub": "Ferdinand (2017)",
-   "narration": "¿Sabías que al toro de Ferdinand el color rojo le daría igual?",
+   "narration": "¿Sabías que al toro el color rojo le da igual?",
    "anim": "pop",
    "prop": "<path d='M70 60 L230 60 L250 260 Q150 240 50 260 Z' fill='#d62828' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><rect x='60' y='45' width='180' height='20' rx='8' fill='#8d5a3b' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
    "propPos": "left"
@@ -25,34 +25,34 @@
   {
    "text": "Los toros <span class='hl'>no ven el rojo</span>",
    "sub": "les falta el cono del rojo en el ojo",
-   "narration": "Pero en la vida real, el toro no distingue el rojo: a su ojo le falta ese tipo de célula.",
+   "narration": "Pero el toro real no distingue el rojo: a su ojo le falta esa célula.",
    "anim": "left",
    "prop": "<ellipse cx='150' cy='150' rx='120' ry='75' fill='#fff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='150' r='50' fill='#6b3f22' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='150' r='24' fill='#2b2d42'/><circle cx='165' cy='135' r='9' fill='#fff'/>",
    "propPos": "right"
   },
   {
    "text": "La capa roja se ve <span class='hl'>gris amarillenta</span>",
-   "narration": "Para él, una capa roja se ve de un gris amarillento.",
+   "narration": "Para él, una capa roja se ve gris amarillenta.",
    "anim": "left",
    "prop": "<path d='M70 60 L230 60 L250 260 Q150 240 50 260 Z' fill='#b5ad8c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><rect x='60' y='45' width='180' height='20' rx='8' fill='#8d5a3b' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
    "propPos": "right"
   },
   {
    "text": "Lo que lo provoca: el <span class='hl'>movimiento</span>",
-   "narration": "Entonces, ¿qué lo hace embestir? El movimiento de la capa.",
+   "narration": "¿Qué lo hace embestir? El movimiento.",
    "anim": "walk"
   },
   {
    "text": "Persiguió a los que <span class='hl'>se movían</span>",
    "sub": "prueba de MythBusters, 2007",
-   "narration": "En una prueba de televisión, el toro persiguió a los que se movían e ignoró al de rojo que estaba quieto.",
+   "narration": "En una prueba de televisión, persiguió a los que se movían e ignoró al de rojo quieto.",
    "anim": "shake"
   },
   {
    "text": "El cuento fue <span class='hl'>prohibido</span> en España",
    "badge": "1936",
    "sub": "y Hitler ordenó quemarlo",
-   "narration": "Y el cuento de Ferdinand, de mil novecientos treinta y seis, fue prohibido en España, y Hitler mandó quemarlo.",
+   "narration": "Y el cuento de Ferdinand fue prohibido en España, y Hitler mandó quemarlo.",
    "anim": "left",
    "prop": "<rect x='70' y='50' width='160' height='210' rx='10' fill='#e9c46a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M90 50 V260' stroke='#2b2d42' stroke-width='8'/><path d='M60 280 L240 30' stroke='#d62828' stroke-width='18' stroke-linecap='round'/><circle cx='155' cy='155' r='95' fill='none' stroke='#d62828' stroke-width='18'/>",
    "propPos": "right"
