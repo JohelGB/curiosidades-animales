@@ -1,0 +1,9 @@
+{"slug":"2026-12-10-clip-toro","style":"real","rate":"+15%","animal":"toro",
+ "credit":"Videos y fotos: PlayMistyForMe (CC BY-SA 1.0), Fernando Losada Rodríguez (CC BY-SA 4.0), B722N (CC BY-SA 4.0), Kim Hansen (CC BY-SA 3.0) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/toro/v04.mp4","start":0,"text":"No ve el rojo","narration":"Este toro no puede ver el color rojo."},
+  {"media":"media/toro/f04.jpg","move":"in","narration":"A su ojo le falta la célula que distingue el rojo."},
+  {"media":"media/toro/v01.mp4","start":0,"narration":"Para él, una capa roja se ve gris amarillenta."},
+  {"media":"media/toro/v05.mp4","start":0,"narration":"Lo que de verdad lo provoca es el movimiento."},
+  {"media":"media/toro/f01.jpg","move":"left","narration":"Así que no importa el color de la capa…"}
+ ]}
