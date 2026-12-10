@@ -38,3 +38,5 @@ camaleon-pantera|Furcifer pardalis|5|6|chameleon
 camaleon-pantera-b|Furcifer pardalis|14|2|Furcifer pardalis
 tigre-bengala|Panthera tigris|6|6|Bengal tiger
 gallina|Gallus gallus domesticus|4|5|chicken flying
+gallina-b|Gallus gallus domesticus|2|6|Gallus gallus domesticus
+gallina-c|Gallus gallus|2|6|hens
