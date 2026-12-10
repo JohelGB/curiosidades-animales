@@ -1,0 +1,9 @@
+{"slug":"2026-12-09-clip-gallina","style":"real","rate":"+15%","animal":"gallina",
+ "credit":"Videos y fotos: NaIzletuSi (CC BY 3.0), Nesnad (CC BY 4.0), Fernando Losada Rodríguez (CC BY-SA 4.0), Alvesgaspar (CC BY-SA 3.0) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/gallina-b/v03.mp4","start":0,"text":"Pariente del T. rex","narration":"Esta gallina tiene un pariente famoso: el T. rex."},
+  {"media":"media/gallina-b/v02.mp4","start":0,"badge":"68 millones de años","narration":"En dos mil ocho estudiaron una proteína de T. rex de sesenta y ocho millones de años."},
+  {"media":"media/gallina/f03.jpg","move":"in","narration":"Y se parecía más a la de la gallina y el avestruz."},
+  {"media":"media/gallina/f02.jpg","move":"left","narration":"Los dinosaurios nunca se fueron."},
+  {"media":"media/gallina-b/v01.mp4","start":0,"narration":"Así que mira bien a esta gallina…"}
+ ]}
