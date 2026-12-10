@@ -1,6 +1,20 @@
-== gallina Gallus gallus domesticus
-  videos encontrados 3
-   video File:Wasps eating grilled chicken.ogv rc 0
-   video File:The Sun Rises Over Palm Trees.webm rc 0
-   video File:After the Typhoon Odette.webm rc 0
-   4 fotos 3 videos
+== gallina-b Gallus gallus domesticus
+  videos encontrados 18
+   video File:Gallus gallus domesticus - Kanagawa 2025 2 15.webm rc 0
+   video File:2022-06-15 ŠMARJE GALLIFORMES Gallus gallus domesticus  rc 0
+   video File:2022-08-04 MIRKE GALLIFORMES Gallus gallus domesticus D rc 0
+   video File:Gallus gallus domesticus - Kanagawa 2025 2 15 edited 0. rc 0
+   video File:Gallus gallus domesticus - Kanagawa 2025 2 15 edited 0  rc 0
+   video File:Chicken fight (a).webm rc 0
+   2 fotos 6 videos
+== gallina-c Gallus gallus
+  videos encontrados 18
+   video File:Native Hen and Chicks.webm rc 0
+   video File:Native hen and cock.webm rc 0
+  reintento 429 .webm/Short_video_of_native_cock_and_hens.webm.480p.vp9.webm
+   video File:Short video of native cock and hens.webm rc 0
+   video File:Zwergwelsumerhühner.webm rc 0
+  reintento 429 s_d%27or_%28spanish_intertitles%2C_1905%29.ogv.240p.vp9.webm
+   video File:La poule aux oeufs d'or (spanish intertitles, 1905).ogv rc 0
+   video File:La poule aux oeufs d'or (French intertitles, 1905).ogv rc 0
+   2 fotos 6 videos
