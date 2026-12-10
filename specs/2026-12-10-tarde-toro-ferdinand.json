@@ -1,0 +1,72 @@
+{
+ "slug": "2026-12-10-tarde-toro-ferdinand",
+ "style": "classic",
+ "animal": "toro",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que al toro no lo enoja el color rojo? En Ferdinand el toro prefiere oler flores; en la vida real, el ganado no distingue el rojo (le falta ese tipo de cono en el ojo) y lo que provoca la embestida es el movimiento de la capa. Y el cuento de Ferdinand (1936) fue prohibido en España. ¿Qué película revisamos ahora? 👇 #curiosidades #animales #toro #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Toro real vs Ferdinand: ¿de verdad odia el rojo? 🎬",
+ "ytTitle": "Toro real: no ve el color rojo (Ferdinand) 🐂 #Shorts",
+ "animalSvg": "<g class='tail' data-cx='120' data-cy='290'><path d='M120 290 Q80 330 90 400' fill='none' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M90 395 Q70 420 85 440 Q100 425 105 400 Z' fill='#3b2314' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/></g>\n<rect x='150' y='370' width='42' height='120' rx='14' fill='#6b3f22' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><rect x='215' y='375' width='42' height='115' rx='14' fill='#5a3420' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<rect x='320' y='375' width='42' height='115' rx='14' fill='#5a3420' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><rect x='380' y='370' width='42' height='120' rx='14' fill='#6b3f22' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<path d='M148 480 h46 v18 h-46z M378 480 h46 v18 h-46z M213 480 h46 v18 h-46z M318 480 h46 v18 h-46z' fill='#2b2d42'/>\n<path d='M115 300 Q110 220 190 205 Q260 185 330 200 Q400 180 430 230 L445 330 Q440 400 380 405 L170 405 Q115 400 115 300 Z' fill='#8a5230' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<path d='M180 360 Q280 390 400 360' fill='none' stroke='#6b3f22' stroke-width='8' stroke-linecap='round'/>\n<g class='wiggle' data-cx='420' data-cy='215'><path d='M420 215 Q385 190 370 205 Q390 230 425 230 Z' fill='#8a5230' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M408 214 Q390 205 383 209' stroke='#e8a0a0' stroke-width='6' fill='none' stroke-linecap='round'/></g>\n<path d='M440 185 Q420 140 445 115 Q450 150 470 175 Z' fill='#f3ead2' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<path d='M510 185 Q530 140 505 115 Q500 150 480 175 Z' fill='#f3ead2' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<ellipse cx='475' cy='245' rx='72' ry='78' fill='#8a5230' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<path d='M445 175 Q475 195 505 175 Q495 205 475 200 Q455 205 445 175 Z' fill='#6b3f22'/>\n<ellipse cx='478' cy='305' rx='58' ry='40' fill='#e3b08a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>\n<ellipse cx='458' cy='308' rx='9' ry='12' fill='#2b2d42'/><ellipse cx='498' cy='308' rx='9' ry='12' fill='#2b2d42'/>\n<path d='M462 330 Q478 340 494 330' fill='none' stroke='#2b2d42' stroke-width='6' stroke-linecap='round'/>\n<g class='blink' data-cx='447' data-cy='238'><circle cx='447' cy='238' r='20' fill='#fff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='452' cy='240' r='11' fill='#2b2d42'/><circle cx='456' cy='235' r='4' fill='#fff'/></g>\n<g class='blink' data-cx='507' data-cy='238'><circle cx='507' cy='238' r='20' fill='#fff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='512' cy='240' r='11' fill='#2b2d42'/><circle cx='516' cy='235' r='4' fill='#fff'/></g>\n<ellipse cx='428' cy='275' rx='14' ry='9' fill='#f28b82' opacity='0.7'/><ellipse cx='528' cy='275' rx='14' ry='9' fill='#f28b82' opacity='0.7'/>",
+ "scenes": [
+  {
+   "text": "¿El toro odia el <span class='hl'>rojo</span>?",
+   "sub": "Ferdinand (2017)",
+   "narration": "¿Sabías que al toro de Ferdinand el color rojo le daría igual?",
+   "anim": "pop",
+   "prop": "<path d='M70 60 L230 60 L250 260 Q150 240 50 260 Z' fill='#d62828' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><rect x='60' y='45' width='180' height='20' rx='8' fill='#8d5a3b' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "left"
+  },
+  {
+   "text": "En la película, prefiere <span class='hl'>oler flores</span>",
+   "narration": "En Ferdinand, el toro prefiere oler flores antes que pelear.",
+   "anim": "bob"
+  },
+  {
+   "text": "Los toros <span class='hl'>no ven el rojo</span>",
+   "sub": "les falta el cono del rojo en el ojo",
+   "narration": "Pero en la vida real, el toro no distingue el rojo: a su ojo le falta ese tipo de célula.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='150' rx='120' ry='75' fill='#fff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='150' r='50' fill='#6b3f22' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='150' r='24' fill='#2b2d42'/><circle cx='165' cy='135' r='9' fill='#fff'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "La capa roja se ve <span class='hl'>gris amarillenta</span>",
+   "narration": "Para él, una capa roja se ve de un gris amarillento.",
+   "anim": "left",
+   "prop": "<path d='M70 60 L230 60 L250 260 Q150 240 50 260 Z' fill='#b5ad8c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><rect x='60' y='45' width='180' height='20' rx='8' fill='#8d5a3b' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Lo que lo provoca: el <span class='hl'>movimiento</span>",
+   "narration": "Entonces, ¿qué lo hace embestir? El movimiento de la capa.",
+   "anim": "walk"
+  },
+  {
+   "text": "Persiguió a los que <span class='hl'>se movían</span>",
+   "sub": "prueba de MythBusters, 2007",
+   "narration": "En una prueba de televisión, el toro persiguió a los que se movían e ignoró al de rojo que estaba quieto.",
+   "anim": "shake"
+  },
+  {
+   "text": "El cuento fue <span class='hl'>prohibido</span> en España",
+   "badge": "1936",
+   "sub": "y Hitler ordenó quemarlo",
+   "narration": "Y el cuento de Ferdinand, de mil novecientos treinta y seis, fue prohibido en España, y Hitler mandó quemarlo.",
+   "anim": "left",
+   "prop": "<rect x='70' y='50' width='160' height='210' rx='10' fill='#e9c46a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M90 50 V260' stroke='#2b2d42' stroke-width='8'/><path d='M60 280 L240 30' stroke='#d62828' stroke-width='18' stroke-linecap='round'/><circle cx='155' cy='155' r='95' fill='none' stroke='#d62828' stroke-width='18'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
