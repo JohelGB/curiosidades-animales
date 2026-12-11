@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-11-manana-zorro-rojo-el-zorro-y-el-sabueso",
+ "style": "classic",
+ "animal": "zorro rojo",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el zorro rojo caza mejor cuando salta hacia el noreste? En El zorro y el sabueso un zorrito se hace amigo de un perro de caza; en la vida real, el zorro oye a un ratón bajo la nieve a 30 m y, según un estudio en Chequia con 84 zorros, al saltar hacia el noreste atrapaba su presa el 73 % de las veces. Se cree que usa el campo magnético de la Tierra como mira. ¿Qué película revisamos ahora? 👇 #curiosidades #animales #zorro #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Zorro real vs El zorro y el sabueso: ¿caza con brújula? 🎬",
+ "ytTitle": "Zorro real: caza usando el campo magnético (El zorro y el sabueso) 🦊 #Shorts",
+ "animalSvg": "<ellipse cx='300' cy='552' rx='175' ry='16' fill='#000' opacity='.15'/>\n<g class='tail' data-cx='370' data-cy='500'><path d='M360 510 Q540 540 560 420 Q575 330 515 280 Q500 360 470 400 Q430 460 360 470 Z' fill='#e0621f' stroke='#8a3510' stroke-width='5' stroke-linejoin='round'/><path d='M515 280 Q575 330 560 420 Q548 370 508 345 Q518 310 515 280 Z' fill='#fffaf0' stroke='#8a3510' stroke-width='4'/></g>\n<path d='M210 520 Q195 400 240 350 L360 350 Q405 400 390 520 Z' fill='#e0621f' stroke='#8a3510' stroke-width='5' stroke-linejoin='round'/>\n<path d='M300 360 Q250 420 262 515 L338 515 Q350 420 300 360 Z' fill='#fffaf0'/>\n<rect x='232' y='455' width='38' height='85' rx='16' fill='#2b1a14'/><rect x='330' y='455' width='38' height='85' rx='16' fill='#2b1a14'/>\n<g class='wiggle' data-cx='235' data-cy='215'><path d='M220 225 L175 75 L290 175 Z' fill='#2b1a14' stroke='#2b1a14' stroke-width='5' stroke-linejoin='round'/><path d='M228 210 L195 110 L270 178 Z' fill='#f6c9b0'/></g>\n<g class='wiggle' data-cx='365' data-cy='215'><path d='M380 225 L425 75 L310 175 Z' fill='#2b1a14' stroke='#2b1a14' stroke-width='5' stroke-linejoin='round'/><path d='M372 210 L405 110 L330 178 Z' fill='#f6c9b0'/></g>\n<path d='M190 250 Q200 165 300 160 Q400 165 410 250 Q405 300 360 320 L300 385 L240 320 Q195 300 190 250 Z' fill='#e0621f' stroke='#8a3510' stroke-width='5' stroke-linejoin='round'/>\n<path d='M205 275 Q240 290 268 330 L300 385 L240 322 Q208 305 205 275 Z' fill='#fffaf0'/><path d='M395 275 Q360 290 332 330 L300 385 L360 322 Q392 305 395 275 Z' fill='#fffaf0'/>\n<g class='blink' data-cx='257' data-cy='255'><ellipse cx='257' cy='255' rx='17' ry='15' fill='#f2a91c' stroke='#2b1a14' stroke-width='3'/><ellipse cx='257' cy='256' rx='5' ry='12' fill='#1a100c'/><circle cx='263' cy='249' r='4' fill='#fff'/></g>\n<g class='blink' data-cx='343' data-cy='255'><ellipse cx='343' cy='255' rx='17' ry='15' fill='#f2a91c' stroke='#2b1a14' stroke-width='3'/><ellipse cx='343' cy='256' rx='5' ry='12' fill='#1a100c'/><circle cx='349' cy='249' r='4' fill='#fff'/></g>\n<circle cx='232' cy='300' r='11' fill='#ff8fa0' opacity='.6'/><circle cx='368' cy='300' r='11' fill='#ff8fa0' opacity='.6'/>\n<ellipse cx='300' cy='370' rx='14' ry='10' fill='#1a100c'/>\n<path d='M288 386 Q300 394 312 386' fill='none' stroke='#1a100c' stroke-width='3.5' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿El zorro caza con <span class='hl'>brújula</span>?",
+   "sub": "El zorro y el sabueso (1981)",
+   "narration": "¿Sabías que el zorro caza mejor cuando salta hacia el noreste?",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='120' fill='#fff' stroke='#2b2d42' stroke-width='10'/><circle cx='150' cy='150' r='96' fill='#e8f4fb'/>\n<text x='150' y='68' font-size='40' font-weight='900' text-anchor='middle' fill='#d62828' font-family='Arial'>N</text>\n<text x='150' y='262' font-size='34' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>S</text>\n<text x='242' y='162' font-size='34' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>E</text>\n<text x='58' y='162' font-size='34' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>O</text>\n<g transform='rotate(45 150 150)'><path d='M150 70 L168 150 L132 150 Z' fill='#d62828'/><path d='M150 230 L168 150 L132 150 Z' fill='#8d99ae'/></g><circle cx='150' cy='150' r='10' fill='#2b2d42'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En la película, es <span class='hl'>amigo del sabueso</span>",
+   "narration": "En la película, un zorrito es amigo de un perro de caza.",
+   "anim": "bob"
+  },
+  {
+   "text": "Oye un ratón <span class='hl'>bajo la nieve</span>",
+   "badge": "30 m",
+   "sub": "aunque esté bajo casi 1 m de nieve",
+   "narration": "El zorro real oye a un ratón a treinta metros, bajo la nieve.",
+   "anim": "left",
+   "prop": "<path d='M20 250 Q60 150 150 160 Q240 150 280 250 Z' fill='#fff' stroke='#9fc3d9' stroke-width='6'/>\n<g opacity='.9'><ellipse cx='150' cy='225' rx='42' ry='22' fill='#9a8a7a' stroke='#5a4a3a' stroke-width='4'/><circle cx='120' cy='210' r='12' fill='#9a8a7a' stroke='#5a4a3a' stroke-width='4'/><circle cx='112' cy='222' r='4' fill='#1a100c'/><path d='M192 228 Q225 235 235 215' fill='none' stroke='#5a4a3a' stroke-width='4'/></g>\n<path d='M40 60 Q70 40 60 90 M80 50 Q120 20 105 80' fill='none' stroke='#2b2d42' stroke-width='7' stroke-linecap='round'/>\n<path d='M195 70 Q215 55 210 95 M230 55 Q260 40 250 100' fill='none' stroke='#2b2d42' stroke-width='7' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Salta y cae <span class='hl'>de cabeza</span>",
+   "badge": "hasta 5 m",
+   "narration": "Salta en arco y cae de cabeza.",
+   "anim": "jump"
+  },
+  {
+   "text": "84 zorros, <span class='hl'>casi 600 saltos</span>",
+   "sub": "estudio en Chequia (Biology Letters, 2011)",
+   "narration": "Científicos checos vieron casi seiscientos saltos de zorros.",
+   "anim": "walk"
+  },
+  {
+   "text": "Hacia el <span class='hl'>noreste</span>: atrapa casi 3 de 4",
+   "badge": "73 %",
+   "narration": "Hacia el noreste, atrapaban su presa casi tres de cada cuatro veces.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='120' fill='#fff' stroke='#2b2d42' stroke-width='10'/><circle cx='150' cy='150' r='96' fill='#e8f4fb'/>\n<text x='150' y='68' font-size='40' font-weight='900' text-anchor='middle' fill='#d62828' font-family='Arial'>N</text>\n<text x='150' y='262' font-size='34' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>S</text>\n<text x='242' y='162' font-size='34' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>E</text>\n<text x='58' y='162' font-size='34' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>O</text>\n<g transform='rotate(45 150 150)'><path d='M150 70 L168 150 L132 150 Z' fill='#d62828'/><path d='M150 230 L168 150 L132 150 Z' fill='#8d99ae'/></g><circle cx='150' cy='150' r='10' fill='#2b2d42'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En casi todas las demás: <span class='hl'>menos de 1 de 5</span>",
+   "badge": "18 %",
+   "narration": "En casi todas las demás direcciones, menos de una de cada cinco.",
+   "anim": "shake"
+  },
+  {
+   "text": "Usaría el <span class='hl'>campo magnético</span> como mira",
+   "sub": "se cree que sí; todavía se investiga",
+   "narration": "Se cree que usa el campo magnético de la Tierra como mira.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='90' fill='#3a86c8' stroke='#2b2d42' stroke-width='8'/><path d='M100 90 Q130 80 140 110 Q120 140 95 130 Z M160 150 Q200 140 210 175 Q185 215 160 200 Z' fill='#5cb85c'/>\n<g fill='none' stroke='#d62828' stroke-width='6' stroke-dasharray='14 10'><path d='M150 60 Q20 150 150 240'/><path d='M150 60 Q280 150 150 240'/><path d='M150 60 Q-60 150 150 240'/><path d='M150 60 Q360 150 150 240'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
