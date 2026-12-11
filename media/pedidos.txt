@@ -41,3 +41,4 @@ gallina|Gallus gallus domesticus|4|5|chicken flying
 gallina-b|Gallus gallus domesticus|2|6|Gallus gallus domesticus
 gallina-c|Gallus gallus|2|6|hens
 toro|Bos taurus|4|5|bull cattle
+koala|Phascolarctos cinereus|4|5|koala
