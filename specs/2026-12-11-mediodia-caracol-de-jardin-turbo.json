@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-11-mediodia-caracol-de-jardin-turbo",
+ "style": "classic",
+ "animal": "caracol de jardín",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el caracol más rápido del mundo tardó 2 minutos en avanzar 33 cm? En Turbo un caracol de jardín sueña con las 500 millas de Indianápolis; en la vida real el récord es de Archie (1995) y a ese ritmo un kilómetro le tomaría más de 4 días. Eso sí: su lengua tiene miles de dientes diminutos. ¿Qué película revisamos ahora? 👇 #curiosidades #animales #caracol #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Caracol real vs Turbo: ¿qué tan rápido es? 🎬",
+ "ytTitle": "Caracol real: el más rápido tarda 2 minutos en 33 cm (Turbo) 🐌 #Shorts",
+ "animalSvg": "<ellipse cx='300' cy='520' rx='210' ry='16' fill='#000' opacity='.15'/>\n<path d='M95 505 Q90 470 140 462 L420 455 Q470 450 485 420 L500 360 Q510 320 545 325 Q585 332 580 380 L565 450 Q555 505 470 510 Z' fill='#b7a48c' stroke='#5c4a38' stroke-width='5' stroke-linejoin='round'/>\n<path d='M120 500 Q300 492 470 498' fill='none' stroke='#9c8a72' stroke-width='6' stroke-linecap='round'/>\n<g class='wiggle' data-cx='530' data-cy='335'><path d='M522 335 Q505 260 492 205' fill='none' stroke='#8f7c64' stroke-width='14' stroke-linecap='round'/><circle cx='490' cy='198' r='20' fill='#2b1a14'/><circle cx='484' cy='191' r='7' fill='#fff'/></g>\n<g class='wiggle' data-cx='550' data-cy='335'><path d='M552 335 Q565 262 580 208' fill='none' stroke='#8f7c64' stroke-width='14' stroke-linecap='round'/><circle cx='582' cy='200' r='20' fill='#2b1a14'/><circle cx='576' cy='193' r='7' fill='#fff'/></g>\n<path d='M568 395 Q590 400 596 388' fill='none' stroke='#8f7c64' stroke-width='9' stroke-linecap='round'/>\n<path d='M528 402 Q545 414 560 402' fill='none' stroke='#5c4a38' stroke-width='5' stroke-linecap='round'/>\n<ellipse cx='562' cy='372' rx='13' ry='8' fill='#f4a6a6' opacity='.8'/>\n<circle cx='275' cy='330' r='150' fill='#a86b2d' stroke='#5c3a1a' stroke-width='6'/>\n<path d='M275 180 A150 150 0 0 1 425 330' fill='none' stroke='#5c3a1a' stroke-width='18' opacity='.5'/>\n<path d='M140 380 A150 150 0 0 0 330 470' fill='none' stroke='#5c3a1a' stroke-width='16' opacity='.45'/>\n<path d='M275 330 m-12 0 a12 12 0 1 1 24 0 a36 36 0 1 1 -72 0 a60 60 0 1 1 120 0 a84 84 0 1 1 -168 0 a108 108 0 1 1 216 0' fill='none' stroke='#d9a35a' stroke-width='10' stroke-linecap='round'/>\n<path d='M275 330 m-12 0 a12 12 0 1 1 24 0 a36 36 0 1 1 -72 0 a60 60 0 1 1 120 0 a84 84 0 1 1 -168 0 a108 108 0 1 1 216 0' fill='none' stroke='#5c3a1a' stroke-width='3'/>\n<ellipse cx='215' cy='240' rx='30' ry='16' fill='#fff' opacity='.3' transform='rotate(-35 215 240)'/>",
+ "scenes": [
+  {
+   "text": "El caracol campeón: <span class='hl'>2 minutos</span> para 33 cm",
+   "narration": "¿Sabías que el caracol campeón tardó dos minutos en avanzar lo que mide una regla?",
+   "anim": "left",
+   "prop": "<rect x='20' y='115' width='260' height='70' rx='8' fill='#ffd166' stroke='#2b2d42' stroke-width='6'/>\n<g stroke='#2b2d42' stroke-width='4'><path d='M45 115v28M70 115v18M95 115v28M120 115v18M145 115v28M170 115v18M195 115v28M220 115v18M245 115v28M270 115v18'/></g>\n<text x='150' y='175' font-size='30' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>33 cm</text>\n<circle cx='150' cy='60' r='42' fill='#fff' stroke='#2b2d42' stroke-width='6'/><path d='M150 60 V32 M150 60 L170 70' stroke='#d62828' stroke-width='6' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En la película corre en <span class='hl'>Indianápolis</span>",
+   "sub": "Turbo (2013)",
+   "narration": "En Turbo, un caracol de jardín sueña con correr en Indianápolis.",
+   "anim": "walk"
+  },
+  {
+   "text": "El récord real: <span class='hl'>Archie</span>, 1995",
+   "sub": "Campeonato Mundial de Carreras de Caracoles, Inglaterra",
+   "narration": "El récord real es de Archie, en el mundial de carreras de caracoles.",
+   "anim": "left",
+   "prop": "<path d='M90 50 H210 V110 Q210 175 150 180 Q90 175 90 110 Z' fill='#ffd166' stroke='#2b2d42' stroke-width='7'/>\n<path d='M90 70 Q40 70 50 110 Q60 140 95 140 M210 70 Q260 70 250 110 Q240 140 205 140' fill='none' stroke='#2b2d42' stroke-width='7'/>\n<rect x='135' y='180' width='30' height='45' fill='#ffd166' stroke='#2b2d42' stroke-width='6'/><rect x='95' y='225' width='110' height='35' rx='6' fill='#8d5a2b' stroke='#2b2d42' stroke-width='6'/>\n<text x='150' y='125' font-size='44' font-weight='900' text-anchor='middle' fill='#2b2d42' font-family='Arial'>1</text>",
+   "propPos": "right"
+  },
+  {
+   "text": "A ese ritmo, 1 km le toma…",
+   "badge": "+4 días",
+   "sub": "sin parar",
+   "narration": "A ese ritmo, un kilómetro le tomaría más de cuatro días.",
+   "anim": "walk"
+  },
+  {
+   "text": "Avanza con <span class='hl'>un solo pie</span> sobre su baba",
+   "narration": "Avanza con un solo pie, deslizándose sobre su baba.",
+   "anim": "walkback"
+  },
+  {
+   "text": "Su lengua tiene <span class='hl'>miles de dientes</span>",
+   "badge": "hasta 12.000",
+   "sub": "según la especie",
+   "narration": "Pero su lengua está cubierta de miles de dientes diminutos.",
+   "anim": "left",
+   "prop": "<path d='M40 60 H260 V240 H40 Z' fill='#f4a6a6' stroke='#2b2d42' stroke-width='6' rx='20'/>\n<g fill='#fffaf0' stroke='#8a5a5a' stroke-width='2'><path d='M52 86 l9 -16 l9 16 z'/><path d='M70 86 l9 -16 l9 16 z'/><path d='M88 86 l9 -16 l9 16 z'/><path d='M106 86 l9 -16 l9 16 z'/><path d='M124 86 l9 -16 l9 16 z'/><path d='M142 86 l9 -16 l9 16 z'/><path d='M160 86 l9 -16 l9 16 z'/><path d='M178 86 l9 -16 l9 16 z'/><path d='M196 86 l9 -16 l9 16 z'/><path d='M214 86 l9 -16 l9 16 z'/><path d='M232 86 l9 -16 l9 16 z'/><path d='M52 108 l9 -16 l9 16 z'/><path d='M70 108 l9 -16 l9 16 z'/><path d='M88 108 l9 -16 l9 16 z'/><path d='M106 108 l9 -16 l9 16 z'/><path d='M124 108 l9 -16 l9 16 z'/><path d='M142 108 l9 -16 l9 16 z'/><path d='M160 108 l9 -16 l9 16 z'/><path d='M178 108 l9 -16 l9 16 z'/><path d='M196 108 l9 -16 l9 16 z'/><path d='M214 108 l9 -16 l9 16 z'/><path d='M232 108 l9 -16 l9 16 z'/><path d='M52 130 l9 -16 l9 16 z'/><path d='M70 130 l9 -16 l9 16 z'/><path d='M88 130 l9 -16 l9 16 z'/><path d='M106 130 l9 -16 l9 16 z'/><path d='M124 130 l9 -16 l9 16 z'/><path d='M142 130 l9 -16 l9 16 z'/><path d='M160 130 l9 -16 l9 16 z'/><path d='M178 130 l9 -16 l9 16 z'/><path d='M196 130 l9 -16 l9 16 z'/><path d='M214 130 l9 -16 l9 16 z'/><path d='M232 130 l9 -16 l9 16 z'/><path d='M52 152 l9 -16 l9 16 z'/><path d='M70 152 l9 -16 l9 16 z'/><path d='M88 152 l9 -16 l9 16 z'/><path d='M106 152 l9 -16 l9 16 z'/><path d='M124 152 l9 -16 l9 16 z'/><path d='M142 152 l9 -16 l9 16 z'/><path d='M160 152 l9 -16 l9 16 z'/><path d='M178 152 l9 -16 l9 16 z'/><path d='M196 152 l9 -16 l9 16 z'/><path d='M214 152 l9 -16 l9 16 z'/><path d='M232 152 l9 -16 l9 16 z'/><path d='M52 174 l9 -16 l9 16 z'/><path d='M70 174 l9 -16 l9 16 z'/><path d='M88 174 l9 -16 l9 16 z'/><path d='M106 174 l9 -16 l9 16 z'/><path d='M124 174 l9 -16 l9 16 z'/><path d='M142 174 l9 -16 l9 16 z'/><path d='M160 174 l9 -16 l9 16 z'/><path d='M178 174 l9 -16 l9 16 z'/><path d='M196 174 l9 -16 l9 16 z'/><path d='M214 174 l9 -16 l9 16 z'/><path d='M232 174 l9 -16 l9 16 z'/><path d='M52 196 l9 -16 l9 16 z'/><path d='M70 196 l9 -16 l9 16 z'/><path d='M88 196 l9 -16 l9 16 z'/><path d='M106 196 l9 -16 l9 16 z'/><path d='M124 196 l9 -16 l9 16 z'/><path d='M142 196 l9 -16 l9 16 z'/><path d='M160 196 l9 -16 l9 16 z'/><path d='M178 196 l9 -16 l9 16 z'/><path d='M196 196 l9 -16 l9 16 z'/><path d='M214 196 l9 -16 l9 16 z'/><path d='M232 196 l9 -16 l9 16 z'/><path d='M52 218 l9 -16 l9 16 z'/><path d='M70 218 l9 -16 l9 16 z'/><path d='M88 218 l9 -16 l9 16 z'/><path d='M106 218 l9 -16 l9 16 z'/><path d='M124 218 l9 -16 l9 16 z'/><path d='M142 218 l9 -16 l9 16 z'/><path d='M160 218 l9 -16 l9 16 z'/><path d='M178 218 l9 -16 l9 16 z'/><path d='M196 218 l9 -16 l9 16 z'/><path d='M214 218 l9 -16 l9 16 z'/><path d='M232 218 l9 -16 l9 16 z'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Raspa las hojas <span class='hl'>como una lima</span>",
+   "sub": "y los dientes gastados se reponen",
+   "narration": "Raspa hojas como una lima, y los dientes gastados se reponen.",
+   "anim": "left",
+   "prop": "<path d='M40 250 Q20 120 150 40 Q280 120 250 250 Q150 290 40 250 Z' fill='#5cb85c' stroke='#2e6b2e' stroke-width='6'/>\n<path d='M150 40 Q150 160 140 270' fill='none' stroke='#2e6b2e' stroke-width='5'/>\n<path d='M235 150 Q210 175 235 200 Q215 210 232 230' fill='#e8f4fb' stroke='#2e6b2e' stroke-width='5'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
