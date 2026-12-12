@@ -1,0 +1,8 @@
+{"slug":"2026-12-11-clip-koala","style":"real","rate":"+15%","animal":"koala",
+ "credit":"Videos y fotos: Classy Melissa (dominio público), Evad37 (CC0), Diliff (CC BY-SA 3.0), Till Niermann (CC BY 3.0) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/koala/v02.mp4","start":0,"text":"Duerme hasta 22 horas","narration":"Este koala duerme hasta veintidós horas al día."},
+  {"media":"media/koala/v05.mp4","start":0,"narration":"¿Por qué? Casi solo come hojas de eucalipto."},
+  {"media":"media/koala/f02.jpg","move":"in","badge":"22 h","narration":"Esas hojas son tóxicas y casi no le dan energía."},
+  {"media":"media/koala/f01.jpg","move":"left","narration":"Así que, para ahorrar fuerzas…"}
+ ]}
