@@ -1,0 +1,70 @@
+{
+ "slug": "2026-12-11-tarde-koala-sing",
+ "style": "classic",
+ "animal": "koala",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el koala tiene huellas dactilares casi iguales a las tuyas? En Sing un koala no para de trabajar, pero el real duerme hasta 22 horas al día: su eucalipto es tóxico y casi no le da energía. Y no es un oso, ¡es un marsupial! ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #koala #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Koala real vs Sing: ¿por qué duerme 22 horas? 🎬",
+ "ytTitle": "Koala real: duerme hasta 22 horas al día (Sing) 🐨 #Shorts",
+ "animalSvg": "<path d='M40 470 Q300 440 560 480 L560 510 Q300 475 40 500 Z' fill='#8d6e4a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><g class='wiggle' data-cx='500' data-cy='470'><path d='M500 470 Q540 420 590 410' fill='none' stroke='#8d6e4a' stroke-width='14' stroke-linecap='round'/><ellipse cx='580' cy='400' rx='30' ry='12' fill='#7fae7a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' transform='rotate(-25 580 400)'/><ellipse cx='545' cy='430' rx='26' ry='10' fill='#6a9a68' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' transform='rotate(20 545 430)'/></g><ellipse cx='300' cy='370' rx='135' ry='120' fill='#8e9aa6' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='300' cy='395' rx='80' ry='80' fill='#e9e4dc' stroke='none'/><ellipse cx='200' cy='470' rx='50' ry='30' fill='#8e9aa6' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='400' cy='470' rx='50' ry='30' fill='#8e9aa6' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M175 360 Q150 430 200 455' fill='none' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M425 360 Q450 430 400 455' fill='none' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><g class='wiggle' data-cx='175' data-cy='190'><circle cx='160' cy='175' r='70' fill='#8e9aa6' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='162' cy='180' r='42' fill='#f3efe8' stroke='none'/></g><g class='wiggle' data-cx='425' data-cy='190'><circle cx='440' cy='175' r='70' fill='#8e9aa6' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='438' cy='180' r='42' fill='#f3efe8' stroke='none'/></g><ellipse cx='300' cy='225' rx='125' ry='108' fill='#9aa6b2' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><g class='blink' data-cx='248' data-cy='215'><circle cx='248' cy='215' r='17' fill='#2b2d42'/><circle cx='254' cy='209' r='6' fill='#fff'/></g><g class='blink' data-cx='352' data-cy='215'><circle cx='352' cy='215' r='17' fill='#2b2d42'/><circle cx='358' cy='209' r='6' fill='#fff'/></g><path d='M300 205 Q338 210 336 255 Q332 290 300 292 Q268 290 264 255 Q262 210 300 205 Z' fill='#3a3d4a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='288' cy='228' rx='9' ry='14' fill='#6b6f80'/><circle cx='222' cy='262' r='16' fill='#f4a6b4' opacity='0.8'/><circle cx='378' cy='262' r='16' fill='#f4a6b4' opacity='0.8'/><path d='M285 305 Q300 315 315 305' fill='none' stroke='#2b2d42' stroke-width='6' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "Huellas casi <span class='hl'>iguales a las tuyas</span>",
+   "sub": "Sing (2016)",
+   "narration": "¿Sabías que este animal tiene huellas dactilares casi iguales a las tuyas?",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='155' rx='95' ry='125' fill='#f6d7c3' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='150' cy='165' rx='18' ry='23' fill='none' stroke='#b07a62' stroke-width='6'/><ellipse cx='150' cy='165' rx='36' ry='46' fill='none' stroke='#b07a62' stroke-width='6'/><ellipse cx='150' cy='165' rx='54' ry='70' fill='none' stroke='#b07a62' stroke-width='6'/><ellipse cx='150' cy='165' rx='72' ry='93' fill='none' stroke='#b07a62' stroke-width='6'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En la película, <span class='hl'>no para de trabajar</span>",
+   "narration": "En la película Sing, un koala dirige un teatro y no para ni un segundo.",
+   "anim": "jump"
+  },
+  {
+   "text": "El koala real duerme <span class='hl'>hasta 22 horas</span>",
+   "badge": "22 h",
+   "narration": "Pero el koala real duerme hasta veintidós horas al día.",
+   "anim": "sleep"
+  },
+  {
+   "text": "Come <span class='hl'>eucalipto</span>: tóxico y pobre",
+   "sub": "casi no le da energía",
+   "narration": "Come casi solo hojas de eucalipto, que son tóxicas y dan muy poca energía.",
+   "anim": "left",
+   "prop": "<path d='M150 30 L150 280' stroke='#6b4f32' stroke-width='10' fill='none' stroke-linecap='round'/><ellipse cx='105' cy='90' rx='60' ry='20' fill='#7fae7a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' transform='rotate(-35 105 90)'/><ellipse cx='195' cy='140' rx='60' ry='20' fill='#6a9a68' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' transform='rotate(35 195 140)'/><ellipse cx='105' cy='200' rx='60' ry='20' fill='#8bbf85' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' transform='rotate(-35 105 200)'/><ellipse cx='195' cy='250' rx='55' ry='18' fill='#7fae7a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round' transform='rotate(35 195 250)'/><circle cx='240' cy='60' r='38' fill='#ffd166' stroke='#2b2d42' stroke-width='8'/><path d='M240 38 L240 66 M240 80 L240 84' stroke='#2b2d42' stroke-width='9' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Duerme para <span class='hl'>ahorrar energía</span>",
+   "narration": "Así que duerme para ahorrar fuerzas mientras digiere, abrazado a una rama.",
+   "anim": "sleep"
+  },
+  {
+   "text": "No es un oso: es <span class='hl'>marsupial</span>",
+   "sub": "con bolsa, como el canguro",
+   "narration": "Y no es un oso: es un marsupial, con bolsa como el canguro.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='160' rx='110' ry='100' fill='#c9a27e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M70 150 Q150 230 230 150' fill='#a9825f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='170' r='30' fill='#9aa6b2' stroke='#2b2d42' stroke-width='6'/><circle cx='140' cy='165' r='5' fill='#2b2d42'/><circle cx='160' cy='165' r='5' fill='#2b2d42'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Huellas que <span class='hl'>podrían confundirse</span>",
+   "sub": "único no primate con huellas así",
+   "narration": "Sus huellas se parecen tanto a las humanas que un científico advirtió que podrían confundirse.",
+   "anim": "zoom"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
