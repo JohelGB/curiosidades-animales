@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-12-manana-gorila-king-kong",
+ "style": "classic",
+ "animal": "gorila",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que los gorilas de verdad no se golpean el pecho con los puños? En King Kong lo hace con los puños cerrados, pero el gorila real usa las manos ahuecadas y se oye a más de 1 km. Cuanto más grande, más grave suena. Y casi nunca bebe agua. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #gorila #primates #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Gorila real vs King Kong: ¿se golpea con los puños? 🎬",
+ "ytTitle": "Gorila real: su pecho se oye a más de 1 km (King Kong) 🦍 #Shorts",
+ "animalSvg": "<ellipse cx='300' cy='540' rx='210' ry='22' fill='#000' opacity='0.15'/><path d='M180 430 Q160 520 220 530 L280 530 Q290 480 270 430 Z' fill='#2f2f38' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M420 430 Q440 520 380 530 L320 530 Q310 480 330 430 Z' fill='#2f2f38' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M170 300 Q300 250 430 300 Q470 400 420 470 Q300 500 180 470 Q130 400 170 300 Z' fill='#2f2f38' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M185 305 Q300 258 415 305 Q428 325 412 338 Q300 290 188 338 Q172 325 185 305 Z' fill='#a7adb5' stroke='none'/><path d='M215 330 Q300 300 385 330 Q395 400 300 420 Q205 400 215 330 Z' fill='#47464f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><g class='flap' data-cx='175' data-cy='310'><path d='M175 300 Q100 360 110 470 Q112 520 150 525 Q190 525 185 480 Q180 400 215 340 Z' fill='#2f2f38' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='150' cy='520' rx='40' ry='24' fill='#55535f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/></g><g class='flap' data-cx='425' data-cy='310'><path d='M425 300 Q500 360 490 470 Q488 520 450 525 Q410 525 415 480 Q420 400 385 340 Z' fill='#2f2f38' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='450' cy='520' rx='40' ry='24' fill='#55535f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/></g><path d='M300 70 Q380 80 400 170 Q420 260 300 280 Q180 260 200 170 Q220 80 300 70 Z' fill='#2f2f38' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='200' cy='190' r='20' fill='#55535f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='400' cy='190' r='20' fill='#55535f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M300 140 Q370 140 378 200 Q385 265 300 268 Q215 265 222 200 Q230 140 300 140 Z' fill='#55535f' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M232 178 Q265 160 298 176 Q332 160 368 178' fill='none' stroke='#2b2d42' stroke-width='10' stroke-linecap='round'/><g class='blink' data-cx='265' data-cy='200'><circle cx='265' cy='200' r='17' fill='#3b2414'/><circle cx='271' cy='194' r='6' fill='#fff'/></g><g class='blink' data-cx='335' data-cy='200'><circle cx='335' cy='200' r='17' fill='#3b2414'/><circle cx='341' cy='194' r='6' fill='#fff'/></g><path d='M278 222 Q300 210 322 222 Q326 240 300 242 Q274 240 278 222 Z' fill='#3a3944' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='290' cy='233' rx='5' ry='4' fill='#1e1e26'/><ellipse cx='310' cy='233' rx='5' ry='4' fill='#1e1e26'/><path d='M280 254 Q300 262 320 254' fill='none' stroke='#2b2d42' stroke-width='6' stroke-linecap='round'/><ellipse cx='245' cy='240' rx='14' ry='8' fill='#ff8fa3' opacity='0.55'/><ellipse cx='355' cy='240' rx='14' ry='8' fill='#ff8fa3' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "¡Así <span class='hl'>NO</span> se golpea el pecho!",
+   "sub": "King Kong (1933)",
+   "narration": "¿Sabías que los gorilas de verdad no se golpean el pecho con los puños?",
+   "anim": "shake"
+  },
+  {
+   "text": "En la película: <span class='hl'>puños cerrados</span>",
+   "narration": "En King Kong, el gorila gigante se golpea el pecho con los puños cerrados.",
+   "anim": "jump"
+  },
+  {
+   "text": "El real usa <span class='hl'>manos ahuecadas</span>",
+   "sub": "como un tambor",
+   "narration": "Pero el gorila real usa las manos ahuecadas, como un tambor.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='110' rx='110' ry='38' fill='#f4d35e' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M40 110 L40 220 Q150 270 260 220 L260 110 Q150 160 40 110 Z' fill='#e76f51' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M70 130 L110 240 M150 148 L150 252 M230 130 L190 240' stroke='#2b2d42' stroke-width='6'/><path d='M60 50 Q40 30 60 15 M240 50 Q260 30 240 15 M150 40 L150 10' fill='none' stroke='#ffffff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Se oye a <span class='hl'>más de 1 km</span>",
+   "badge": "+1 km",
+   "sub": "casi 10 canchas de fútbol",
+   "narration": "Se oye a más de un kilómetro: casi diez canchas de fútbol.",
+   "anim": "left",
+   "prop": "<path d='M60 150 Q90 120 60 90 M100 190 Q160 150 100 60 M140 230 Q230 150 140 20' fill='none' stroke='#ffe066' stroke-width='14' stroke-linecap='round'/><circle cx='40' cy='120' r='18' fill='#ffe066' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Más grande, <span class='hl'>sonido más grave</span>",
+   "sub": "estudio en Ruanda (2021)",
+   "narration": "Y no es un farol: cuanto más grande es el gorila, más grave suena su pecho.",
+   "anim": "zoom"
+  },
+  {
+   "text": "Come <span class='hl'>más de 18 kg</span> de plantas",
+   "badge": "18 kg al día",
+   "narration": "Un macho adulto come más de dieciocho kilos de plantas al día.",
+   "anim": "left",
+   "prop": "<path d='M150 280 L150 60' stroke='#4e7a2a' stroke-width='12' stroke-linecap='round'/><path d='M150 90 Q60 40 40 110 Q100 140 150 90 Z' fill='#6ab04c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 90 Q240 40 260 110 Q200 140 150 90 Z' fill='#6ab04c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 170 Q60 120 40 190 Q100 220 150 170 Z' fill='#7fc95a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 170 Q240 120 260 190 Q200 220 150 170 Z' fill='#7fc95a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 60 Q120 10 150 0 Q180 10 150 60 Z' fill='#8fd16a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Casi <span class='hl'>nunca bebe agua</span>!",
+   "sub": "sus plantas son casi mitad agua",
+   "narration": "Y casi nunca bebe agua: sus plantas son casi mitad agua.",
+   "anim": "left",
+   "prop": "<path d='M150 30 Q230 140 230 190 Q230 270 150 270 Q70 270 70 190 Q70 140 150 30 Z' fill='#4fc3f7' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='120' cy='180' rx='14' ry='26' fill='#fff' opacity='0.7'/><path d='M40 40 L260 260' stroke='#e63946' stroke-width='18' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
