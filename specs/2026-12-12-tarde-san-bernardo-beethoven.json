@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-12-tarde-san-bernardo-beethoven",
+ "style": "classic",
+ "animal": "San Bernardo",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 El barrilito de brandy del San Bernardo… ¡es un mito! En Beethoven (1992) un San Bernardo gigante revoluciona a una familia, pero sus antepasados eran perros de rescate en el paso del Gran San Bernardo, en los Alpes suizos. El más famoso, Barry, ayudó a salvar a unas 40 personas, y el barril lo inventó un pintor de 17 años en un cuadro de 1820. ¿Tú también creías lo del barril? 👇 #curiosidades #animales #sanbernardo #perros #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "San Bernardo real vs Beethoven: ¿llevaba barril de brandy? 🎬",
+ "animalSvg": "<g class='tail' data-cx='400' data-cy='500'><path d='M395 505 Q480 515 505 455 Q520 410 492 392 Q470 420 470 445 Q455 480 395 470 Z' fill='#b8612b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M492 392 Q520 410 505 455 Q498 430 482 418 Z' fill='#fbf6ee'/></g><path d='M180 540 Q155 440 210 365 Q300 315 390 365 Q445 440 420 540 Q300 565 180 540 Z' fill='#b8612b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M236 380 Q300 350 364 380 L360 540 Q300 556 240 540 Z' fill='#fbf6ee'/><path d='M232 420 L236 535 Q268 552 296 535 L300 455 L304 535 Q332 552 364 535 L368 420 Z' fill='#fbf6ee' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='262' cy='542' rx='40' ry='21' fill='#fbf6ee' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='338' cy='542' rx='40' ry='21' fill='#fbf6ee' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M250 534 V552 M272 534 V552 M326 534 V552 M348 534 V552' stroke='#3a1f0e' stroke-width='4'/><g class='wiggle' data-cx='200' data-cy='170'><path d='M205 160 Q160 165 150 230 Q148 290 190 300 Q215 290 222 230 Z' fill='#7a3a16' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/></g><g class='wiggle' data-cx='400' data-cy='170'><path d='M395 160 Q440 165 450 230 Q452 290 410 300 Q385 290 378 230 Z' fill='#7a3a16' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/></g><path d='M300 118 Q392 118 408 200 Q418 270 392 318 Q350 365 300 365 Q250 365 208 318 Q182 270 192 200 Q208 118 300 118 Z' fill='#b8612b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M285 122 Q300 118 315 122 L318 250 L282 250 Z' fill='#fbf6ee'/><path d='M232 292 Q238 248 300 244 Q362 248 368 292 Q366 352 300 360 Q234 352 232 292 Z' fill='#fbf6ee' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='248' cy='222' rx='38' ry='32' fill='#7a3a16'/><ellipse cx='352' cy='222' rx='38' ry='32' fill='#7a3a16'/><g class='blink' data-cx='250' data-cy='222'><ellipse cx='250' cy='222' rx='22' ry='21' fill='#fff' stroke='#3a1f0e' stroke-width='5'/><circle cx='253' cy='225' r='15' fill='#5a3216'/><circle cx='253' cy='225' r='8' fill='#1a0d06'/><circle cx='258' cy='217' r='6' fill='#fff'/></g><g class='blink' data-cx='350' data-cy='222'><ellipse cx='350' cy='222' rx='22' ry='21' fill='#fff' stroke='#3a1f0e' stroke-width='5'/><circle cx='347' cy='225' r='15' fill='#5a3216'/><circle cx='347' cy='225' r='8' fill='#1a0d06'/><circle cx='352' cy='217' r='6' fill='#fff'/></g><path d='M272 270 Q300 256 328 270 Q326 294 300 298 Q274 294 272 270 Z' fill='#1a0d06'/><ellipse cx='290' cy='271' rx='7' ry='4' fill='#fff' opacity='.7'/><path d='M300 298 V314 Q276 336 252 316 M300 314 Q324 336 348 316' fill='none' stroke='#3a1f0e' stroke-width='5' stroke-linecap='round'/><path d='M288 322 Q300 344 312 322 Z' fill='#f0788c'/><ellipse cx='222' cy='290' rx='15' ry='9' fill='#ff8fa3' opacity='.6'/><ellipse cx='378' cy='290' rx='15' ry='9' fill='#ff8fa3' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "El barril del <span class='hl'>San Bernardo</span>… ¡es un mito!",
+   "narration": "¿El San Bernardo con barril de brandy? Nunca existió.",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película, un <span class='hl'>gigante en casa</span>",
+   "narration": "En Beethoven, un San Bernardo gigante enloquece a una familia.",
+   "anim": "bob",
+   "sub": "Beethoven (1992)"
+  },
+  {
+   "text": "Su origen: <span class='hl'>los Alpes suizos</span>",
+   "narration": "Pero la raza viene de los Alpes suizos, a casi dos mil quinientos metros.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='138' fill='#bfe3ff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M20 230 L110 80 L160 150 L195 105 L285 230 Q150 300 20 230 Z' fill='#7d8aa0' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M110 80 L85 122 L105 115 L120 130 L135 112 Z M195 105 L178 132 L195 126 L208 138 Z' fill='#fff'/><path d='M150 200 h40 v30 h-40 z' fill='#a0522d' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M145 200 l25 -18 l25 18 z' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "2.500 m",
+   "sub": "paso del Gran San Bernardo"
+  },
+  {
+   "text": "Su trabajo: <span class='hl'>guiar en la tormenta</span>",
+   "narration": "Guiaban a viajeros perdidos en tormentas de nieve.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='138' fill='#5a6f8f' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='70' cy='80' r='9' fill='#fff'/><circle cx='120' cy='60' r='7' fill='#fff'/><circle cx='200' cy='70' r='10' fill='#fff'/><circle cx='240' cy='120' r='8' fill='#fff'/><circle cx='90' cy='140' r='8' fill='#fff'/><circle cx='170' cy='120' r='6' fill='#fff'/><circle cx='60' cy='200' r='10' fill='#fff'/><circle cx='230' cy='200' r='9' fill='#fff'/><circle cx='130' cy='210' r='7' fill='#fff'/><circle cx='190' cy='170' r='8' fill='#fff'/><path d='M95 250 L150 175 L205 250' fill='none' stroke='#ffd447' stroke-width='12' stroke-linecap='round'/><path d='M125 120 h50 v40 h-50 z' fill='#a0522d' stroke='#1d2b36' stroke-width='5'/><rect x='140' y='132' width='20' height='16' fill='#ffd447'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Barry: <span class='hl'>unas 40 vidas</span>",
+   "narration": "El más famoso, Barry, ayudó a salvar a unas cuarenta personas.",
+   "anim": "walk",
+   "badge": "≈40 vidas",
+   "sub": "vivió de 1800 a 1814"
+  },
+  {
+   "text": "¿Y el barril? <span class='hl'>¡Salió de un cuadro!</span>",
+   "narration": "¿Y el barril? Lo pintó un chico de diecisiete años, en mil ochocientos veinte.",
+   "anim": "left",
+   "prop": "<rect x='20' y='30' width='260' height='220' rx='10' fill='#d4a017' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='42' y='52' width='216' height='176' fill='#d9e6ef'/><path d='M42 190 Q150 160 258 190 V228 H42 Z' fill='#fff'/><ellipse cx='150' cy='170' rx='60' ry='30' fill='#b8612b'/><circle cx='105' cy='150' r='24' fill='#b8612b'/><rect x='128' y='178' width='34' height='24' rx='8' fill='#c9853f' stroke='#1d2b36' stroke-width='4'/>",
+   "propPos": "right",
+   "sub": "Edwin Landseer, 1820"
+  },
+  {
+   "text": "Barry era <span class='hl'>mucho más chico</span>",
+   "narration": "Y Barry pesaba unos cuarenta kilos: hoy llegan a ochenta.",
+   "anim": "left",
+   "prop": "<path d='M150 60 V255 M80 255 H220' stroke='#1d2b36' stroke-width='12' stroke-linecap='round'/><path d='M40 120 L260 90' stroke='#1d2b36' stroke-width='10' stroke-linecap='round'/><path d='M40 120 L15 175 H85 Z' fill='#ffd447' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M260 90 L235 145 H285 Z' fill='#ffd447' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='60' r='14' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "40 kg vs hasta 80",
+   "sub": "hoy está en el museo de Berna"
+  },
+  {
+   "text": "¿Tú creías lo del <span class='hl'>barril</span>?",
+   "narration": "¿Tú también creías lo del barril?",
+   "anim": "jump",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
