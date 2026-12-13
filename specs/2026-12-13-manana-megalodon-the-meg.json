@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-13-manana-megalodon-the-meg",
+ "style": "classic",
+ "animal": "megalodón",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 ¿Podría un megalodón seguir vivo en la fosa de las Marianas, como en Megalodón (The Meg)? No: se extinguió hace unos 3,6 millones de años, era de aguas cálidas y en el fondo del mar casi no hay comida. Y se cree que sus crías nacían de unos 2 metros… comiéndose a sus hermanos. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #megalodon #tiburones #prehistoria #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Megalodón real vs The Meg: ¿podría seguir vivo? 🎬",
+ "ytTitle": "Megalodón real: no podría vivir en la fosa de las Marianas (The Meg) 🎬 #Shorts",
+ "animalSvg": "<g transform='translate(300 300) scale(1.08) translate(-300 -300)'><g class='tail' data-cx='130' data-cy='300'><path d='M135 300 L45 190 Q70 260 85 300 Q70 345 50 405 Z' fill='#3e546d'/></g><path d='M280 232 Q300 170 335 135 Q340 190 365 228 Z' fill='#3e546d'/><path d='M80 300 Q200 215 385 222 Q505 228 548 292 Q525 330 440 345 Q300 372 160 332 Q110 318 80 300Z' fill='#56708c'/><path d='M175 330 Q320 365 450 343 Q515 330 546 296 Q520 338 440 352 Q300 378 175 330Z' fill='#dfe8f0'/><path d='M170 330 Q300 300 470 318 Q520 318 546 296 Q522 335 445 350 Q300 375 170 330Z' fill='#dfe8f0'/><path d='M395 262 q-8 25 0 50 M410 262 q-8 25 0 50 M425 264 q-8 22 0 45' stroke='#3e546d' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M455 316 Q492 336 530 312 Q495 326 455 316Z' fill='#7a1f2b'/><path d='M462 318 l6 14 l6 -14 Z' fill='#fff'/><path d='M474 318 l6 14 l6 -14 Z' fill='#fff'/><path d='M486 318 l6 14 l6 -14 Z' fill='#fff'/><path d='M498 318 l6 14 l6 -14 Z' fill='#fff'/><path d='M510 318 l6 14 l6 -14 Z' fill='#fff'/><g class='blink' data-cy='268'><ellipse cx='478' cy='268' rx='19' ry='21' fill='#fff'/><circle cx='484' cy='272' r='12' fill='#1d2b36'/><circle cx='480' cy='265' r='4.5' fill='#fff'/></g><ellipse cx='500' cy='298' rx='13' ry='7' fill='#ff8fab' opacity='.7'/><g class='flap' data-cx='330' data-cy='342'><path d='M305 345 Q285 400 255 438 Q330 410 375 350 Z' fill='#3e546d'/></g><path d='M200 330 L180 360 L230 338 Z' fill='#3e546d'/></g>",
+ "scenes": [
+  {
+   "text": "¿Megalodón <span class='hl'>vivo</span> en el fondo del mar?",
+   "sub": "Megalodón / The Meg (2018)",
+   "narration": "¿Podría un megalodón esconderse en el fondo del mar?",
+   "anim": "shake"
+  },
+  {
+   "text": "En la película: <span class='hl'>escondido en el abismo</span>",
+   "sub": "fosa de las Marianas",
+   "narration": "En Megalodón, sobrevive escondido en la fosa de las Marianas.",
+   "anim": "left",
+   "prop": "<rect x='40' y='20' width='220' height='260' rx='30' fill='#0b1d3a' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><circle cx='100' cy='90' r='8' fill='#9ad1ff' opacity='.6'/><circle cx='190' cy='150' r='6' fill='#9ad1ff' opacity='.6'/><circle cx='130' cy='210' r='5' fill='#9ad1ff' opacity='.6'/><path d='M90 250 Q150 230 210 250' fill='none' stroke='#5c677d' stroke-width='10' stroke-linecap='round'/><path d='M150 60 L150 200 M120 170 L150 200 L180 170' fill='none' stroke='#ffffff' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "El real <span class='hl'>se extinguió</span>",
+   "badge": "hace 3,6 millones",
+   "narration": "Pero el real se extinguió hace tres millones seiscientos mil años.",
+   "anim": "bob"
+  },
+  {
+   "text": "Vivía en <span class='hl'>aguas cálidas</span>",
+   "sub": "el fondo del mar es helado",
+   "narration": "Vivía en aguas cálidas, y el fondo del mar es helado.",
+   "anim": "left",
+   "prop": "<path d='M150 150 L275 150' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L25 150' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L150 275' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L150 25' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L237 237' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L63 237' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L237 63' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><path d='M150 150 L63 63' stroke='#ffb703' stroke-width='14' stroke-linecap='round'/><circle cx='150' cy='150' r='72' fill='#ffd166' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Abajo <span class='hl'>casi no hay comida</span>",
+   "sub": "la fosa mide casi 11 km de hondo",
+   "narration": "Y allá abajo no hay comida para un gigante así.",
+   "anim": "tiny"
+  },
+  {
+   "text": "Ni un <span class='hl'>diente reciente</span>",
+   "sub": "dientes de hasta 18 cm",
+   "narration": "Y no hay ni un diente suyo más reciente.",
+   "anim": "left",
+   "prop": "<path d='M60 60 Q150 30 240 60 L235 90 Q200 180 150 280 Q100 180 65 90 Z' fill='#d9c7a3' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M70 80 Q150 60 230 80' fill='none' stroke='#8d7b5a' stroke-width='8'/><path d='M110 120 Q120 170 150 230' fill='none' stroke='#fff' stroke-width='8' opacity='.6' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Bebés de <span class='hl'>unos 2 metros</span>",
+   "badge": "≈ 2 m al nacer",
+   "sub": "más grandes que una persona",
+   "narration": "Lo más loco: se cree que sus crías nacían de unos dos metros.",
+   "anim": "zoom"
+  },
+  {
+   "text": "¡Se comían a <span class='hl'>sus hermanos</span>!",
+   "sub": "dentro de su mamá (hipótesis)",
+   "narration": "¡Y quizá se comían a sus hermanos antes de nacer!",
+   "anim": "shake"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
