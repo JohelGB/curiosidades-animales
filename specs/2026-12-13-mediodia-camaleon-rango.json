@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-13-mediodia-camaleon-rango",
+ "style": "classic",
+ "animal": "camaleón",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que la lengua del camaleón arranca más rápido que un auto deportivo? En Rango un camaleón se pierde en el desierto de Mojave, pero los reales viven sobre todo en África y Madagascar. Un camaleón del tamaño de un pulgar lanza la lengua a 2,5 veces su cuerpo con una aceleración de 264 veces la gravedad: de 0 a 96 km/h en una centésima de segundo. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #camaleon #reptiles #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Camaleón real vs Rango: ¿lengua más rápida que un auto? 🎬",
+ "ytTitle": "Camaleón real: su lengua arranca más rápido que un auto (Rango) 🦎 #Shorts",
+ "animalSvg": "<path d='M40 452 Q300 438 570 452 L570 474 Q300 462 40 476 Z' fill='#8d6e4a' stroke='#2b2d42' stroke-width='6' stroke-linejoin='round'/>\n<path d='M520 455 Q545 420 575 415' fill='none' stroke='#8d6e4a' stroke-width='12' stroke-linecap='round'/>\n<ellipse cx='572' cy='410' rx='22' ry='11' fill='#7cb342' stroke='#2b2d42' stroke-width='4'/>\n<g class='tail' data-cx='200' data-cy='390'>\n <path d='M205 385 Q130 395 125 455 Q122 515 178 515 Q225 513 224 472 Q222 442 193 445 Q170 450 176 474' fill='none' stroke='#2b2d42' stroke-width='36' stroke-linecap='round'/>\n <path d='M205 385 Q130 395 125 455 Q122 515 178 515 Q225 513 224 472 Q222 442 193 445 Q170 450 176 474' fill='none' stroke='#26b5a8' stroke-width='24' stroke-linecap='round'/>\n <path d='M150 405 L160 425 M128 455 L150 458 M150 503 L162 486 M210 500 L196 486' stroke='#ff7a45' stroke-width='8' stroke-linecap='round'/>\n</g>\n<g stroke-linecap='round'>\n <path d='M245 395 L228 452' stroke='#2b2d42' stroke-width='34'/><path d='M245 395 L228 452' stroke='#26b5a8' stroke-width='22'/>\n <path d='M370 385 L392 452' stroke='#2b2d42' stroke-width='34'/><path d='M370 385 L392 452' stroke='#26b5a8' stroke-width='22'/>\n</g>\n<g fill='#26b5a8' stroke='#2b2d42' stroke-width='5'><ellipse cx='216' cy='458' rx='15' ry='11'/><ellipse cx='240' cy='462' rx='15' ry='11'/><ellipse cx='380' cy='462' rx='15' ry='11'/><ellipse cx='404' cy='458' rx='15' ry='11'/></g>\n<path d='M180 345 Q185 235 300 225 Q395 220 425 290 Q435 360 360 398 Q280 428 212 410 Q176 392 180 345 Z' fill='#26b5a8' stroke='#2b2d42' stroke-width='6' stroke-linejoin='round'/>\n<path d='M200 255 l10 -14 l8 12 l12 -14 l8 12 l12 -14 l8 12 l12 -14 l8 12 l12 -14 l8 12 l12 -14 l8 13' fill='#26b5a8' stroke='#2b2d42' stroke-width='5' stroke-linejoin='round'/>\n<g fill='none' stroke='#ff7a45' stroke-width='14' stroke-linecap='round'>\n <path d='M235 255 Q225 320 245 395'/><path d='M290 240 Q280 320 298 405'/><path d='M345 238 Q338 310 352 395'/>\n</g>\n<path d='M198 365 Q300 405 405 340' fill='none' stroke='#e8fff7' stroke-width='12' stroke-linecap='round'/>\n<path d='M385 245 Q400 200 448 205 Q500 212 525 262 Q540 300 515 322 Q490 340 455 336 Q415 332 398 305 Z' fill='#26b5a8' stroke='#2b2d42' stroke-width='6' stroke-linejoin='round'/>\n<path d='M450 330 Q490 338 520 312' fill='none' stroke='#e8fff7' stroke-width='10' stroke-linecap='round'/>\n<path d='M478 318 Q505 318 528 296' fill='none' stroke='#2b2d42' stroke-width='5' stroke-linecap='round'/>\n<g class='blink' data-cx='452' data-cy='268'>\n <circle cx='452' cy='268' r='34' fill='#26b5a8' stroke='#2b2d42' stroke-width='6'/>\n <circle cx='452' cy='268' r='22' fill='none' stroke='#ff7a45' stroke-width='6'/>\n <circle cx='460' cy='266' r='13' fill='#1e1e22'/><circle cx='464' cy='261' r='5' fill='#fff'/>\n</g>\n<ellipse cx='500' cy='300' rx='13' ry='7' fill='#f4a7b9' opacity='0.8'/>",
+ "scenes": [
+  {
+   "text": "Su lengua le gana <span class='hl'>a un auto deportivo</span>",
+   "sub": "Rango (2011)",
+   "narration": "¿Sabías que la lengua del camaleón arranca más rápido que un auto deportivo?",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película: <span class='hl'>perdido en el desierto</span>",
+   "narration": "En Rango, un camaleón mascota se pierde en el desierto.",
+   "anim": "left",
+   "prop": "<g stroke='#2b2d42' stroke-width='6' stroke-linejoin='round' fill='#6a9a3c'><rect x='130' y='60' width='44' height='220' rx='22'/><path d='M130 170 L95 170 Q75 170 75 150 L75 110 Q75 92 92 92 Q108 92 108 110 L108 140 L130 140 Z'/><path d='M174 200 L210 200 Q228 200 228 180 L228 130 Q228 112 212 112 Q196 112 196 130 L196 170 L174 170 Z'/></g><path d='M20 285 L280 285' stroke='#c9a063' stroke-width='12' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Ni siquiera son <span class='hl'>de América</span>",
+   "badge": "África y Madagascar",
+   "narration": "Pero los reales ni son de América: casi todos viven en África y Madagascar.",
+   "anim": "walk"
+  },
+  {
+   "text": "Colores para <span class='hl'>presumir</span>",
+   "sub": "nanocristales en la piel",
+   "narration": "Y cambian de color estirando nanocristales de su piel, para cortejar o retar rivales.",
+   "anim": "left",
+   "prop": "<g stroke='#2b2d42' stroke-width='6'><circle cx='90' cy='90' r='40' fill='#26b5a8'/><circle cx='200' cy='90' r='40' fill='#ff7a45'/><circle cx='90' cy='200' r='40' fill='#ffe066'/><circle cx='200' cy='200' r='40' fill='#e53935'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Un ojo <span class='hl'>para cada lado</span>",
+   "narration": "Cada ojo se mueve por separado: mira dos cosas a la vez.",
+   "anim": "left",
+   "prop": "<g stroke='#2b2d42' stroke-width='6'><circle cx='80' cy='150' r='50' fill='#26b5a8'/><circle cx='220' cy='150' r='50' fill='#26b5a8'/></g><circle cx='52' cy='130' r='16' fill='#1e1e22'/><circle cx='248' cy='172' r='16' fill='#1e1e22'/><path d='M40 70 L10 40 M260 230 L290 260' stroke='#ffe066' stroke-width='10' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Su lengua mide <span class='hl'>2,5 cuerpos</span>",
+   "badge": "2,5 veces su cuerpo",
+   "sub": "del tamaño de un pulgar",
+   "narration": "Uno del tamaño de tu pulgar lanza la lengua a dos veces y media su cuerpo.",
+   "anim": "left",
+   "prop": "<path d='M0 150 L190 150' stroke='#2b2d42' stroke-width='22' stroke-linecap='round'/><path d='M0 150 L190 150' stroke='#f48fb1' stroke-width='12' stroke-linecap='round'/><circle cx='205' cy='150' r='24' fill='#f48fb1' stroke='#2b2d42' stroke-width='6'/><g stroke='#2b2d42' stroke-width='5' stroke-linecap='round'><ellipse cx='252' cy='150' rx='28' ry='14' fill='#8d6e4a'/><path d='M240 160 L230 185 M258 162 L268 186 M272 140 L295 105 M276 146 L298 120'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>0 a 96 km/h</span> en un instante",
+   "badge": "0,01 segundos",
+   "sub": "264 veces la gravedad",
+   "narration": "¡De cero a noventa y seis kilómetros por hora en una centésima de segundo!",
+   "anim": "shake"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
