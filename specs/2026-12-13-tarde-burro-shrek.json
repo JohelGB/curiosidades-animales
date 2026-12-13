@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-13-tarde-burro-shrek",
+ "style": "classic",
+ "animal": "burro",
+ "habitat": "desert",
+ "rate": "+15%",
+ "caption": "🎬 ¿Los burros son tercos? ¡Para nada! En Shrek (2001) el burro no para de hablar, pero el burro real, cuando se frena, está revisando si hay peligro. Viene del asno salvaje africano del desierto, su rebuzno se oye hasta a 3 km y hay granjeros que lo usan para cuidar ovejas: persigue coyotes y perros. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #burro #shrek #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Burro real vs Shrek: ¿de verdad es terco? 🎬",
+ "animalSvg": "<g class='tail' data-cx='400' data-cy='470'><path d='M400 470 Q470 480 480 540' fill='none' stroke='#6b4426' stroke-width='12' stroke-linecap='round'/><path d='M470 525 Q500 560 478 585 Q455 570 462 530 Z' fill='#2e1c10' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/></g><path d='M175 545 Q160 430 215 385 Q300 350 385 385 Q440 430 425 545 Q300 565 175 545 Z' fill='#8a5a34' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><path d='M245 440 Q300 425 355 440 L350 545 Q300 556 250 545 Z' fill='#efe4d2'/><rect x='238' y='455' width='46' height='100' rx='16' fill='#8a5a34' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><rect x='316' y='455' width='46' height='100' rx='16' fill='#8a5a34' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><rect x='236' y='538' width='50' height='26' rx='8' fill='#2e1c10' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><rect x='314' y='538' width='50' height='26' rx='8' fill='#2e1c10' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><g class='wiggle' data-cx='250' data-cy='195'><ellipse cx='225' cy='120' rx='32' ry='92' transform='rotate(-14 225 120)' fill='#8a5a34' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><ellipse cx='227' cy='128' rx='15' ry='62' transform='rotate(-14 227 128)' fill='#e8c9a8'/><path d='M235 32 Q218 20 205 40 Q215 50 238 50 Z' fill='#2e1c10'/></g><g class='wiggle' data-cx='350' data-cy='195'><ellipse cx='375' cy='120' rx='32' ry='92' transform='rotate(14 375 120)' fill='#8a5a34' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><ellipse cx='373' cy='128' rx='15' ry='62' transform='rotate(14 373 128)' fill='#e8c9a8'/><path d='M365 32 Q382 20 395 40 Q385 50 362 50 Z' fill='#2e1c10'/></g><ellipse cx='300' cy='255' rx='100' ry='95' fill='#8a5a34' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><path d='M275 168 Q285 140 300 160 Q315 138 325 168 Q300 182 275 168 Z' fill='#3a2414'/><ellipse cx='300' cy='345' rx='74' ry='58' fill='#efe4d2' stroke='#3a2414' stroke-width='6' stroke-linejoin='round'/><ellipse cx='262' cy='245' rx='30' ry='30' fill='#efe4d2'/><ellipse cx='338' cy='245' rx='30' ry='30' fill='#efe4d2'/><g class='blink' data-cx='262' data-cy='245'><circle cx='262' cy='245' r='20' fill='#2a1a10'/><circle cx='269' cy='237' r='7' fill='#fff'/></g><g class='blink' data-cx='338' data-cy='245'><circle cx='338' cy='245' r='20' fill='#2a1a10'/><circle cx='345' cy='237' r='7' fill='#fff'/></g><ellipse cx='225' cy='300' rx='18' ry='11' fill='#f4a3a3' opacity='0.8'/><ellipse cx='375' cy='300' rx='18' ry='11' fill='#f4a3a3' opacity='0.8'/><ellipse cx='278' cy='338' rx='9' ry='13' fill='#3a2414'/><ellipse cx='322' cy='338' rx='9' ry='13' fill='#3a2414'/><path d='M275 375 Q300 392 325 375' fill='none' stroke='#3a2414' stroke-width='6' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿El burro es <span class='hl'>terco</span>? ¡Para nada!",
+   "narration": "¿Los burros son tercos? La ciencia dice que no.",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película, <span class='hl'>un burro parlanchín</span>",
+   "narration": "En Shrek, el burro no para de hablar.",
+   "anim": "bob",
+   "sub": "Shrek (2001)"
+  },
+  {
+   "text": "Si se frena… <span class='hl'>está pensando</span>",
+   "narration": "Si un burro real se frena, está revisando si hay peligro.",
+   "anim": "shake",
+   "sub": "investiga antes de reaccionar"
+  },
+  {
+   "text": "Viene del <span class='hl'>desierto africano</span>",
+   "narration": "Viene del asno salvaje del desierto africano.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='138' fill='#ffe8a8' stroke='#1d2b36' stroke-width='6'/><circle cx='150' cy='110' r='45' fill='#ffb627' stroke='#1d2b36' stroke-width='6'/><path d='M20 210 Q80 165 150 200 Q220 230 285 190 L285 230 Q220 290 150 286 Q60 280 20 240 Z' fill='#e0a95f' stroke='#1d2b36' stroke-width='6'/><path d='M90 175 V230 M90 195 Q75 192 75 180 M90 205 Q105 200 105 188' stroke='#3f8f4a' stroke-width='10' stroke-linecap='round' fill='none'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Su rebuzno llega a <span class='hl'>3 km</span>",
+   "narration": "Su rebuzno se oye a tres kilómetros: ¡casi treinta canchas de fútbol!",
+   "anim": "left",
+   "prop": "<path d='M60 150 Q90 110 60 70' fill='none' stroke='#ffb627' stroke-width='14' stroke-linecap='round'/><path d='M110 190 Q170 150 110 30' fill='none' stroke='#ffb627' stroke-width='14' stroke-linecap='round'/><path d='M160 230 Q250 150 160 0' fill='none' stroke='#ffb627' stroke-width='14' stroke-linecap='round' opacity='0.7'/>",
+   "propPos": "right",
+   "badge": "3 km"
+  },
+  {
+   "text": "Trabajo extra: <span class='hl'>cuidar ovejas</span>",
+   "narration": "Y hay granjeros que lo ponen a cuidar ovejas.",
+   "anim": "left",
+   "prop": "<g><ellipse cx='75' cy='240' rx='10' ry='30' fill='#2b2b2b'/><ellipse cx='125' cy='245' rx='10' ry='30' fill='#2b2b2b'/><ellipse cx='185' cy='245' rx='10' ry='30' fill='#2b2b2b'/><ellipse cx='225' cy='240' rx='10' ry='30' fill='#2b2b2b'/><circle cx='90' cy='160' r='50' fill='#fff' stroke='#1d2b36' stroke-width='6'/><circle cx='150' cy='140' r='55' fill='#fff' stroke='#1d2b36' stroke-width='6'/><circle cx='210' cy='160' r='50' fill='#fff' stroke='#1d2b36' stroke-width='6'/><ellipse cx='150' cy='190' rx='95' ry='50' fill='#fff'/><ellipse cx='60' cy='175' rx='38' ry='32' fill='#3a3a3a' stroke='#1d2b36' stroke-width='6'/><circle cx='50' cy='168' r='7' fill='#fff'/><circle cx='51' cy='167' r='3' fill='#000'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Persigue <span class='hl'>coyotes</span>!",
+   "narration": "Persigue a coyotes y perros, y los golpea con las patas delanteras.",
+   "anim": "jump",
+   "sub": "se para en dos patas"
+  },
+  {
+   "text": "<span class='hl'>7 de cada 10</span>: buenos guardianes",
+   "narration": "En Canadá, siete de cada diez burros guardianes salieron buenos o excelentes.",
+   "anim": "bob",
+   "badge": "70 %",
+   "sub": "estudio de Ontario, 1995"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span>?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
