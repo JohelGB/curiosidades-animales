@@ -1,0 +1,8 @@
+{"slug":"2026-12-12-clip-san-bernardo","style":"real","rate":"+15%","animal":"San Bernardo",
+ "credit":"Videos y fotos: Polygoon Hollands Nieuws / Beeld en Geluid (dominio público), Daniel Steger (CC BY-SA 2.5), PxHere (CC0), BKP (CC BY-SA 3.0) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/san-bernardo/v01.mp4","start":1.5,"text":"El barril es un mito","narration":"¿Barril de brandy al cuello? Los San Bernardo de rescate nunca lo llevaron."},
+  {"media":"media/san-bernardo/f03.jpg","move":"in","badge":"1820","narration":"Ese barril salió de un cuadro de mil ochocientos veinte."},
+  {"media":"media/san-bernardo/f02.jpg","move":"left","narration":"Lo pintó un artista inglés de diecisiete años."},
+  {"media":"media/san-bernardo/f04.jpg","move":"right","narration":"Así que, la próxima vez que veas este barril…"}
+ ]}
