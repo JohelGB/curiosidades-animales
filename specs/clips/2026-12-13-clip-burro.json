@@ -1,0 +1,8 @@
+{"slug":"2026-12-13-clip-burro","style":"real","rate":"+15%","animal":"burro",
+ "credit":"Videos y fotos: Сергій Ковальов (CC BY-SA 4.0), Jiel Beaumadier (CC BY-SA 4.0), G. Severeyns (dominio público), Lilly M (CC BY-SA 3.0) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/burro/v03.mp4","start":0,"text":"El burro no es terco","narration":"¿Un burro terco? No: cuando se frena, está revisando si hay peligro."},
+  {"media":"media/burro/f04.jpg","move":"in","narration":"Primero investiga qué pasa, y después decide si huir."},
+  {"media":"media/burro/f03.jpg","move":"right","narration":"Lo heredó del asno salvaje del desierto africano."},
+  {"media":"media/burro/f02.jpg","move":"left","narration":"Así que, la próxima vez que un burro se frene…"}
+ ]}
