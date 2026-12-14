@@ -44,3 +44,4 @@ toro|Bos taurus|4|5|bull cattle
 koala|Phascolarctos cinereus|4|5|koala
 san-bernardo|Saint Bernard dog|4|5|Saint Bernard dog
 burro|Equus asinus|4|5|donkey
+conejo|Oryctolagus cuniculus|4|5|European rabbit
