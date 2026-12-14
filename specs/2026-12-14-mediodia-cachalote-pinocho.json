@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-14-mediodia-cachalote-pinocho",
+ "style": "classic",
+ "animal": "cachalote",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 En Pinocho (1940) a Geppetto se lo traga una ballena… pero en el libro original de 1883 era un tiburón gigante de un kilómetro. Disney lo cambió por un cachalote, y el cachalote real tiene el cerebro más grande del planeta y duerme flotando de pie. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #cachalote #ballenas #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Cachalote real vs Pinocho: ¿de verdad duerme de pie? 🎬",
+ "ytTitle": "Cachalote real: el cerebro más grande y duerme de pie (Pinocho) 🎬 #Shorts",
+ "ytText": "En el libro original de Pinocho (1883) el monstruo que se traga a Geppetto era un tiburón gigante; Disney lo convirtió en un cachalote. El cachalote real tiene el cerebro más grande del planeta (unos 9 kg), clics de hasta 230 decibeles y duerme flotando en vertical cerca de la superficie. Síguenos para más curiosidades animales.\n#Shorts #cachalote #ballenas #curiosidades #sabiasque #datoscuriosos #animales #peliculas",
+ "animalSvg": "<g><ellipse cx='300' cy='470' rx='230' ry='14' fill='#000' opacity='.10'/><g class='tail' data-cx='95' data-cy='330'><path d='M100 330 Q70 290 20 255 Q45 320 40 330 Q45 345 20 410 Q70 370 100 340 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='7' stroke-linejoin='round'/></g><path d='M90 335 Q150 290 250 245 Q300 215 420 215 Q560 215 565 300 Q565 390 470 400 Q330 410 200 380 Q130 365 90 335 Z' fill='#6a7d98' stroke='#1f2a3a' stroke-width='8' stroke-linejoin='round'/><path d='M330 395 Q440 405 520 385 Q510 370 470 368 Q400 372 330 380 Z' fill='#d9e1ec' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/><g fill='#d9e1ec' fill-opacity='.85'><path d='M340 360 L520 352' stroke='#1f2a3a' stroke-width='4'/></g><g fill='none' stroke='#9fb2c8' stroke-width='4'><circle cx='420' cy='255' r='9'/><circle cx='445' cy='240' r='7'/><circle cx='470' cy='258' r='8'/><circle cx='495' cy='245' r='6'/><path d='M200 300 q20 -8 40 0 M230 320 q20 -8 40 0'/></g><g class='flap' data-cx='300' data-cy='385'><path d='M300 385 Q285 435 250 455 Q320 445 335 390 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/></g><circle cx='440' cy='335' r='13' fill='#ff9aa2' opacity='.75'/><g class='blink' data-cx='405' data-cy='310'><circle cx='405' cy='310' r='19' fill='#fff' stroke='#2b2b2b' stroke-width='4'/><circle cx='409' cy='312' r='11' fill='#2b2b2b'/><circle cx='413' cy='306' r='4.5' fill='#fff'/></g><path d='M530 200 q10 -30 0 -50 M545 200 q20 -25 25 -45' fill='none' stroke='#bfe6ff' stroke-width='7' stroke-linecap='round'/></g>",
+ "scenes": [
+  {
+   "text": "En Pinocho, ¿era <span class='hl'>una ballena</span>?",
+   "narration": "¿La ballena de Pinocho? En el libro original ni siquiera era ballena.",
+   "anim": "pop"
+  },
+  {
+   "text": "En el libro: <span class='hl'>un tiburón gigante</span>",
+   "narration": "En el libro de mil ochocientos ochenta y tres era un tiburón de un kilómetro de largo.",
+   "anim": "bob",
+   "badge": "1 km",
+   "sub": "Collodi, 1883"
+  },
+  {
+   "text": "Disney lo hizo <span class='hl'>cachalote</span>",
+   "narration": "Disney lo cambió por un cachalote, la ballena con dientes más grande.",
+   "anim": "walk",
+   "sub": "Pinocho (1940)"
+  },
+  {
+   "text": "El cerebro <span class='hl'>más grande</span> del planeta",
+   "narration": "Y el cachalote real tiene el cerebro más grande del planeta: unos nueve kilos.",
+   "anim": "left",
+   "prop": "<path d='M70 170 Q55 100 120 85 Q150 55 195 80 Q250 85 245 150 Q260 210 200 225 Q160 250 115 225 Q60 220 70 170 Z' fill='#f4a7b9' stroke='#1d2b36' stroke-width='8'/><path d='M110 110 Q140 130 120 160 M160 95 Q150 140 185 160 M200 120 Q215 160 190 195 M100 185 Q135 175 150 205' fill='none' stroke='#c96f86' stroke-width='7' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "9 kg",
+   "sub": "más de 5 veces el nuestro"
+  },
+  {
+   "text": "Clics de <span class='hl'>230 decibeles</span>",
+   "narration": "Sus clics se han medido en doscientos treinta decibeles bajo el agua.",
+   "anim": "left",
+   "prop": "<g fill='none' stroke='#ffd23f' stroke-width='12' stroke-linecap='round'><path d='M60 150 h20'/><path d='M110 100 Q150 150 110 200'/><path d='M150 70 Q215 150 150 230'/><path d='M190 40 Q280 150 190 260'/></g>",
+   "propPos": "right",
+   "badge": "230 dB"
+  },
+  {
+   "text": "Y duerme… <span class='hl'>¡de pie!</span>",
+   "narration": "Pero lo más raro: duerme flotando en vertical, quieto, cerca de la superficie.",
+   "anim": "left",
+   "prop": "<g transform='translate(-55 0)'><g transform='rotate(-90 150 150) translate(150 150) scale(0.58) translate(-300 -310)'><g><ellipse cx='300' cy='470' rx='230' ry='14' fill='#000' opacity='.10'/><g class='tail' data-cx='95' data-cy='330'><path d='M100 330 Q70 290 20 255 Q45 320 40 330 Q45 345 20 410 Q70 370 100 340 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='7' stroke-linejoin='round'/></g><path d='M90 335 Q150 290 250 245 Q300 215 420 215 Q560 215 565 300 Q565 390 470 400 Q330 410 200 380 Q130 365 90 335 Z' fill='#6a7d98' stroke='#1f2a3a' stroke-width='8' stroke-linejoin='round'/><path d='M330 395 Q440 405 520 385 Q510 370 470 368 Q400 372 330 380 Z' fill='#d9e1ec' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/><g fill='#d9e1ec' fill-opacity='.85'><path d='M340 360 L520 352' stroke='#1f2a3a' stroke-width='4'/></g><g fill='none' stroke='#9fb2c8' stroke-width='4'><circle cx='420' cy='255' r='9'/><circle cx='445' cy='240' r='7'/><circle cx='470' cy='258' r='8'/><circle cx='495' cy='245' r='6'/><path d='M200 300 q20 -8 40 0 M230 320 q20 -8 40 0'/></g><g class='flap' data-cx='300' data-cy='385'><path d='M300 385 Q285 435 250 455 Q320 445 335 390 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/></g><circle cx='440' cy='335' r='13' fill='#ff9aa2' opacity='.75'/><g class='blink' data-cx='405' data-cy='310'><circle cx='405' cy='310' r='19' fill='#fff' stroke='#2b2b2b' stroke-width='4'/><circle cx='409' cy='312' r='11' fill='#2b2b2b'/><circle cx='413' cy='306' r='4.5' fill='#fff'/></g><path d='M530 200 q10 -30 0 -50 M545 200 q20 -25 25 -45' fill='none' stroke='#bfe6ff' stroke-width='7' stroke-linecap='round'/></g></g></g><g transform='translate(60 25)'><g transform='rotate(-90 150 150) translate(150 150) scale(0.50) translate(-300 -310)'><g><ellipse cx='300' cy='470' rx='230' ry='14' fill='#000' opacity='.10'/><g class='tail' data-cx='95' data-cy='330'><path d='M100 330 Q70 290 20 255 Q45 320 40 330 Q45 345 20 410 Q70 370 100 340 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='7' stroke-linejoin='round'/></g><path d='M90 335 Q150 290 250 245 Q300 215 420 215 Q560 215 565 300 Q565 390 470 400 Q330 410 200 380 Q130 365 90 335 Z' fill='#6a7d98' stroke='#1f2a3a' stroke-width='8' stroke-linejoin='round'/><path d='M330 395 Q440 405 520 385 Q510 370 470 368 Q400 372 330 380 Z' fill='#d9e1ec' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/><g fill='#d9e1ec' fill-opacity='.85'><path d='M340 360 L520 352' stroke='#1f2a3a' stroke-width='4'/></g><g fill='none' stroke='#9fb2c8' stroke-width='4'><circle cx='420' cy='255' r='9'/><circle cx='445' cy='240' r='7'/><circle cx='470' cy='258' r='8'/><circle cx='495' cy='245' r='6'/><path d='M200 300 q20 -8 40 0 M230 320 q20 -8 40 0'/></g><g class='flap' data-cx='300' data-cy='385'><path d='M300 385 Q285 435 250 455 Q320 445 335 390 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/></g><circle cx='440' cy='335' r='13' fill='#ff9aa2' opacity='.75'/><g class='blink' data-cx='405' data-cy='310'><circle cx='405' cy='310' r='19' fill='#fff' stroke='#2b2b2b' stroke-width='4'/><circle cx='409' cy='312' r='11' fill='#2b2b2b'/><circle cx='413' cy='306' r='4.5' fill='#fff'/></g><path d='M530 200 q10 -30 0 -50 M545 200 q20 -25 25 -45' fill='none' stroke='#bfe6ff' stroke-width='7' stroke-linecap='round'/></g></g></g><path d='M10 40 Q75 25 150 40 T290 40' fill='none' stroke='#bfe6ff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Univ. de St Andrews, 2008"
+  },
+  {
+   "text": "Ni notaron <span class='hl'>el barco</span>",
+   "narration": "En un estudio, ni reaccionaron a un barco, hasta que los tocó sin querer.",
+   "anim": "left",
+   "prop": "<path d='M40 170 L260 170 L225 220 L75 220 Z' fill='#e0663a' stroke='#1d2b36' stroke-width='8' stroke-linejoin='round'/><rect x='120' y='120' width='70' height='50' fill='#fff' stroke='#1d2b36' stroke-width='7'/><path d='M10 235 Q75 215 150 235 T290 235' fill='none' stroke='#bfe6ff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
