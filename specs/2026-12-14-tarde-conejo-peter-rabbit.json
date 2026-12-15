@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-14-tarde-conejo-peter-rabbit",
+ "style": "classic",
+ "animal": "conejo",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Zanahorias todos los días? ¡Mala idea! En Peter Rabbit (2018) el conejo vive robando verduras, pero el conejo real necesita sobre todo pasto y heno (85 % de su dieta): la zanahoria tiene mucha azúcar y es solo un premio. Sus dientes crecen unos 2 mm por semana y masticar heno los desgasta. Y se come unas cacas blandas especiales llenas de vitaminas B. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #conejo #mascotas #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Conejo real vs Peter Rabbit: ¿de verdad ama las zanahorias? 🎬",
+ "animalSvg": "<g class='tail' data-cx='410' data-cy='470'><circle cx='425' cy='470' r='38' fill='#fff' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/></g><path d='M180 545 Q150 420 230 375 Q300 345 370 375 Q450 420 420 545 Q300 565 180 545 Z' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='300' cy='470' rx='70' ry='75' fill='#f1e6d6'/><ellipse cx='205' cy='540' rx='62' ry='26' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='395' cy='540' rx='62' ry='26' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='262' cy='520' rx='22' ry='30' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='338' cy='520' rx='22' ry='30' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><g class='wiggle' data-cx='255' data-cy='200'><ellipse cx='240' cy='105' rx='36' ry='105' transform='rotate(-10 240 105)' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='241' cy='112' rx='17' ry='75' transform='rotate(-10 241 112)' fill='#f3b8b0'/><path d='M222 10 Q240 0 258 12' stroke='#5a4030' stroke-width='10' fill='none' stroke-linecap='round'/></g><g class='wiggle' data-cx='345' data-cy='200'><ellipse cx='360' cy='105' rx='36' ry='105' transform='rotate(10 360 105)' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='359' cy='112' rx='17' ry='75' transform='rotate(10 359 112)' fill='#f3b8b0'/><path d='M342 12 Q360 0 378 10' stroke='#5a4030' stroke-width='10' fill='none' stroke-linecap='round'/></g><ellipse cx='300' cy='275' rx='115' ry='100' fill='#a07a58' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='300' cy='325' rx='62' ry='45' fill='#f1e6d6'/><g class='blink' data-cx='250' data-cy='260'><circle cx='250' cy='260' r='24' fill='#2a1a10'/><circle cx='258' cy='251' r='8' fill='#fff'/></g><g class='blink' data-cx='350' data-cy='260'><circle cx='350' cy='260' r='24' fill='#2a1a10'/><circle cx='358' cy='251' r='8' fill='#fff'/></g><ellipse cx='225' cy='310' rx='20' ry='12' fill='#f4a3a3' opacity='0.8'/><ellipse cx='375' cy='310' rx='20' ry='12' fill='#f4a3a3' opacity='0.8'/><path d='M286 305 L314 305 L300 320 Z' fill='#e88a8a' stroke='#3a2a1e' stroke-width='4' stroke-linejoin='round'/><path d='M300 320 V332 M300 332 Q288 344 276 336 M300 332 Q312 344 324 336' fill='none' stroke='#3a2a1e' stroke-width='5' stroke-linecap='round'/><rect x='290' y='338' width='20' height='20' rx='4' fill='#fff' stroke='#3a2a1e' stroke-width='4'/><path d='M240 318 L180 305 M240 328 L178 335 M360 318 L420 305 M360 328 L422 335' stroke='#5a4030' stroke-width='3' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿Zanahorias diario? <span class='hl'>¡Mala idea!</span>",
+   "narration": "¿Zanahorias todos los días para un conejo? Mala idea.",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película, <span class='hl'>roba verduras</span>",
+   "narration": "En Peter Rabbit, el conejo vive robando verduras.",
+   "anim": "walk",
+   "sub": "Peter Rabbit (2018)"
+  },
+  {
+   "text": "El cuento nació de <span class='hl'>un conejo real</span>",
+   "narration": "El cuento nació en mil ochocientos noventa y tres, de un conejo real.",
+   "anim": "left",
+   "prop": "<path d='M150 70 Q90 40 30 60 V250 Q90 230 150 260 Q210 230 270 250 V60 Q210 40 150 70 Z' fill='#fff' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M150 70 V260' stroke='#1d2b36' stroke-width='5'/><path d='M55 100 Q95 90 130 105 M55 140 Q95 130 130 145 M55 180 Q95 170 130 185 M170 105 Q205 90 245 100 M170 145 Q205 130 245 140' stroke='#9bb' stroke-width='6' fill='none' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "1893"
+  },
+  {
+   "text": "La zanahoria: <span class='hl'>mucha azúcar</span>",
+   "narration": "Pero la zanahoria tiene mucha azúcar: es solo un premio.",
+   "anim": "left",
+   "prop": "<path d='M150 40 L120 0 M150 40 L150 -5 M150 40 L180 0' stroke='#3f8f4a' stroke-width='16' stroke-linecap='round' transform='translate(0 30)'/><path d='M110 85 Q150 55 190 85 L158 280 Q150 292 142 280 Z' fill='#ff8a2a' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M125 130 H150 M160 175 H180 M130 215 H150' stroke='#c95f10' stroke-width='6' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Lo que necesita: <span class='hl'>pasto y heno</span>",
+   "narration": "Su comida es pasto y heno: el ochenta y cinco por ciento.",
+   "anim": "left",
+   "prop": "<rect x='30' y='110' width='240' height='160' rx='20' fill='#f2c94c' stroke='#1d2b36' stroke-width='6'/><path d='M50 140 H250 M45 180 H255 M50 220 H250' stroke='#c9a227' stroke-width='6' stroke-linecap='round'/><path d='M100 110 V270 M200 110 V270' stroke='#a0522d' stroke-width='10'/><path d='M60 110 L45 70 M90 110 L95 60 M150 110 L140 55 M210 110 L225 65 M245 110 L265 80' stroke='#e0b43a' stroke-width='6' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "85 %"
+  },
+  {
+   "text": "Sus dientes <span class='hl'>nunca dejan de crecer</span>",
+   "narration": "Sus dientes crecen dos milímetros por semana, y el heno los desgasta.",
+   "anim": "left",
+   "prop": "<path d='M95 40 H205 Q225 40 225 65 V200 Q225 250 190 270 L170 160 H130 L110 270 Q75 250 75 200 V65 Q75 40 95 40 Z' fill='#fffdf5' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M150 40 V160' stroke='#1d2b36' stroke-width='5'/><path d='M255 200 V60 M240 85 L255 60 L270 85' stroke='#ff4d6d' stroke-width='12' fill='none' stroke-linecap='round' stroke-linejoin='round'/>",
+   "propPos": "right",
+   "badge": "2 mm por semana"
+  },
+  {
+   "text": "Se come <span class='hl'>su propia caca</span>",
+   "narration": "Y además, se come unas cacas blandas llenas de vitaminas B.",
+   "anim": "left",
+   "prop": "<path d='M200 40 A115 115 0 1 0 260 230 A95 95 0 1 1 200 40 Z' fill='#ffe066' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M60 60 l8 16 16 8 -16 8 -8 16 -8 -16 -16 -8 16 -8 Z' fill='#fff'/><path d='M250 40 l6 12 12 6 -12 6 -6 12 -6 -12 -12 -6 12 -6 Z' fill='#fff'/>",
+   "propPos": "right",
+   "sub": "las hace sobre todo de noche"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
