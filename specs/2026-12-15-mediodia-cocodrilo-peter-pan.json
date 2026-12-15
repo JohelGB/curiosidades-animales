@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-15-mediodia-cocodrilo-peter-pan",
+ "style": "classic",
+ "animal": "cocodrilo",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 En Peter Pan el cocodrilo se tragó un reloj… pero los cocodrilos reales se tragan piedras a propósito: les sirven de muelas y de lastre para bucear. Y tienen el estómago más ácido de todos los vertebrados: disuelve huesos. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #cocodrilo #reptiles #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Cocodrilo real vs Peter Pan: ¿por qué se traga piedras? 🎬",
+ "ytTitle": "Cocodrilo real: se traga piedras y su estómago disuelve huesos (Peter Pan) 🐊 #Shorts",
+ "ytText": "En Peter Pan el cocodrilo se tragó un reloj, pero los cocodrilos reales se tragan piedras a propósito: como no mastican, las piedras les muelen la comida y además les sirven de lastre para bucear más tiempo. Su estómago es el más ácido registrado en un vertebrado y disuelve huesos y caparazones. Síguenos para más curiosidades animales.\n#Shorts #cocodrilo #reptiles #curiosidades #sabiasque #datoscuriosos #animales #peliculas",
+ "animalSvg": "<defs><radialGradient id='gcroc' cx='40%' cy='30%' r='80%'><stop offset='0%' stop-color='#a3a865'/><stop offset='100%' stop-color='#6b7538'/></radialGradient></defs><g class='tail' data-cx='150' data-cy='390'><path d='M160 350 Q70 330 30 250 Q60 360 150 430 Z' fill='#6b7538'/><path d='M60 300 l12 -18 l8 22 M90 330 l12 -18 l8 22 M120 352 l12 -18 l8 22' fill='#454d22'/></g><rect x='170' y='420' width='55' height='95' rx='24' fill='#454d22'/><rect x='320' y='420' width='55' height='95' rx='24' fill='#454d22'/><ellipse cx='265' cy='385' rx='150' ry='90' fill='url(#gcroc)'/><ellipse cx='275' cy='430' rx='120' ry='40' fill='#e6dfae'/><path d='M150 318 l16 -26 l16 26 M195 305 l16 -28 l16 28 M240 300 l16 -28 l16 28 M285 303 l16 -28 l16 28 M330 312 l16 -26 l16 26' fill='#454d22'/><rect x='205' y='430' width='55' height='95' rx='24' fill='#6b7538'/><rect x='350' y='430' width='55' height='95' rx='24' fill='#6b7538'/><ellipse cx='232' cy='522' rx='34' ry='12' fill='#454d22'/><ellipse cx='378' cy='522' rx='34' ry='12' fill='#454d22'/><path d='M440 285 L575 318 Q590 328 575 336 L445 352 Z' fill='#7a8443'/><path d='M445 352 L572 340 Q582 350 568 358 L450 382 Z' fill='#6e783c'/><path d='M450 350 L572 337' stroke='#454d22' stroke-width='5'/><g fill='#fffaf0'><path d='M470 348 l6 14 l6 -14z M500 345 l6 14 l6 -14z M530 342 l6 14 l6 -14z M555 339 l5 12 l5 -12z'/><path d='M485 349 l6 -14 l6 14z M515 346 l6 -14 l6 14z M545 343 l6 -14 l6 14z'/></g><circle cx='568' cy='318' r='7' fill='#454d22'/><ellipse cx='410' cy='320' rx='90' ry='80' fill='url(#gcroc)'/><ellipse cx='395' cy='250' rx='52' ry='48' fill='#6b7538'/><g class='blink' data-cy='250'><ellipse cx='398' cy='248' rx='34' ry='38' fill='#fff'/><circle cx='408' cy='255' r='19' fill='#1d2b36'/><circle cx='401' cy='245' r='7' fill='#fff'/></g><ellipse cx='430' cy='345' rx='22' ry='12' fill='#ff7f9a' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "Los cocodrilos se tragan… <span class='hl'>¡piedras!</span>",
+   "narration": "¿Sabías que los cocodrilos se tragan piedras a propósito?",
+   "anim": "pop"
+  },
+  {
+   "text": "En Peter Pan: <span class='hl'>un reloj</span>",
+   "narration": "En Peter Pan, el cocodrilo se tragó un reloj que hacía tic tac.",
+   "anim": "bob",
+   "sub": "Peter Pan (1953)"
+  },
+  {
+   "text": "El real <span class='hl'>no mastica</span>",
+   "narration": "Pero el real no mastica: traga la presa entera.",
+   "anim": "shake"
+  },
+  {
+   "text": "Piedras que hacen de <span class='hl'>muelas</span>",
+   "narration": "Las piedras en su estómago le muelen la comida, como muelas.",
+   "anim": "left",
+   "prop": "<g><ellipse cx='110' cy='190' rx='55' ry='38' fill='#8d8a85'/><ellipse cx='95' cy='178' rx='18' ry='9' fill='#b3b0aa'/><ellipse cx='195' cy='200' rx='45' ry='32' fill='#6f6c68'/><ellipse cx='185' cy='190' rx='14' ry='7' fill='#99958f'/><ellipse cx='155' cy='125' rx='40' ry='30' fill='#a29d95'/><ellipse cx='145' cy='115' rx='12' ry='6' fill='#c9c4bb'/><ellipse cx='225' cy='130' rx='28' ry='22' fill='#7d7a74'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Y de <span class='hl'>lastre</span> para bucear",
+   "narration": "Y sirven de lastre, como el cinturón de un buzo.",
+   "anim": "left",
+   "prop": "<g><rect x='20' y='40' width='260' height='230' rx='30' fill='#3a8fc7' opacity='.55'/><path d='M20 70 Q85 45 150 70 T280 70' stroke='#e8f6ff' stroke-width='8' fill='none'/><circle cx='90' cy='150' r='16' fill='none' stroke='#fff' stroke-width='5'/><circle cx='120' cy='110' r='10' fill='none' stroke='#fff' stroke-width='4'/><circle cx='200' cy='180' r='22' fill='none' stroke='#fff' stroke-width='5'/><circle cx='220' cy='125' r='9' fill='none' stroke='#fff' stroke-width='4'/><ellipse cx='150' cy='235' rx='40' ry='20' fill='#6f6c68'/><ellipse cx='105' cy='245' rx='25' ry='14' fill='#8d8a85'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Buceos <span class='hl'>mucho más largos</span>",
+   "narration": "En caimanes, alargaron sus buceos más de ochenta y ocho por ciento.",
+   "anim": "left",
+   "prop": "<g><rect x='20' y='40' width='260' height='230' rx='30' fill='#3a8fc7' opacity='.55'/><path d='M20 70 Q85 45 150 70 T280 70' stroke='#e8f6ff' stroke-width='8' fill='none'/><circle cx='90' cy='150' r='16' fill='none' stroke='#fff' stroke-width='5'/><circle cx='120' cy='110' r='10' fill='none' stroke='#fff' stroke-width='4'/><circle cx='200' cy='180' r='22' fill='none' stroke='#fff' stroke-width='5'/><circle cx='220' cy='125' r='9' fill='none' stroke='#fff' stroke-width='4'/><ellipse cx='150' cy='235' rx='40' ry='20' fill='#6f6c68'/><ellipse cx='105' cy='245' rx='25' ry='14' fill='#8d8a85'/></g>",
+   "propPos": "right",
+   "badge": "+88 %",
+   "sub": "estudio de 2019"
+  },
+  {
+   "text": "El estómago <span class='hl'>más ácido</span>",
+   "narration": "Y su estómago es el más ácido de todos los vertebrados.",
+   "anim": "left",
+   "prop": "<g><g transform='rotate(-25 150 150)'><rect x='80' y='132' width='140' height='36' rx='14' fill='#f7f1e3'/><circle cx='78' cy='128' r='24' fill='#f7f1e3'/><circle cx='78' cy='172' r='24' fill='#f7f1e3'/><circle cx='222' cy='128' r='24' fill='#f7f1e3'/><circle cx='222' cy='172' r='24' fill='#f7f1e3'/></g><path d='M150 30 q16 26 0 36 q-16 -10 0 -36z' fill='#b6e04a'/><path d='M235 60 q13 22 0 30 q-13 -8 0 -30z' fill='#b6e04a'/><path d='M60 60 q13 22 0 30 q-13 -8 0 -30z' fill='#b6e04a'/><ellipse cx='150' cy='265' rx='110' ry='18' fill='#b6e04a' opacity='.6'/></g>",
+   "propPos": "right",
+   "sub": "Animal Diversity Web"
+  },
+  {
+   "text": "¡Disuelve <span class='hl'>huesos</span>!",
+   "narration": "Disuelve hasta huesos y caparazones.",
+   "anim": "left",
+   "prop": "<g><g transform='rotate(-25 150 150)'><rect x='80' y='132' width='140' height='36' rx='14' fill='#f7f1e3'/><circle cx='78' cy='128' r='24' fill='#f7f1e3'/><circle cx='78' cy='172' r='24' fill='#f7f1e3'/><circle cx='222' cy='128' r='24' fill='#f7f1e3'/><circle cx='222' cy='172' r='24' fill='#f7f1e3'/></g><path d='M150 30 q16 26 0 36 q-16 -10 0 -36z' fill='#b6e04a'/><path d='M235 60 q13 22 0 30 q-13 -8 0 -30z' fill='#b6e04a'/><path d='M60 60 q13 22 0 30 q-13 -8 0 -30z' fill='#b6e04a'/><ellipse cx='150' cy='265' rx='110' ry='18' fill='#b6e04a' opacity='.6'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
