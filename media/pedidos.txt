@@ -46,3 +46,4 @@ san-bernardo|Saint Bernard dog|4|5|Saint Bernard dog
 burro|Equus asinus|4|5|donkey
 conejo|Oryctolagus cuniculus|4|5|European rabbit
 lenguado|Bothus lunatus|4|5|peacock flounder
+lenguado-b|Pleuronectiformes|4|5|flounder
