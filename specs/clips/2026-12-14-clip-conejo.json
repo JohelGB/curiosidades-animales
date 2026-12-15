@@ -1,0 +1,8 @@
+{"slug":"2026-12-14-clip-conejo","style":"real","rate":"+15%","animal":"conejo",
+ "credit":"Videos y fotos: Alexis Lours (CC BY 4.0), JJ Harrison (CC BY-SA 3.0), Charles J. Sharp (CC BY-SA 4.0) · Wikimedia Commons",
+ "scenes":[
+  {"media":"media/conejo/v01.mp4","start":0,"text":"Zanahorias: solo un premio","narration":"¿Zanahorias todos los días? Para un conejo tienen demasiada azúcar."},
+  {"media":"media/conejo/f01.jpg","move":"in","badge":"85 %","narration":"Lo que necesita es pasto y heno: el ochenta y cinco por ciento de su dieta."},
+  {"media":"media/conejo/v02.mp4","start":0,"narration":"Masticarlo desgasta sus dientes, que nunca dejan de crecer."},
+  {"media":"media/conejo/f03.jpg","move":"left","narration":"Así que, la próxima vez que veas un conejo con zanahoria…"}
+ ]}
