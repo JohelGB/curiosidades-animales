@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-15-manana-iguanodonte-dinosaurio",
+ "style": "classic",
+ "animal": "iguanodonte",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Un dinosaurio con el cuerno en la mano? En Dinosaurio (Disney, 2000) el héroe es un iguanodonte. El real vivió hace más de 110 millones de años y medía ~10 m. Al principio los científicos le pusieron su pincho en la nariz, hasta que en 1878 una mina de carbón en Bélgica reveló que era su pulgar. ¡Y en 1853 hubo una cena dentro de una estatua de iguanodonte! ¿Qué película revisamos ahora? 👇 #curiosidades #animales #iguanodonte #dinosaurios #prehistoria #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Iguanodonte real vs Dinosaurio: ¿cuerno en la nariz? 🎬",
+ "animalSvg": "<g class='tail' data-cx='150' data-cy='330'><path d='M170 290 Q80 290 25 230 Q70 330 175 380 Z' fill='#93ad4c' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/></g><path d='M170 400 Q160 470 175 520 L225 520 Q225 460 230 410 Z' fill='#6f8a36' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/><path d='M350 410 L345 515 L385 515 L390 410 Z' fill='#6f8a36' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/><ellipse cx='275' cy='345' rx='165' ry='105' fill='#93ad4c' stroke='#2b3a2e' stroke-width='8'/><path d='M170 380 Q270 450 400 385 Q330 430 270 432 Q210 430 170 380 Z' fill='#f1e7b2'/><path d='M200 260 q10 25 0 45 M245 248 q10 25 0 48 M290 245 q10 25 0 48 M335 252 q10 25 0 45' fill='none' stroke='#6a8233' stroke-width='12' stroke-linecap='round'/><path d='M370 300 Q410 220 450 190 L500 230 Q460 280 430 360 Z' fill='#93ad4c' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/><path d='M400 150 Q470 120 530 165 Q575 190 570 225 Q560 255 515 255 Q450 262 410 235 Q375 200 400 150 Z' fill='#93ad4c' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/><path d='M548 190 Q585 205 578 232 Q565 250 540 245 Z' fill='#e8c27a' stroke='#2b3a2e' stroke-width='6' stroke-linejoin='round'/><path d='M470 238 Q510 248 545 238' fill='none' stroke='#2b3a2e' stroke-width='5' stroke-linecap='round'/><circle cx='552' cy='203' r='5' fill='#2b3a2e'/><ellipse cx='495' cy='222' rx='17' ry='10' fill='#ff8fa3' opacity='0.7'/><g class='blink' data-cx='455' data-cy='185'><ellipse cx='455' cy='185' rx='26' ry='29' fill='#fff' stroke='#2b3a2e' stroke-width='6'/><ellipse cx='461' cy='189' rx='15' ry='19' fill='#3b2a1a'/><circle cx='455' cy='180' r='6' fill='#fff'/></g><path d='M215 380 Q190 460 215 525 L275 525 Q270 460 285 395 Z' fill='#93ad4c' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/><path d='M210 525 l-6 14 M235 525 v14 M262 525 l6 14' stroke='#2b3a2e' stroke-width='7' stroke-linecap='round'/><path d='M385 380 L400 500 L440 500 L425 380 Z' fill='#93ad4c' stroke='#2b3a2e' stroke-width='8' stroke-linejoin='round'/><path d='M432 470 L470 440 L446 490 Z' fill='#f2e3c0' stroke='#2b3a2e' stroke-width='6' stroke-linejoin='round'/><path d='M398 500 v14 M420 500 v14 M440 500 v12' stroke='#2b3a2e' stroke-width='7' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿Un dinosaurio con un <span class='hl'>cuerno… en la mano</span>?",
+   "sub": "Dinosaurio (Disney, 2000)",
+   "narration": "¿Un dinosaurio con un cuerno en la mano?",
+   "anim": "shake"
+  },
+  {
+   "text": "En la película: <span class='hl'>un iguanodonte</span>",
+   "sub": "Dinosaurio (2000)",
+   "narration": "En Dinosaurio, de Disney, el héroe es un iguanodonte.",
+   "anim": "walk"
+  },
+  {
+   "text": "Vivió hace <span class='hl'>más de 110 millones</span> de años",
+   "badge": "≈ 10 m",
+   "sub": "casi como un autobús",
+   "narration": "El real vivió hace más de ciento diez millones de años.",
+   "anim": "bob"
+  },
+  {
+   "text": "Iguanodon = <span class='hl'>«diente de iguana»</span>",
+   "sub": "Gideon Mantell, 1825",
+   "narration": "Sus dientes parecían de iguana, pero enormes: diente de iguana.",
+   "anim": "left",
+   "prop": "<path d='M90 60 L210 60 L200 220 Q150 270 100 220 Z' fill='#d9c7a3' stroke='#2b2d42' stroke-width='9' stroke-linejoin='round'/><path d='M100 80 l10 -20 l10 20 l10 -20 l10 20 l10 -20 l10 20 l10 -20 l10 20 l10 -20 l10 20' fill='none' stroke='#2b2d42' stroke-width='6'/><path d='M150 90 V230' stroke='#b9a57f' stroke-width='8'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "El pincho… <span class='hl'>¡en la nariz!</span>",
+   "sub": "así lo dibujaron primero",
+   "narration": "Hallaron un pincho y se lo pusieron en la nariz.",
+   "anim": "left",
+   "prop": "<path d='M110 250 L150 40 L190 250 Z' fill='#f2e3c0' stroke='#2b2d42' stroke-width='10' stroke-linejoin='round'/><path d='M135 200 L150 110 L165 200' fill='none' stroke='#c9b48a' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Mina de carbón: <span class='hl'>decenas de esqueletos</span>",
+   "sub": "Bélgica, 1878",
+   "narration": "Hasta que una mina de Bélgica reveló decenas de esqueletos.",
+   "anim": "left",
+   "prop": "<rect x='40' y='40' width='220' height='230' rx='20' fill='#3d3a36' stroke='#2b2d42' stroke-width='8'/><path d='M60 270 L60 120 Q150 60 240 120 L240 270' fill='#1e1c1a' stroke='#8a6a3a' stroke-width='12'/><path d='M100 230 h100 M110 200 q40 -20 80 0' stroke='#e8dcc2' stroke-width='10' stroke-linecap='round'/><circle cx='150' cy='150' r='16' fill='#ffd23f'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Era su <span class='hl'>pulgar</span>!",
+   "sub": "quizá para defenderse o abrir semillas",
+   "narration": "¡El pincho era su pulgar!",
+   "anim": "zoom"
+  },
+  {
+   "text": "¡Cenaron <span class='hl'>dentro de un iguanodonte</span>!",
+   "sub": "Crystal Palace, Londres, Nochevieja de 1853",
+   "narration": "Y en mil ochocientos cincuenta y tres, científicos cenaron dentro de una estatua suya.",
+   "anim": "left",
+   "prop": "<path d='M30 230 Q150 60 270 230 Z' fill='#93ad4c' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='50' y='225' width='200' height='18' rx='6' fill='#8a5a2b' stroke='#2b2d42' stroke-width='6'/><circle cx='110' cy='205' r='12' fill='#fff' stroke='#2b2d42' stroke-width='4'/><circle cx='190' cy='205' r='12' fill='#fff' stroke='#2b2d42' stroke-width='4'/><path d='M150 180 l-12 -40 h24 Z' fill='#ffd23f' stroke='#2b2d42' stroke-width='4'/><path d='M60 60 l10 20 M240 60 l-10 20 M150 30 v20' stroke='#ffd23f' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
