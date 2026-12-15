@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-15-tarde-lenguado-la-sirenita",
+ "style": "classic",
+ "animal": "lenguado",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 En La sirenita el pez amigo se llama Flounder (lenguado)… pero no es un lenguado. El lenguado real nace con un ojo a cada lado y, al crecer, un ojo le cruza la cabeza; luego vive acostado de lado y copia el fondo del mar en segundos. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #lenguado #animalesmarinos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Lenguado real vs La sirenita: ¿por qué se le mueve un ojo? 🎬",
+ "animalSvg": "<defs><radialGradient id='gfl' cx='45%' cy='40%' r='75%'><stop offset='0%' stop-color='#d9c4a0'/><stop offset='100%' stop-color='#a88c63'/></radialGradient></defs><g class='tail' data-cx='120' data-cy='320'><path d='M125 320 L40 255 Q25 320 40 385 Z' fill='#9c8058'/><path d='M50 280 L110 315 M50 360 L110 325' stroke='#7d6444' stroke-width='4'/></g><g class='flap' data-cx='300' data-cy='190'><path d='M140 270 Q300 120 470 250 Q300 160 140 270 Z' fill='#bfa47c'/></g><g class='flap' data-cx='300' data-cy='450'><path d='M140 370 Q300 520 470 390 Q300 480 140 370 Z' fill='#bfa47c'/></g><ellipse cx='300' cy='320' rx='185' ry='125' fill='url(#gfl)' stroke='#8a7048' stroke-width='5'/><g fill='none' stroke='#4fa3d9' stroke-width='6'><circle cx='230' cy='300' r='22'/><circle cx='300' cy='380' r='18'/><circle cx='200' cy='370' r='14'/><circle cx='320' cy='280' r='15'/><circle cx='260' cy='240' r='11'/><circle cx='380' cy='390' r='12'/></g><g fill='#7d6444' opacity='.6'><circle cx='270' cy='330' r='6'/><circle cx='350' cy='330' r='5'/><circle cx='190' cy='320' r='5'/><circle cx='250' cy='400' r='5'/></g><path d='M440 340 Q475 345 478 330' stroke='#5a4630' stroke-width='5' fill='none' stroke-linecap='round'/><g class='blink' data-cx='420' data-cy='255'><circle cx='420' cy='255' r='28' fill='#fff' stroke='#8a7048' stroke-width='4'/><circle cx='426' cy='258' r='15' fill='#1d2b36'/><circle cx='420' cy='251' r='5' fill='#fff'/></g><g class='blink' data-cx='405' data-cy='310'><circle cx='405' cy='310' r='26' fill='#fff' stroke='#8a7048' stroke-width='4'/><circle cx='411' cy='313' r='14' fill='#1d2b36'/><circle cx='405' cy='306' r='5' fill='#fff'/></g><ellipse cx='445' cy='365' rx='16' ry='9' fill='#ff7f9a' opacity='.55'/>",
+ "scenes": [
+  {
+   "text": "Un ojo que se <span class='hl'>muda</span> de lado",
+   "narration": "¿Sabías que este pez nace con un ojo a cada lado… y uno se le muda?",
+   "anim": "pop"
+  },
+  {
+   "text": "En La sirenita: <span class='hl'>Flounder</span>",
+   "narration": "En La sirenita, el amigo de la protagonista se llama Flounder: en inglés, lenguado.",
+   "anim": "bob",
+   "sub": "La sirenita (1989)"
+  },
+  {
+   "text": "¡Pero <span class='hl'>no es</span> un lenguado!",
+   "narration": "Pero ese pez amarillo con rayas azules no es un lenguado.",
+   "anim": "shake",
+   "sub": "Museo de Historia Natural de Londres"
+  },
+  {
+   "text": "Nace con <span class='hl'>un ojo a cada lado</span>",
+   "narration": "El lenguado real nace nadando derecho, con un ojo a cada lado.",
+   "anim": "left",
+   "prop": "<g transform='translate(150 155) scale(1.45) translate(-150 -155)'><path d='M150 60 Q205 150 150 250 Q95 150 150 60 Z' fill='#e8f3f7' opacity='.85' stroke='#9cc4d4' stroke-width='5'/><circle cx='118' cy='130' r='20' fill='#fff' stroke='#9cc4d4' stroke-width='4'/><circle cx='112' cy='132' r='10' fill='#1d2b36'/><circle cx='182' cy='130' r='20' fill='#fff' stroke='#9cc4d4' stroke-width='4'/><circle cx='188' cy='132' r='10' fill='#1d2b36'/><path d='M138 175 q12 8 24 0' stroke='#5a7d8a' stroke-width='4' fill='none'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Un ojo <span class='hl'>cruza</span> la cabeza!",
+   "narration": "Al crecer, su cráneo se dobla y un ojo cruza al otro lado.",
+   "anim": "left",
+   "prop": "<g transform='translate(150 150) scale(1.2) translate(-150 -150)'><path d='M70 200 Q150 40 235 170' stroke='#ffe066' stroke-width='18' fill='none' stroke-linecap='round'/><path d='M205 160 L245 185 L250 135 Z' fill='#ffe066'/><circle cx='70' cy='215' r='30' fill='#fff' stroke='#333' stroke-width='5'/><circle cx='70' cy='215' r='14' fill='#1d2b36'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Vive <span class='hl'>acostado de lado</span>",
+   "narration": "Luego se acuesta de lado en el fondo, con los dos ojos arriba.",
+   "anim": "bob"
+  },
+  {
+   "text": "Copia el <span class='hl'>fondo</span> del mar",
+   "narration": "Y cambia los dibujos de su piel para copiar el fondo en solo dos a ocho segundos.",
+   "anim": "left",
+   "prop": "<g><rect x='20' y='60' width='260' height='200' rx='28' fill='#d9c49a'/><g fill='#a88c63'><circle cx='70' cy='110' r='18'/><circle cx='150' cy='150' r='26'/><circle cx='230' cy='100' r='14'/><circle cx='90' cy='210' r='20'/><circle cx='220' cy='210' r='22'/></g><g fill='#f2e6c8'><circle cx='120' cy='95' r='9'/><circle cx='190' cy='170' r='8'/><circle cx='50' cy='160' r='7'/><circle cx='255' cy='160' r='9'/></g></g>",
+   "propPos": "right",
+   "badge": "2–8 s",
+   "sub": "estudio en Nature, 1996"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
