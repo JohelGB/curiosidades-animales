@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-16-manana-hormiga-bichos",
+ "style": "classic",
+ "animal": "hormiga",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 En Bichos las hormigas trabajan para los saltamontes… pero las hormigas reales tienen su propia granja: cuidan pulgones como vacas, se toman su líquido dulce, los defienden de las mariquitas y hasta les muerden las alas. Y las cortadoras de hojas cultivan hongos desde hace 60 millones de años. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #hormigas #insectos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Hormigas reales vs Bichos: ¿tienen granjas? 🎬",
+ "ytTitle": "Hormigas reales: tienen granjas de pulgones y cultivan hongos (Bichos) 🐜 #Shorts",
+ "ytText": "En Bichos las hormigas trabajan para los saltamontes, pero las hormigas reales son granjeras: cuidan pulgones como si fueran vacas, se toman la mielada dulce que sueltan, los defienden de las mariquitas y sus huellas los hacen caminar más lento para que no se vayan. Las cortadoras de hojas cultivan hongos desde hace unos 60 millones de años. Síguenos para más curiosidades animales.\n#Shorts #hormigas #insectos #curiosidades #sabiasque #datoscuriosos #animales #peliculas",
+ "animalSvg": "<g class='wiggle' data-cx='400' data-cy='230'><path d='M395 215 Q410 130 470 110' stroke='#2a1f1a' stroke-width='9' fill='none' stroke-linecap='round'/><circle cx='472' cy='108' r='11' fill='#2a1f1a'/><path d='M420 225 Q470 160 530 165' stroke='#2a1f1a' stroke-width='9' fill='none' stroke-linecap='round'/><circle cx='532' cy='166' r='11' fill='#2a1f1a'/></g><g stroke='#2a1f1a' stroke-width='10' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M250 330 L200 410 L170 460'/><path d='M290 340 L280 420 L300 480'/><path d='M320 335 L370 410 L410 450'/><path d='M260 320 L190 290 L140 320'/><path d='M300 320 L330 270 L380 250'/></g><g class='tail' data-cx='200' data-cy='330'><ellipse cx='145' cy='330' rx='100' ry='78' fill='#3b2a22'/><ellipse cx='120' cy='305' rx='35' ry='20' fill='#6a4a3a' opacity='.7'/><path d='M80 300 Q145 285 205 300 M70 340 Q145 325 215 340' stroke='#2a1f1a' stroke-width='5' fill='none'/></g><ellipse cx='245' cy='325' rx='22' ry='20' fill='#3b2a22'/><ellipse cx='300' cy='315' rx='60' ry='45' fill='#4a342a'/><ellipse cx='290' cy='298' rx='22' ry='12' fill='#7a5646' opacity='.7'/><ellipse cx='410' cy='275' rx='85' ry='78' fill='#4a342a'/><ellipse cx='395' cy='240' rx='30' ry='16' fill='#7a5646' opacity='.6'/><g class='blink' data-cy='270'><ellipse cx='435' cy='268' rx='30' ry='34' fill='#fff'/><circle cx='444' cy='275' r='17' fill='#1d2b36'/><circle cx='437' cy='265' r='6' fill='#fff'/></g><ellipse cx='455' cy='320' rx='18' ry='10' fill='#ff7f9a' opacity='.6'/><path d='M480 335 l30 10 l-25 14 M480 345 l24 18' stroke='#2a1f1a' stroke-width='8' fill='none' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "Las hormigas tienen <span class='hl'>granjas</span>",
+   "narration": "¿Sabías que las hormigas tienen granjas?",
+   "anim": "pop"
+  },
+  {
+   "text": "En Bichos: trabajan <span class='hl'>para otros</span>",
+   "narration": "En Bichos, trabajan para unos saltamontes abusivos.",
+   "anim": "walk",
+   "sub": "Bichos (1998)"
+  },
+  {
+   "text": "Sus vacas: <span class='hl'>pulgones</span>",
+   "narration": "Pero las reales cuidan pulgones, como si fueran vacas.",
+   "anim": "left",
+   "propPos": "right",
+   "prop": "<g><path d='M20 260 Q150 200 290 240' stroke='#4c9a3a' stroke-width='16' fill='none'/><ellipse cx='90' cy='200' rx='42' ry='30' fill='#8fd14f'/><circle cx='125' cy='190' r='16' fill='#8fd14f'/><circle cx='130' cy='186' r='5' fill='#1d2b36'/><ellipse cx='200' cy='180' rx='48' ry='34' fill='#7cc540'/><circle cx='240' cy='168' r='18' fill='#7cc540'/><circle cx='246' cy='164' r='6' fill='#1d2b36'/><ellipse cx='150' cy='110' rx='36' ry='26' fill='#9bdc5c'/><circle cx='180' cy='102' r='13' fill='#9bdc5c'/><circle cx='184' cy='99' r='4' fill='#1d2b36'/></g>"
+  },
+  {
+   "text": "Leche dulce: <span class='hl'>mielada</span>",
+   "narration": "Los pulgones sueltan un líquido dulce, y las hormigas se lo toman.",
+   "anim": "left",
+   "propPos": "right",
+   "prop": "<g><ellipse cx='130' cy='170' rx='80' ry='56' fill='#7cc540'/><circle cx='205' cy='150' r='32' fill='#7cc540'/><circle cx='215' cy='142' r='10' fill='#1d2b36'/><circle cx='211' cy='138' r='3' fill='#fff'/><path d='M80 220 l-15 40 M130 225 l0 42 M180 215 l15 40' stroke='#4c9a3a' stroke-width='8' stroke-linecap='round'/><path d='M50 175 q-25 -5 -35 15' stroke='#4c9a3a' stroke-width='8' fill='none'/><path d='M20 200 q-16 30 0 42 q16 -12 0 -42z' fill='#ffd447' stroke='#e0a800' stroke-width='3'/></g>"
+  },
+  {
+   "text": "Guardaespaldas contra <span class='hl'>mariquitas</span>",
+   "narration": "A cambio, las defienden de las mariquitas.",
+   "anim": "shake",
+   "propPos": "right",
+   "prop": "<g><circle cx='150' cy='160' r='90' fill='#e23b2e'/><path d='M150 70 L150 250' stroke='#1d1d1d' stroke-width='6'/><circle cx='150' cy='75' r='42' fill='#1d1d1d'/><circle cx='135' cy='65' r='10' fill='#fff'/><circle cx='165' cy='65' r='10' fill='#fff'/><circle cx='105' cy='140' r='16' fill='#1d1d1d'/><circle cx='195' cy='140' r='16' fill='#1d1d1d'/><circle cx='110' cy='200' r='14' fill='#1d1d1d'/><circle cx='190' cy='200' r='14' fill='#1d1d1d'/></g>"
+  },
+  {
+   "text": "Huellas que los <span class='hl'>frenan</span>",
+   "narration": "Sus huellas hacen caminar a los pulgones un treinta por ciento más lento.",
+   "anim": "walk",
+   "badge": "30 % más lentos",
+   "sub": "Imperial College, 2007"
+  },
+  {
+   "text": "¡Les muerden <span class='hl'>las alas</span>!",
+   "narration": "Y a veces les muerden las alas para que no se vayan.",
+   "anim": "shake"
+  },
+  {
+   "text": "Agricultoras <span class='hl'>antes que nosotros</span>",
+   "narration": "Y las cortadoras de hojas cultivan hongos desde hace unos sesenta millones de años.",
+   "anim": "left",
+   "propPos": "right",
+   "badge": "60 millones de años",
+   "prop": "<g><path d='M40 250 Q60 120 200 60 Q230 180 120 250 Z' fill='#5fb543'/><path d='M70 240 Q130 150 195 75' stroke='#3e8a2c' stroke-width='5' fill='none'/><rect x='200' y='200' width='22' height='60' rx='8' fill='#f3ead8'/><ellipse cx='211' cy='200' rx='48' ry='30' fill='#e9dcc0'/><rect x='250' y='225' width='16' height='38' rx='6' fill='#f3ead8'/><ellipse cx='258' cy='225' rx='30' ry='18' fill='#e9dcc0'/></g>"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
