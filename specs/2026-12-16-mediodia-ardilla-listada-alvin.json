@@ -1,0 +1,71 @@
+{
+ "slug": "2026-12-16-mediodia-ardilla-listada-alvin",
+ "style": "classic",
+ "animal": "ardilla listada",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 En Alvin y las ardillas cantan sin parar, pero la ardilla listada real tiene un secreto de invierno. Sus cachetes se estiran hasta 3 veces el tamaño de su cabeza, junta hasta 165 bellotas en un día y no engorda para el invierno: duerme y despierta cada pocos días a comer de su despensa. Mientras duerme, su corazón baja de 350 a solo 4 latidos por minuto. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #ardilla #ardillalistada #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Ardilla listada real vs Alvin y las ardillas: ¿qué hace en invierno? 🎬",
+ "animalSvg": "<g class='tail' data-cx='390' data-cy='500'><path d='M380 520 Q500 470 470 330 Q450 220 500 160 Q400 170 405 300 Q410 400 350 470 Z' fill='#8a5a32' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><path d='M395 470 Q460 420 450 320 Q440 240 470 190' stroke='#3a2a1e' stroke-width='10' fill='none' stroke-linecap='round'/></g><path d='M190 560 Q160 420 230 360 Q300 330 370 360 Q440 420 410 560 Q300 580 190 560 Z' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><path d='M215 420 Q200 480 215 550' stroke='#3a2a1e' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M235 415 Q222 480 235 550' stroke='#fff3e0' stroke-width='8' fill='none' stroke-linecap='round'/><path d='M385 420 Q400 480 385 550' stroke='#3a2a1e' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M365 415 Q378 480 365 550' stroke='#fff3e0' stroke-width='8' fill='none' stroke-linecap='round'/><ellipse cx='300' cy='475' rx='62' ry='78' fill='#f6e3c6'/><ellipse cx='215' cy='560' rx='48' ry='20' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='385' cy='560' rx='48' ry='20' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='270' cy='420' rx='20' ry='28' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='330' cy='420' rx='20' ry='28' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><g class='wiggle' data-cx='225' data-cy='200'><ellipse cx='215' cy='175' rx='30' ry='34' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='215' cy='178' rx='15' ry='18' fill='#f3b8b0'/></g><g class='wiggle' data-cx='375' data-cy='200'><ellipse cx='385' cy='175' rx='30' ry='34' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='385' cy='178' rx='15' ry='18' fill='#f3b8b0'/></g><path d='M300 165 Q420 170 425 280 Q430 365 300 370 Q170 365 175 280 Q180 170 300 165 Z' fill='#c07a40' stroke='#3a2a1e' stroke-width='6' stroke-linejoin='round'/><path d='M300 168 V235' stroke='#3a2a1e' stroke-width='10' stroke-linecap='round'/><ellipse cx='225' cy='318' rx='55' ry='44' fill='#f6e3c6'/><ellipse cx='375' cy='318' rx='55' ry='44' fill='#f6e3c6'/><path d='M190 240 Q245 215 285 245' stroke='#fff3e0' stroke-width='10' fill='none' stroke-linecap='round'/><path d='M315 245 Q355 215 410 240' stroke='#fff3e0' stroke-width='10' fill='none' stroke-linecap='round'/><path d='M180 262 L228 262' stroke='#3a2a1e' stroke-width='9' stroke-linecap='round'/><path d='M420 262 L372 262' stroke='#3a2a1e' stroke-width='9' stroke-linecap='round'/><g class='blink' data-cx='255' data-cy='262'><circle cx='255' cy='262' r='22' fill='#2a1a10'/><circle cx='263' cy='254' r='7' fill='#fff'/></g><g class='blink' data-cx='345' data-cy='262'><circle cx='345' cy='262' r='22' fill='#2a1a10'/><circle cx='353' cy='254' r='7' fill='#fff'/></g><ellipse cx='215' cy='325' rx='18' ry='11' fill='#f4a3a3' opacity='0.8'/><ellipse cx='385' cy='325' rx='18' ry='11' fill='#f4a3a3' opacity='0.8'/><path d='M288 300 L312 300 L300 313 Z' fill='#5a3a2a' stroke='#3a2a1e' stroke-width='4' stroke-linejoin='round'/><path d='M300 313 V322 M300 322 Q290 332 280 326 M300 322 Q310 332 320 326' fill='none' stroke='#3a2a1e' stroke-width='5' stroke-linecap='round'/><path d='M250 312 L200 300 M250 322 L198 328 M350 312 L400 300 M350 322 L402 328' stroke='#5a4030' stroke-width='3' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "Su corazón late <span class='hl'>solo 4 veces</span> por minuto",
+   "narration": "Su corazón puede latir solo cuatro veces por minuto.",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película, <span class='hl'>cantan</span>",
+   "narration": "En Alvin y las ardillas, cantan con voz aguda.",
+   "anim": "bob",
+   "sub": "Alvin y las ardillas (2007)"
+  },
+  {
+   "text": "La voz: <span class='hl'>una cinta acelerada</span>",
+   "narration": "Era una voz grabada lento y acelerada.",
+   "anim": "left",
+   "prop": "<rect x='25' y='70' width='250' height='160' rx='18' fill='#4a6fa5' stroke='#1d2b36' stroke-width='6'/><rect x='55' y='95' width='190' height='70' rx='10' fill='#fff'/><circle cx='105' cy='130' r='24' fill='#1d2b36'/><circle cx='195' cy='130' r='24' fill='#1d2b36'/><circle cx='105' cy='130' r='8' fill='#fff'/><circle cx='195' cy='130' r='8' fill='#fff'/><path d='M80 230 L100 190 H200 L220 230' fill='#3a5a8a' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/>",
+   "propPos": "right",
+   "badge": "1958"
+  },
+  {
+   "text": "Cachetes <span class='hl'>3 veces su cabeza</span>",
+   "narration": "La real estira sus cachetes hasta tres veces su cabeza.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='170' rx='120' ry='95' fill='#e9c98f' stroke='#1d2b36' stroke-width='6'/><ellipse cx='90' cy='150' rx='26' ry='32' fill='#c8873e' stroke='#1d2b36' stroke-width='4'/><ellipse cx='150' cy='140' rx='26' ry='32' fill='#c8873e' stroke='#1d2b36' stroke-width='4'/><ellipse cx='210' cy='150' rx='26' ry='32' fill='#c8873e' stroke='#1d2b36' stroke-width='4'/><ellipse cx='120' cy='200' rx='26' ry='32' fill='#c8873e' stroke='#1d2b36' stroke-width='4'/><ellipse cx='180' cy='200' rx='26' ry='32' fill='#c8873e' stroke='#1d2b36' stroke-width='4'/>",
+   "propPos": "right",
+   "badge": "x3"
+  },
+  {
+   "text": "Junta <span class='hl'>165 bellotas</span> en un día",
+   "narration": "Y junta hasta ciento sesenta y cinco bellotas en un día.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='185' rx='75' ry='90' fill='#c8873e' stroke='#1d2b36' stroke-width='6'/><path d='M65 130 Q150 40 235 130 Q150 155 65 130 Z' fill='#7a4e24' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M150 75 Q155 45 175 35' stroke='#1d2b36' stroke-width='10' fill='none' stroke-linecap='round'/><ellipse cx='120' cy='200' rx='14' ry='30' fill='#e3a865'/>",
+   "propPos": "right",
+   "badge": "165"
+  },
+  {
+   "text": "No engorda: <span class='hl'>come y duerme</span>",
+   "narration": "No engorda: en invierno duerme y despierta cada pocos días a comer.",
+   "anim": "sleep"
+  },
+  {
+   "text": "Su corazón: <span class='hl'>de 350 a 4</span>",
+   "narration": "Dormida, su corazón baja de trescientos cincuenta latidos a cuatro.",
+   "anim": "left",
+   "prop": "<path d='M150 265 L45 160 Q5 115 40 70 Q85 25 150 85 Q215 25 260 70 Q295 115 255 160 Z' fill='#ff4d6d' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M60 150 H110 L125 120 L150 190 L170 140 L240 150' stroke='#fff' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/>",
+   "propPos": "right",
+   "badge": "350 → 4",
+   "sub": "latidos por minuto"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span>? 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
