@@ -1,0 +1,72 @@
+{
+ "slug": "2026-12-17-mediodia-akita-siempre-a-tu-lado",
+ "style": "classic",
+ "animal": "akita",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 El perro de Siempre a tu lado existió de verdad. Hachikō, un akita japonés, esperó a su dueño en la estación de Shibuya casi 10 años después de que el profesor murió en 1925, ¡y hasta fue a la inauguración de su propia estatua en 1934! ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #akita #perros #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Akita real vs Siempre a tu lado: ¿Hachikō existió? 🎬",
+ "animalSvg": "<g class='tail' data-cx='410' data-cy='420'><path d='M400 430 Q470 420 480 360 Q485 310 440 305 Q400 305 405 345 Q410 370 440 360 Q450 380 420 400 Q400 410 395 415 Z' fill='#d9823b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M440 320 Q470 325 466 355 Q455 340 440 345 Z' fill='#fff8ec'/></g><path d='M180 540 Q160 440 215 370 Q300 325 385 370 Q440 440 420 540 Q300 565 180 540 Z' fill='#d9823b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M240 380 Q300 352 360 380 L356 540 Q300 556 244 540 Z' fill='#fff8ec'/><path d='M232 430 L236 535 Q268 552 296 535 L300 460 L304 535 Q332 552 364 535 L368 430 Z' fill='#d9823b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M238 505 L236 535 Q268 552 296 535 L298 505 Z M302 505 L304 535 Q332 552 364 535 L362 505 Z' fill='#fff8ec'/><ellipse cx='265' cy='542' rx='36' ry='19' fill='#fff8ec' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><ellipse cx='335' cy='542' rx='36' ry='19' fill='#fff8ec' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M254 534 V552 M276 534 V552 M324 534 V552 M346 534 V552' stroke='#3a1f0e' stroke-width='4'/><g class='wiggle' data-cx='225' data-cy='160'><path d='M200 175 L208 70 Q250 95 270 140 Z' fill='#d9823b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M215 155 L218 100 Q240 115 250 140 Z' fill='#f2b8a0'/></g><g class='wiggle' data-cx='375' data-cy='160'><path d='M400 175 L392 70 Q350 95 330 140 Z' fill='#d9823b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M385 155 L382 100 Q360 115 350 140 Z' fill='#f2b8a0'/></g><path d='M300 118 Q395 118 410 205 Q418 275 390 320 Q350 365 300 365 Q250 365 210 320 Q182 275 190 205 Q205 118 300 118 Z' fill='#d9823b' stroke='#3a1f0e' stroke-width='6' stroke-linejoin='round'/><path d='M205 260 Q230 230 270 250 Q300 238 330 250 Q370 230 395 260 Q392 330 345 355 Q300 368 255 355 Q208 330 205 260 Z' fill='#fff8ec'/><ellipse cx='255' cy='185' rx='12' ry='8' fill='#fff8ec'/><ellipse cx='345' cy='185' rx='12' ry='8' fill='#fff8ec'/><g class='blink' data-cx='255' data-cy='218'><ellipse cx='255' cy='218' rx='19' ry='17' fill='#fff' stroke='#3a1f0e' stroke-width='5'/><circle cx='258' cy='221' r='13' fill='#3a1f0e'/><circle cx='263' cy='214' r='5' fill='#fff'/></g><g class='blink' data-cx='345' data-cy='218'><ellipse cx='345' cy='218' rx='19' ry='17' fill='#fff' stroke='#3a1f0e' stroke-width='5'/><circle cx='342' cy='221' r='13' fill='#3a1f0e'/><circle cx='347' cy='214' r='5' fill='#fff'/></g><path d='M274 268 Q300 256 326 268 Q324 290 300 294 Q276 290 274 268 Z' fill='#1a0d06'/><ellipse cx='291' cy='268' rx='7' ry='4' fill='#fff' opacity='.7'/><path d='M300 294 V308 Q280 328 258 312 M300 308 Q320 328 342 312' fill='none' stroke='#3a1f0e' stroke-width='5' stroke-linecap='round'/><ellipse cx='225' cy='285' rx='15' ry='9' fill='#ff8fa3' opacity='.6'/><ellipse cx='375' cy='285' rx='15' ry='9' fill='#ff8fa3' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "El perro de <span class='hl'>Siempre a tu lado</span> existió",
+   "narration": "¿Sabías que el perro de Siempre a tu lado existió de verdad?",
+   "anim": "pop"
+  },
+  {
+   "text": "Se llamaba <span class='hl'>Hachikō</span>: un akita",
+   "narration": "Se llamaba Hachikō, un akita nacido en Japón en mil novecientos veintitrés.",
+   "anim": "bob",
+   "badge": "1923",
+   "sub": "Ōdate, Japón"
+  },
+  {
+   "text": "Esperaba a su dueño <span class='hl'>en la estación</span>",
+   "narration": "Cada tarde esperaba a su dueño, un profesor, en la estación de Shibuya.",
+   "anim": "left",
+   "prop": "<rect x='140' y='10' width='20' height='60' fill='#5a6f8f' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='160' r='110' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 160 V90 M150 160 L205 190' stroke='#1d2b36' stroke-width='10' stroke-linecap='round'/><circle cx='150' cy='160' r='10' fill='#e63946'/><path d='M150 60 v14 M150 246 v14 M50 160 h14 M236 160 h14' stroke='#1d2b36' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "estación de Shibuya, Tokio"
+  },
+  {
+   "text": "En 1925, el profesor <span class='hl'>no volvió</span>",
+   "narration": "En mil novecientos veinticinco, el profesor murió en el trabajo y nunca regresó.",
+   "anim": "sleep"
+  },
+  {
+   "text": "Él siguió esperando <span class='hl'>casi 10 años</span>",
+   "narration": "Pero Hachikō siguió yendo a esa estación durante casi diez años.",
+   "anim": "left",
+   "prop": "<rect x='40' y='50' width='220' height='210' rx='16' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='40' y='50' width='220' height='55' rx='16' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='95' cy='50' r='10' fill='#1d2b36'/><circle cx='205' cy='50' r='10' fill='#1d2b36'/><path d='M80 140 l25 25 M105 140 l-25 25 M138 140 l25 25 M163 140 l-25 25 M196 140 l25 25 M221 140 l-25 25 M80 200 l25 25 M105 200 l-25 25 M138 200 l25 25 M163 200 l-25 25' stroke='#1d2b36' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "≈10 años"
+  },
+  {
+   "text": "¡Fue a la inauguración <span class='hl'>de su estatua</span>!",
+   "narration": "En mil novecientos treinta y cuatro le hicieron una estatua, ¡y él fue a la inauguración!",
+   "anim": "left",
+   "prop": "<rect x='70' y='200' width='160' height='80' fill='#9aa5b1' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M95 200 Q90 130 130 110 L125 60 L150 95 L170 60 L170 105 Q215 120 210 200 Z' fill='#6b8f71' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='140' cy='120' r='6' fill='#1d2b36'/>",
+   "propPos": "right",
+   "badge": "1934"
+  },
+  {
+   "text": "Hoy está en un <span class='hl'>museo de Tokio</span>",
+   "narration": "Murió en mil novecientos treinta y cinco, y hoy su cuerpo disecado está en un museo de Tokio.",
+   "anim": "left",
+   "prop": "<path d='M30 110 L150 40 L270 110 Z' fill='#e9e3d5' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='40' y='240' width='220' height='30' fill='#e9e3d5' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='60' y='120' width='26' height='115' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='137' y='120' width='26' height='115' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='214' y='120' width='26' height='115' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Museo Nacional de Naturaleza y Ciencia"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
