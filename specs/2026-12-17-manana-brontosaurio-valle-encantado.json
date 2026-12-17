@@ -1,0 +1,76 @@
+{
+ "slug": "2026-12-17-manana-brontosaurio-valle-encantado",
+ "style": "classic",
+ "animal": "brontosaurio",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿El brontosaurio estuvo «borrado» de la ciencia más de 100 años? En En busca del valle encantado (1988) el pequeño de cuello largo es un apatosaurio. En 1903 los científicos decidieron que el brontosaurio era solo otro apatosaurio y el nombre dejó de usarse. En 2015 un estudio de 81 esqueletos y 477 rasgos concluyó que sí son distintos: ¡el brontosaurio volvió! ¿Qué película revisamos ahora? 👇 #curiosidades #animales #brontosaurio #dinosaurios #prehistoria #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Brontosaurio real vs En busca del valle encantado: ¿existió? 🎬",
+ "animalSvg": "<g class='tail' data-cx='150' data-cy='340'><path d='M160 310 Q60 300 10 250 Q20 245 30 250 Q90 330 170 390 Z' fill='#8e9a78' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/></g><path d='M180 400 L172 520 L220 520 L228 410 Z' fill='#6c7858' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/><path d='M340 405 L336 520 L380 520 L386 405 Z' fill='#6c7858' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/><ellipse cx='270' cy='345' rx='150' ry='95' fill='#8e9a78' stroke='#2e3628' stroke-width='8'/><path d='M160 375 Q270 445 395 375 Q330 425 270 427 Q210 425 160 375 Z' fill='#e3dcb8'/><path d='M360 300 Q400 180 450 130 Q470 112 490 122 Q470 160 440 230 Q415 300 405 360 Z' fill='#8e9a78' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/><path d='M440 115 Q470 80 515 88 Q560 96 562 120 Q560 145 520 148 Q480 150 455 140 Q432 130 440 115 Z' fill='#8e9a78' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/><path d='M500 135 Q525 142 552 132' fill='none' stroke='#2e3628' stroke-width='5' stroke-linecap='round'/><circle cx='548' cy='108' r='4' fill='#2e3628'/><ellipse cx='500' cy='128' rx='11' ry='6' fill='#ff8fa3' opacity='0.7'/><g class='blink' data-cx='485' data-cy='106'><ellipse cx='485' cy='106' rx='15' ry='16' fill='#fff' stroke='#2e3628' stroke-width='5'/><ellipse cx='489' cy='108' rx='8' ry='10' fill='#2a2418'/><circle cx='485' cy='103' r='3.5' fill='#fff'/></g><path d='M215 260 q-6 10 0 20 M265 252 q-6 10 0 20 M315 256 q-6 10 0 20' fill='none' stroke='#6c7858' stroke-width='10' stroke-linecap='round'/><path d='M215 400 L205 525 L260 525 L268 410 Z' fill='#8e9a78' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/><path d='M370 400 L368 525 L420 525 L415 395 Z' fill='#8e9a78' stroke='#2e3628' stroke-width='8' stroke-linejoin='round'/><path d='M212 525 v12 M232 525 v12 M252 525 v12 M375 525 v12 M394 525 v12 M412 525 v12' stroke='#2e3628' stroke-width='7' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿El brontosaurio <span class='hl'>no existía</span>?",
+   "sub": "En busca del valle encantado (1988)",
+   "narration": "¿El brontosaurio estuvo borrado de la ciencia más de cien años?",
+   "anim": "shake"
+  },
+  {
+   "text": "En la película: <span class='hl'>un apatosaurio</span>",
+   "sub": "un «cuello largo»",
+   "narration": "En En busca del valle encantado, el pequeño cuello largo es un apatosaurio.",
+   "anim": "walk"
+  },
+  {
+   "text": "Brontosaurio = <span class='hl'>«noble lagarto del trueno»</span>",
+   "badge": "1879",
+   "sub": "lo nombró Othniel Marsh",
+   "narration": "En mil ochocientos setenta y nueve nació el brontosaurio: noble lagarto del trueno.",
+   "anim": "left",
+   "prop": "<rect x='60' y='50' width='180' height='220' rx='14' fill='#c9a46a' stroke='#2b2d42' stroke-width='9'/><rect x='80' y='70' width='140' height='180' rx='8' fill='#f4ead2' stroke='#2b2d42' stroke-width='5'/><path d='M100 110 h100 M100 145 h100 M100 180 h70' stroke='#8a7a5a' stroke-width='9' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "1903: «es solo <span class='hl'>otro apatosaurio</span>»",
+   "sub": "Elmer Riggs · el nombre se borró",
+   "narration": "Pero en mil novecientos tres dijeron: es solo otro apatosaurio.",
+   "anim": "left",
+   "prop": "<rect x='60' y='60' width='180' height='180' rx='16' fill='#f4ead2' stroke='#2b2d42' stroke-width='9'/><path d='M100 150 h100' stroke='#8a7a5a' stroke-width='12' stroke-linecap='round'/><path d='M70 70 L230 230 M230 70 L70 230' stroke='#e63946' stroke-width='18' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Vivió hace <span class='hl'>unos 150 millones</span> de años",
+   "badge": "≈ 22 m",
+   "sub": "casi como dos autobuses",
+   "narration": "Medía unos veintidós metros, casi dos autobuses.",
+   "anim": "left",
+   "prop": "<rect x='20' y='110' width='260' height='110' rx='18' fill='#ffd23f' stroke='#2b2d42' stroke-width='9'/><rect x='40' y='130' width='45' height='40' rx='6' fill='#bde0fe' stroke='#2b2d42' stroke-width='5'/><rect x='100' y='130' width='45' height='40' rx='6' fill='#bde0fe' stroke='#2b2d42' stroke-width='5'/><rect x='160' y='130' width='45' height='40' rx='6' fill='#bde0fe' stroke='#2b2d42' stroke-width='5'/><rect x='220' y='130' width='45' height='40' rx='6' fill='#bde0fe' stroke='#2b2d42' stroke-width='5'/><circle cx='75' cy='225' r='22' fill='#333' stroke='#2b2d42' stroke-width='6'/><circle cx='225' cy='225' r='22' fill='#333' stroke='#2b2d42' stroke-width='6'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "2015: <span class='hl'>81 esqueletos</span> revisados",
+   "badge": "477 rasgos",
+   "sub": "estudio en la revista PeerJ",
+   "narration": "En dos mil quince, un estudio revisó ochenta y un esqueletos.",
+   "anim": "left",
+   "prop": "<path d='M70 110 a28 28 0 1 1 40 -30 L190 160 a28 28 0 1 1 30 40 a28 28 0 1 1 -40 30 L110 150 a28 28 0 1 1 -40 -40 Z' fill='#f4ead2' stroke='#2b2d42' stroke-width='9' stroke-linejoin='round'/><circle cx='230' cy='70' r='40' fill='none' stroke='#2b2d42' stroke-width='12'/><path d='M258 98 L290 130' stroke='#2b2d42' stroke-width='16' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡El brontosaurio <span class='hl'>volvió</span>!",
+   "sub": "su cuello era más alto y delgado",
+   "narration": "¡Y el brontosaurio volvió! Su cuello era más alto y delgado.",
+   "anim": "jump"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "sub": "Escríbela en los comentarios 👇",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "bob"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
