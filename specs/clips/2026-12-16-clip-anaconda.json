@@ -1,0 +1,9 @@
+{"slug":"2026-12-16-clip-anaconda","style":"real","rate":"+15%","animal":"anaconda verde",
+ "credit":"Videos y fotos: Natasha Redina, Diego Delso, TimVickers, Tommy Andriollo · Wikimedia Commons (CC BY 3.0 / CC BY-SA 3.0 / CC BY 4.0 / dominio público)",
+ "scenes":[
+  {"media":"media/anaconda-verde-b/v01.mp4","start":0,"text":"¿Una anaconda o dos?","narration":"Durante siglos creímos que la anaconda verde era una sola especie."},
+  {"media":"media/anaconda-verde/f01.jpg","move":"in","narration":"Pero en dos mil veinticuatro su ADN reveló que son dos."},
+  {"media":"media/anaconda-verde/f02.jpg","move":"left","badge":"5,5 %","narration":"Sus genes difieren cinco coma cinco por ciento."},
+  {"media":"media/anaconda-verde/f04.jpg","move":"right","badge":"2 %","narration":"Tú y un chimpancé, apenas dos por ciento."},
+  {"media":"media/anaconda-verde-b/v01.mp4","start":4,"narration":"Y pensar que…"}
+ ]}
