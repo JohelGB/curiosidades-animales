@@ -1,0 +1,62 @@
+{
+ "slug": "2026-12-16-tarde-anaconda-pelicula-anaconda",
+ "style": "classic",
+ "animal": "anaconda verde",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 En Anaconda (1997) una serpiente gigante aterra el Amazonas… pero la anaconda real escondía otro secreto. En 2024, analizando su ADN, descubrieron que la anaconda verde son en realidad dos especies, separadas hace casi 10 millones de años: difieren 5,5 % en sus genes, más que tú y un chimpancé (2 %). ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #anaconda #serpientes #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Anaconda real vs la película Anaconda: ¿cuál era su secreto? 🎬",
+ "animalSvg": "<ellipse cx='300' cy='520' rx='220' ry='18' fill='#000' opacity='.12'/><g class='tail' data-cx='470' data-cy='470'><path d='M470 470 Q540 470 545 420 Q548 390 520 395' stroke='#2f4a1c' stroke-width='38' fill='none' stroke-linecap='round'/><path d='M470 470 Q540 470 545 420 Q548 390 520 395' stroke='#5f8f3a' stroke-width='26' fill='none' stroke-linecap='round'/></g><ellipse cx='300' cy='455' rx='210' ry='62' fill='#5f8f3a' stroke='#2f4a1c' stroke-width='7'/><path d='M120 473 Q300 525 480 473' stroke='#e6d36a' stroke-width='14' fill='none' stroke-linecap='round' opacity='.85'/><ellipse cx='140' cy='433' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='220' cy='433' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='300' cy='433' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='380' cy='433' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='460' cy='433' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='300' cy='385' rx='180' ry='55' fill='#5f8f3a' stroke='#2f4a1c' stroke-width='7'/><path d='M150 403 Q300 448 450 403' stroke='#e6d36a' stroke-width='14' fill='none' stroke-linecap='round' opacity='.85'/><ellipse cx='163' cy='366' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='232' cy='366' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='300' cy='366' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='368' cy='366' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='437' cy='366' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='300' cy='325' rx='150' ry='48' fill='#5f8f3a' stroke='#2f4a1c' stroke-width='7'/><path d='M180 343 Q300 381 420 343' stroke='#e6d36a' stroke-width='14' fill='none' stroke-linecap='round' opacity='.85'/><ellipse cx='186' cy='308' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='243' cy='308' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='300' cy='308' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='357' cy='308' rx='14' ry='10' fill='#2f4a1c'/><ellipse cx='414' cy='308' rx='14' ry='10' fill='#2f4a1c'/><path d='M360 310 Q380 230 310 205 Q250 190 225 205' stroke='#2f4a1c' stroke-width='62' fill='none' stroke-linecap='round'/><path d='M360 310 Q380 230 310 205 Q250 190 225 205' stroke='#5f8f3a' stroke-width='48' fill='none' stroke-linecap='round'/><ellipse cx='340' cy='235' rx='12' ry='9' fill='#2f4a1c'/><ellipse cx='300' cy='205' rx='12' ry='9' fill='#2f4a1c'/><g class='wiggle' data-cx='170' data-cy='225'><path d='M110 228 L85 222 M85 222 L70 212 M85 222 L70 234' stroke='#e0405a' stroke-width='6' fill='none' stroke-linecap='round'/></g><ellipse cx='185' cy='205' rx='85' ry='52' fill='#5f8f3a' stroke='#2f4a1c' stroke-width='7'/><path d='M115 222 Q160 245 230 236' stroke='#e6d36a' stroke-width='12' fill='none' stroke-linecap='round'/><circle cx='122' cy='188' r='5' fill='#2f4a1c'/><g class='blink' data-cx='190' data-cy='172'><circle cx='190' cy='172' r='22' fill='#fff' stroke='#2f4a1c' stroke-width='5'/><circle cx='184' cy='174' r='13' fill='#1d1b2a'/><circle cx='179' cy='168' r='5' fill='#fff'/></g><ellipse cx='205' cy='220' rx='16' ry='9' fill='#ff9fb8' opacity='.85'/><path d='M120 215 Q140 228 160 222' stroke='#2f4a1c' stroke-width='5' fill='none' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "La anaconda real <span class='hl'>escondía un secreto</span>",
+   "narration": "La anaconda real escondía un secreto que nadie notó hasta dos mil veinticuatro.",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película <span class='hl'>Anaconda</span>",
+   "narration": "En la película Anaconda, una serpiente gigante aterra el Amazonas.",
+   "anim": "walk",
+   "sub": "Anaconda (1997)"
+  },
+  {
+   "text": "La serpiente <span class='hl'>más pesada</span> del mundo",
+   "narration": "La real es la serpiente más pesada del mundo: pasa de doscientos kilos.",
+   "anim": "zoom",
+   "badge": "+200 kg",
+   "sub": "National Geographic"
+  },
+  {
+   "text": "Su ADN <span class='hl'>reveló algo</span>",
+   "narration": "Pero su ADN guardaba una sorpresa.",
+   "anim": "left",
+   "prop": "<g transform='translate(150 150) scale(1.1) translate(-150 -150)'><path d='M110 40 Q190 95 110 150 Q30 205 110 260' stroke='#4fb3e8' stroke-width='14' fill='none' stroke-linecap='round'/><path d='M190 40 Q110 95 190 150 Q270 205 190 260' stroke='#ff7aa8' stroke-width='14' fill='none' stroke-linecap='round'/><g stroke='#ffe066' stroke-width='9' stroke-linecap='round'><path d='M128 62 L172 62'/><path d='M140 122 L160 122'/><path d='M122 178 L178 178'/><path d='M140 238 L160 238'/></g></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Eran <span class='hl'>dos especies</span>!",
+   "narration": "Eran dos especies, separadas hace casi diez millones de años.",
+   "anim": "left",
+   "prop": "<g><ellipse cx='85' cy='160' rx='62' ry='44' fill='#5f8f3a' stroke='#2f4a1c' stroke-width='6'/><circle cx='100' cy='140' r='15' fill='#fff' stroke='#2f4a1c' stroke-width='4'/><circle cx='97' cy='142' r='8' fill='#1d1b2a'/><ellipse cx='65' cy='175' rx='12' ry='7' fill='#ff9fb8'/><ellipse cx='215' cy='160' rx='62' ry='44' fill='#8a9a3a' stroke='#2f4a1c' stroke-width='6'/><circle cx='230' cy='140' r='15' fill='#fff' stroke='#2f4a1c' stroke-width='4'/><circle cx='227' cy='142' r='8' fill='#1d1b2a'/><ellipse cx='195' cy='175' rx='12' ry='7' fill='#ff9fb8'/><path d='M150 70 L150 250' stroke='#ffe066' stroke-width='10' stroke-dasharray='18 14' stroke-linecap='round'/></g>",
+   "propPos": "right",
+   "sub": "anaconda verde del norte · Eunectes akayima"
+  },
+  {
+   "text": "Más distintas que <span class='hl'>tú y un chimpancé</span>",
+   "narration": "Difieren cinco coma cinco por ciento; tú y un chimpancé, solo dos.",
+   "anim": "shake",
+   "badge": "5,5 % vs 2 %"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "Y lo descubrieron grabando con Will Smith. ¿Qué película revisamos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
