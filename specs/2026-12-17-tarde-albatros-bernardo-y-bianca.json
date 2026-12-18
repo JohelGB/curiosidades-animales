@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-17-tarde-albatros-bernardo-y-bianca",
+ "style": "classic",
+ "animal": "albatros",
+ "habitat": "sky",
+ "rate": "+15%",
+ "caption": "🎬 En Bernardo y Bianca (The Rescuers, 1977) un albatros torpe lleva a dos ratones y aterriza fatal… y en eso la película acertó: despegar y aterrizar es lo que más le cuesta. Pero en el aire es campeón: el albatros errante tiene las alas más largas de todas las aves (más de 3 m) y planea horas sin aletear. Y Wisdom, un albatros de Laysan, puso un huevo a los 74 años. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #albatros #aves #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Albatros real vs Bernardo y Bianca: ¿mal piloto? 🎬",
+ "animalSvg": "<ellipse cx='300' cy='545' rx='190' ry='16' fill='#000' opacity='.12'/><g class='flap' data-cx='250' data-cy='315'><path d='M255 290 Q150 235 18 228 Q55 275 125 298 Q190 322 255 340 Z' fill='#4a413c' stroke='#231d1a' stroke-width='6' stroke-linejoin='round'/><path d='M235 305 Q150 275 70 260' stroke='#6d625b' stroke-width='8' fill='none' stroke-linecap='round'/></g><g class='flap' data-cx='350' data-cy='315'><path d='M345 290 Q450 235 582 228 Q545 275 475 298 Q410 322 345 340 Z' fill='#4a413c' stroke='#231d1a' stroke-width='6' stroke-linejoin='round'/><path d='M365 305 Q450 275 530 260' stroke='#6d625b' stroke-width='8' fill='none' stroke-linecap='round'/></g><g class='tail' data-cx='300' data-cy='410'><path d='M266 405 L300 448 L334 405 Z' fill='#4a413c' stroke='#231d1a' stroke-width='5' stroke-linejoin='round'/></g><ellipse cx='300' cy='335' rx='92' ry='88' fill='#fbfbf6' stroke='#2b2b33' stroke-width='6'/><path d='M262 418 l-14 26 l16 -6 l10 10 Z M338 418 l14 26 l-16 -6 l-10 10 Z' fill='#f2a9b5' stroke='#2b2b33' stroke-width='4' stroke-linejoin='round'/><circle cx='300' cy='215' r='80' fill='#fbfbf6' stroke='#2b2b33' stroke-width='6'/><ellipse cx='270' cy='212' rx='30' ry='24' fill='#9a948f' opacity='.55'/><ellipse cx='330' cy='212' rx='30' ry='24' fill='#9a948f' opacity='.55'/><g class='blink' data-cx='272' data-cy='212'><circle cx='272' cy='212' r='20' fill='#fff' stroke='#2b2b33' stroke-width='4'/><circle cx='275' cy='214' r='12' fill='#1d1b2a'/><circle cx='279' cy='209' r='4.5' fill='#fff'/></g><g class='blink' data-cx='328' data-cy='212'><circle cx='328' cy='212' r='20' fill='#fff' stroke='#2b2b33' stroke-width='4'/><circle cx='331' cy='214' r='12' fill='#1d1b2a'/><circle cx='335' cy='209' r='4.5' fill='#fff'/></g><ellipse cx='245' cy='255' rx='15' ry='9' fill='#ff9fb8' opacity='.8'/><ellipse cx='355' cy='255' rx='15' ry='9' fill='#ff9fb8' opacity='.8'/><path d='M286 236 Q300 230 314 236 L316 286 Q300 300 284 286 Z' fill='#e7b3a8' stroke='#2b2b33' stroke-width='5' stroke-linejoin='round'/><path d='M287 280 Q300 300 313 280 Q311 300 300 306 Q289 300 287 280 Z' fill='#4a413c'/><path d='M300 240 L300 280' stroke='#c98f86' stroke-width='3'/>",
+ "scenes": [
+  {
+   "text": "¿El albatros es un <span class='hl'>mal piloto</span>?",
+   "narration": "¿El albatros de Bernardo y Bianca es un mal piloto?",
+   "anim": "pop"
+  },
+  {
+   "text": "En <span class='hl'>Bernardo y Bianca</span>…",
+   "narration": "En la película, lleva a dos ratones y aterriza fatal.",
+   "anim": "shake",
+   "sub": "The Rescuers (1977)"
+  },
+  {
+   "text": "Eso sí es <span class='hl'>real</span> 😅",
+   "narration": "Y en eso acertó: despegar y aterrizar es lo que más le cuesta.",
+   "anim": "bob",
+   "sub": "Weimerskirch et al. 2000"
+  },
+  {
+   "text": "Las alas <span class='hl'>más largas</span> de todas las aves",
+   "narration": "En el aire, el albatros errante tiene las alas más largas de todas las aves.",
+   "anim": "zoom",
+   "badge": "+3 m",
+   "sub": "de punta a punta de las alas"
+  },
+  {
+   "text": "Horas <span class='hl'>sin aletear</span>",
+   "narration": "Planea horas sin aletear, usando el viento como un surfista.",
+   "anim": "fly",
+   "prop": "<g fill='none' stroke='#ffffff' stroke-width='12' stroke-linecap='round' opacity='.9'><path d='M30 90 Q140 60 200 90 Q250 115 220 140 Q195 155 180 135'/><path d='M20 160 L230 160'/><path d='M40 225 Q150 200 230 225 Q270 240 250 265 Q230 280 215 262'/></g>",
+   "propPos": "left"
+  },
+  {
+   "text": "Vuela gastando <span class='hl'>casi nada</span>",
+   "narration": "Con viento a favor, gasta casi como un ave en reposo.",
+   "anim": "hover"
+  },
+  {
+   "text": "¡Mamá a los <span class='hl'>74 años</span>!",
+   "narration": "Y Wisdom, un albatros de Laysan, puso un huevo a los setenta y cuatro años.",
+   "anim": "left",
+   "prop": "<g transform='translate(150 150) scale(1.5) translate(-150 -160)'><ellipse cx='150' cy='255' rx='95' ry='16' fill='#c9a46a' opacity='.7'/><ellipse cx='150' cy='175' rx='68' ry='88' fill='#fffaf0' stroke='#2b2b33' stroke-width='6'/><path d='M112 135 Q120 115 135 108' stroke='#fff' stroke-width='10' fill='none' stroke-linecap='round'/></g>",
+   "propPos": "right",
+   "badge": "74 años"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "Es el ave salvaje más vieja conocida. ¿Qué película revisamos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios 👇"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
