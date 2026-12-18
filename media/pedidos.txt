@@ -50,3 +50,4 @@ lenguado-b|Pleuronectiformes|4|5|flounder
 anaconda-verde|Eunectes murinus|4|5|green anaconda
 anaconda-verde-b|Eunectes murinus|4|5|Eunectes murinus
 albatros-laysan|Phoebastria immutabilis|4|5|Laysan albatross
+rana-leopardo|Lithobates pipiens|4|5|leopard frog
