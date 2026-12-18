@@ -1,0 +1,70 @@
+{
+ "slug": "2026-12-18-manana-raton-stuart-little",
+ "style": "classic",
+ "animal": "ratón",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 En Stuart Little (1999) un ratón habla como persona… pero los ratones reales hacen algo más raro: ¡cantan! El macho canta cuando huele el rastro de una hembra, en ultrasonido (30–110 kHz), demasiado agudo para el oído humano. Al bajar el tono de la grabación, suena como el canto de un pájaro. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #raton #roedores #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Ratón real vs Stuart Little: ¿los ratones cantan? 🎬",
+ "ytTitle": "Ratón real: canta como un pájaro y no lo oyes (Stuart Little) 🎬 #Shorts",
+ "animalSvg": "<ellipse cx='300' cy='548' rx='170' ry='16' fill='#000' opacity='.12'/><g class='tail' data-cx='370' data-cy='500'><path d='M370 500 Q470 520 500 450 Q525 390 470 360' fill='none' stroke='#2b2b33' stroke-width='18' stroke-linecap='round'/><path d='M370 500 Q470 520 500 450 Q525 390 470 360' fill='none' stroke='#e9a7a7' stroke-width='10' stroke-linecap='round'/></g><path d='M300 260 C390 260 420 380 410 460 C402 525 360 545 300 545 C240 545 198 525 190 460 C180 380 210 260 300 260 Z' fill='#9b8572' stroke='#2b2b33' stroke-width='6'/><path d='M300 330 C350 330 368 400 362 460 C356 505 335 520 300 520 C265 520 244 505 238 460 C232 400 250 330 300 330 Z' fill='#e8dccb'/><ellipse cx='245' cy='535' rx='34' ry='16' fill='#f0b3b3' stroke='#2b2b33' stroke-width='5'/><ellipse cx='355' cy='535' rx='34' ry='16' fill='#f0b3b3' stroke='#2b2b33' stroke-width='5'/><ellipse cx='262' cy='420' rx='18' ry='14' fill='#f0b3b3' stroke='#2b2b33' stroke-width='4'/><ellipse cx='338' cy='420' rx='18' ry='14' fill='#f0b3b3' stroke='#2b2b33' stroke-width='4'/><g class='wiggle' data-cx='210' data-cy='170'><circle cx='185' cy='135' r='72' fill='#9b8572' stroke='#2b2b33' stroke-width='6'/><circle cx='188' cy='140' r='48' fill='#f2b8bf'/></g><g class='wiggle' data-cx='390' data-cy='170'><circle cx='415' cy='135' r='72' fill='#9b8572' stroke='#2b2b33' stroke-width='6'/><circle cx='412' cy='140' r='48' fill='#f2b8bf'/></g><path d='M300 120 C375 120 405 185 395 235 C385 285 340 320 300 320 C260 320 215 285 205 235 C195 185 225 120 300 120 Z' fill='#a89180' stroke='#2b2b33' stroke-width='6'/><ellipse cx='300' cy='275' rx='52' ry='38' fill='#e8dccb'/><g class='blink' data-cx='262' data-cy='215'><circle cx='262' cy='215' r='22' fill='#1d1b2a'/><circle cx='269' cy='207' r='8' fill='#fff'/><circle cx='256' cy='224' r='3.5' fill='#fff'/></g><g class='blink' data-cx='338' data-cy='215'><circle cx='338' cy='215' r='22' fill='#1d1b2a'/><circle cx='345' cy='207' r='8' fill='#fff'/><circle cx='332' cy='224' r='3.5' fill='#fff'/></g><ellipse cx='228' cy='258' rx='18' ry='11' fill='#f4889a' opacity='.6'/><ellipse cx='372' cy='258' rx='18' ry='11' fill='#f4889a' opacity='.6'/><ellipse cx='300' cy='258' rx='15' ry='11' fill='#f07f93' stroke='#2b2b33' stroke-width='4'/><path d='M288 280 Q300 292 312 280' fill='none' stroke='#2b2b33' stroke-width='4' stroke-linecap='round'/><g stroke='#5a4d42' stroke-width='3' stroke-linecap='round'><path d='M278 262 L200 246'/><path d='M278 270 L198 276'/><path d='M322 262 L400 246'/><path d='M322 270 L402 276'/></g>",
+ "scenes": [
+  {
+   "text": "Los ratones <span class='hl'>cantan</span> 🎶",
+   "narration": "Los ratones de verdad cantan canciones de amor… y tú nunca las has oído.",
+   "anim": "pop"
+  },
+  {
+   "text": "En <span class='hl'>Stuart Little</span>…",
+   "narration": "En Stuart Little, un ratón hecho por computadora habla como una persona.",
+   "anim": "shake",
+   "sub": "Stuart Little (1999)"
+  },
+  {
+   "text": "Canta cuando <span class='hl'>huele</span> a una hembra",
+   "narration": "El ratón macho real canta cuando huele el rastro de una hembra.",
+   "anim": "left",
+   "prop": "<g fill='#ffe066' stroke='#2b2b33' stroke-width='6' stroke-linejoin='round'><path d='M90 210 L90 80 L200 55 L200 185' fill='none' stroke-width='14' stroke='#2b2b33'/><path d='M90 80 L200 55' stroke='#2b2b33' stroke-width='22'/><ellipse cx='70' cy='212' rx='30' ry='22' transform='rotate(-20 70 212)'/><ellipse cx='180' cy='187' rx='30' ry='22' transform='rotate(-20 180 187)'/><path d='M240 260 L240 170' fill='none' stroke-width='12'/><ellipse cx='222' cy='262' rx='24' ry='18' transform='rotate(-20 222 262)'/></g>",
+   "propPos": "right",
+   "sub": "Holy y Guo 2005, Washington University"
+  },
+  {
+   "text": "Demasiado <span class='hl'>agudo</span> para ti",
+   "narration": "Pero canta en ultrasonido: demasiado agudo para el oído humano.",
+   "anim": "zoom",
+   "badge": "30–110 kHz",
+   "sub": "nosotros oímos hasta unos 20 kHz"
+  },
+  {
+   "text": "¡<span class='hl'>10</span> sílabas por segundo!",
+   "narration": "Y rapidísimo: unas diez sílabas por segundo.",
+   "anim": "jump",
+   "badge": "10 por segundo"
+  },
+  {
+   "text": "Con <span class='hl'>temas</span> que se repiten",
+   "narration": "Repite frases y temas, como el estribillo de una canción.",
+   "anim": "bob",
+   "prop": "<g fill='#ffe066' stroke='#2b2b33' stroke-width='6' stroke-linejoin='round'><path d='M90 210 L90 80 L200 55 L200 185' fill='none' stroke-width='14' stroke='#2b2b33'/><path d='M90 80 L200 55' stroke='#2b2b33' stroke-width='22'/><ellipse cx='70' cy='212' rx='30' ry='22' transform='rotate(-20 70 212)'/><ellipse cx='180' cy='187' rx='30' ry='22' transform='rotate(-20 180 187)'/><path d='M240 260 L240 170' fill='none' stroke-width='12'/><ellipse cx='222' cy='262' rx='24' ry='18' transform='rotate(-20 222 262)'/></g>",
+   "propPos": "left"
+  },
+  {
+   "text": "¡Suena como un <span class='hl'>pájaro</span>!",
+   "narration": "Los científicos bajaron el tono de la grabación… ¡y sonó como el canto de un pájaro!",
+   "anim": "left",
+   "prop": "<g stroke='#2b2b33' stroke-width='6' stroke-linejoin='round'><path d='M60 200 L20 230 L70 222 Z' fill='#3f7fd1'/><ellipse cx='150' cy='175' rx='95' ry='70' fill='#5aa0f0'/><path d='M110 165 Q150 120 200 170 Q160 200 110 165 Z' fill='#3f7fd1'/><circle cx='205' cy='120' r='52' fill='#5aa0f0'/><path d='M250 115 L290 128 L250 138 Z' fill='#ffb347'/><circle cx='218' cy='112' r='12' fill='#1d1b2a' stroke='none'/><circle cx='222' cy='108' r='4' fill='#fff' stroke='none'/><ellipse cx='195' cy='140' rx='12' ry='7' fill='#f4889a' stroke='none' opacity='.7'/><path d='M130 240 L125 270 M170 240 L175 270' fill='none'/></g><g fill='#ffe066' stroke='#2b2b33' stroke-width='5'><path d='M262 40 L262 0' fill='none'/><ellipse cx='250' cy='42' rx='16' ry='12'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "Un ratón que canta como pájaro. ¿Qué película revisamos?",
+   "anim": "hover",
+   "sub": "cuéntame en los comentarios 👇"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
