@@ -1,0 +1,71 @@
+{
+ "slug": "2026-12-18-mediodia-xoloitzcuintle-coco",
+ "style": "classic",
+ "animal": "xoloitzcuintle",
+ "habitat": "desert",
+ "rate": "+15%",
+ "caption": "🎬 El perro de Coco existe de verdad: es el xoloitzcuintle, perro sin pelo de México con al menos 3.500 años de historia. Su calvicie viene de un solo gen, FOXI3… ¡y ese mismo gen le quita dientes! ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #xoloitzcuintle #perros #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Xoloitzcuintle real vs Coco: ¿por qué no tiene pelo? 🎬",
+ "animalSvg": "<g class='tail' data-cx='395' data-cy='500'><path d='M390 505 Q450 500 470 440 Q480 400 465 370 Q458 362 452 372 Q462 410 448 445 Q430 480 388 485 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/></g><path d='M205 545 Q190 450 230 385 Q300 345 370 385 Q410 450 395 545 Q300 565 205 545 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><ellipse cx='255' cy='450' rx='16' ry='11' fill='#6e3b27' opacity='.55'/><ellipse cx='360' cy='490' rx='12' ry='9' fill='#6e3b27' opacity='.55'/><ellipse cx='330' cy='420' rx='9' ry='7' fill='#6e3b27' opacity='.5'/><path d='M248 430 L252 535 Q272 550 292 535 L298 450 L302 535 Q322 550 342 535 L352 430 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><ellipse cx='272' cy='542' rx='28' ry='15' fill='#8e5238' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><ellipse cx='328' cy='542' rx='28' ry='15' fill='#8e5238' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><path d='M262 534 V550 M282 534 V550 M318 534 V550 M338 534 V550' stroke='#2b1810' stroke-width='4'/><path d='M262 330 Q300 315 338 330 L345 400 Q300 415 255 400 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><g class='wiggle' data-cx='225' data-cy='170'><path d='M222 190 L170 40 Q245 70 268 150 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><path d='M228 165 L192 72 Q238 95 252 148 Z' fill='#e9a18a'/></g><g class='wiggle' data-cx='375' data-cy='170'><path d='M378 190 L430 40 Q355 70 332 150 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><path d='M372 165 L408 72 Q362 95 348 148 Z' fill='#e9a18a'/></g><path d='M300 130 Q385 130 398 205 Q405 260 382 300 Q350 345 300 348 Q250 345 218 300 Q195 260 202 205 Q215 130 300 130 Z' fill='#b5714e' stroke='#2b1810' stroke-width='6' stroke-linejoin='round'/><path d='M262 150 Q300 140 338 150' fill='none' stroke='#8e5238' stroke-width='5' stroke-linecap='round'/><path d='M272 168 Q300 160 328 168' fill='none' stroke='#8e5238' stroke-width='4' stroke-linecap='round'/><g class='blink' data-cx='258' data-cy='222'><ellipse cx='258' cy='222' rx='19' ry='17' fill='#fff' stroke='#2b1810' stroke-width='5'/><circle cx='261' cy='225' r='13' fill='#5a3418'/><circle cx='261' cy='225' r='7' fill='#1a0d06'/><circle cx='266' cy='218' r='5' fill='#fff'/></g><g class='blink' data-cx='342' data-cy='222'><ellipse cx='342' cy='222' rx='19' ry='17' fill='#fff' stroke='#2b1810' stroke-width='5'/><circle cx='339' cy='225' r='13' fill='#5a3418'/><circle cx='339' cy='225' r='7' fill='#1a0d06'/><circle cx='344' cy='218' r='5' fill='#fff'/></g><path d='M262 262 Q300 248 338 262 Q345 315 300 330 Q255 315 262 262 Z' fill='#8e5238' opacity='.45'/><path d='M280 268 Q300 258 320 268 Q318 286 300 289 Q282 286 280 268 Z' fill='#1a0d06'/><ellipse cx='292' cy='268' rx='6' ry='3.5' fill='#fff' opacity='.7'/><path d='M300 289 V300 Q286 314 270 304 M300 300 Q314 314 330 304' fill='none' stroke='#2b1810' stroke-width='5' stroke-linecap='round'/><ellipse cx='228' cy='282' rx='14' ry='8' fill='#ff8fa3' opacity='.6'/><ellipse cx='372' cy='282' rx='14' ry='8' fill='#ff8fa3' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "El perro de <span class='hl'>Coco</span> existe… ¡y le faltan dientes!",
+   "narration": "¿Sabías que el perro de Coco existe, y que su calvicie le roba dientes?",
+   "anim": "pop"
+  },
+  {
+   "text": "Es un <span class='hl'>xoloitzcuintle</span>",
+   "narration": "El perrito de Miguel es un xoloitzcuintle, el perro sin pelo de México.",
+   "anim": "bob",
+   "sub": "perro nacional de México"
+  },
+  {
+   "text": "Lleva aquí <span class='hl'>3.500 años</span>",
+   "narration": "La raza ya existía hace al menos tres mil quinientos años.",
+   "anim": "left",
+   "badge": "3.500 años",
+   "prop": "<path d='M30 270 H270 L245 230 H55 Z M65 230 L85 180 H215 L235 230 M95 180 L112 130 H188 L205 180 M122 130 L135 90 H165 L178 130' fill='#d9b38c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='132' y='55' width='36' height='35' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Xolotl + itzcuintli = <span class='hl'>perro de Xólotl</span>",
+   "narration": "Su nombre une a Xólotl, dios del rayo y la muerte, con itzcuintli: perro.",
+   "anim": "bob",
+   "sub": "guía de las almas al Mictlán"
+  },
+  {
+   "text": "Una <span class='hl'>bolsa de agua caliente</span> con patas",
+   "narration": "Su piel sin pelo pasa el calor, y los aztecas lo usaban para calentar enfermos.",
+   "anim": "left",
+   "prop": "<rect x='50' y='90' width='200' height='170' rx='60' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='120' y='40' width='60' height='55' rx='10' fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M100 140 q20 -15 40 0 t40 0 t40 0' fill='none' stroke='#fff' stroke-width='8' stroke-linecap='round'/><path d='M100 190 q20 -15 40 0 t40 0 t40 0' fill='none' stroke='#fff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Por qué no tiene pelo? <span class='hl'>Un solo gen</span>",
+   "narration": "¿Por qué es pelón? Por un cambio de siete letras en el gen FOXI3.",
+   "anim": "left",
+   "badge": "FOXI3",
+   "prop": "<path d='M100 20 Q200 80 100 150 Q0 220 100 280' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M200 20 Q100 80 200 150 Q300 220 200 280' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M115 45 H185 M140 85 H160 M115 125 H185 M115 175 H185 M140 215 H160 M115 255 H185' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='108' y='160' width='84' height='30' rx='8' fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Science, 2008"
+  },
+  {
+   "text": "¡El mismo gen le <span class='hl'>quita dientes</span>!",
+   "narration": "Y ese mismo cambio deja a muchos xolos con menos dientes.",
+   "anim": "left",
+   "prop": "<path d='M80 60 Q150 20 220 60 Q240 120 210 170 L195 260 Q180 270 170 255 L150 180 L130 255 Q120 270 105 260 L90 170 Q60 120 80 60 Z' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M60 40 L240 260' stroke='#e63946' stroke-width='18' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "jump",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
