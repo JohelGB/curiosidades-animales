@@ -1,0 +1,71 @@
+{
+ "slug": "2026-12-18-tarde-rana-princesa-sapo",
+ "style": "classic",
+ "animal": "rana leopardo",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 En La princesa y el sapo un príncipe se vuelve rana, pero la rana real tiene un truco más loco: hunde los ojos en la cabeza para empujar la comida a la garganta. Sin esa ayuda necesita casi el doble de tragos. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #rana #anfibios #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Rana real vs La princesa y el sapo: ¿traga con los ojos? 🎬",
+ "animalSvg": "<ellipse cx='135' cy='440' rx='85' ry='70' fill='#7cb653' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='465' cy='440' rx='85' ry='70' fill='#7cb653' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='120' cy='425' rx='20' ry='13' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><ellipse cx='480' cy='425' rx='20' ry='13' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><path d='M70 500 Q40 520 30 545 M90 510 Q75 540 80 560 M115 512 Q115 540 130 555' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M530 500 Q560 520 570 545 M510 510 Q525 540 520 560 M485 512 Q485 540 470 555' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='300' cy='390' rx='180' ry='140' fill='#7cb653' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='300' cy='275' rx='175' ry='110' fill='#7cb653' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='300' cy='430' rx='110' ry='85' fill='#f3ecc8' stroke='#1d2b36' stroke-width='5'/><path d='M175 250 Q160 360 190 450 M425 250 Q440 360 410 450' fill='none' stroke='#c9e3a3' stroke-width='9' stroke-linecap='round'/><ellipse cx='150' cy='380' rx='18' ry='26' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><ellipse cx='450' cy='380' rx='18' ry='26' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><ellipse cx='300' cy='245' rx='20' ry='14' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><ellipse cx='255' cy='295' rx='13' ry='9' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><ellipse cx='345' cy='295' rx='13' ry='9' fill='#5a3d22' stroke='#c9e3a3' stroke-width='5'/><circle cx='205' cy='195' r='58' fill='#7cb653' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><g class='blink' data-cx='205' data-cy='195'><circle cx='205' cy='195' r='40' fill='#e9b949' stroke='#1d2b36' stroke-width='5'/><ellipse cx='205' cy='197' rx='24' ry='13' fill='#1d2b36'/><circle cx='193' cy='181' r='10' fill='#fff'/><circle cx='219' cy='205' r='4' fill='#fff'/></g><circle cx='395' cy='195' r='58' fill='#7cb653' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><g class='blink' data-cx='395' data-cy='195'><circle cx='395' cy='195' r='40' fill='#e9b949' stroke='#1d2b36' stroke-width='5'/><ellipse cx='395' cy='197' rx='24' ry='13' fill='#1d2b36'/><circle cx='383' cy='181' r='10' fill='#fff'/><circle cx='409' cy='205' r='4' fill='#fff'/></g><circle cx='280' cy='268' r='5' fill='#1d2b36'/><circle cx='320' cy='268' r='5' fill='#1d2b36'/><path d='M175 315 Q300 375 425 315' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='185' cy='335' rx='22' ry='13' fill='#ff9db0' opacity='.8'/><ellipse cx='415' cy='335' rx='22' ry='13' fill='#ff9db0' opacity='.8'/><path d='M230 440 Q225 500 215 530' fill='none' stroke='#7cb653' stroke-width='34' stroke-linecap='round'/><path d='M370 440 Q375 500 385 530' fill='none' stroke='#7cb653' stroke-width='34' stroke-linecap='round'/><path d='M215 530 l-30 15 M215 530 l-5 25 M215 530 l22 18 M385 530 l30 15 M385 530 l5 25 M385 530 l-22 18' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "Esta rana traga… <span class='hl'>¡con los ojos!</span>",
+   "narration": "¿Sabías que la rana real se ayuda con los ojos para tragar?",
+   "anim": "pop"
+  },
+  {
+   "text": "<span class='hl'>La princesa y el sapo</span>",
+   "narration": "En La princesa y el sapo, un príncipe se convierte en rana.",
+   "anim": "bob",
+   "sub": "película de 2009"
+  },
+  {
+   "text": "Caza <span class='hl'>en un parpadeo</span>",
+   "narration": "La rana real caza con la lengua más rápido que un parpadeo.",
+   "anim": "left",
+   "prop": "<path d='M170 20 L80 160 H140 L110 280 L220 120 H155 Z' fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Lengua <span class='hl'>10 veces</span> más blanda",
+   "narration": "Su lengua es diez veces más blanda que la tuya.",
+   "anim": "bob",
+   "badge": "10×"
+  },
+  {
+   "text": "Saliva <span class='hl'>mágica</span>",
+   "narration": "Su saliva es aguada al golpear y luego más espesa que la miel.",
+   "anim": "left",
+   "prop": "<path d='M150 30 Q60 160 80 210 Q100 270 150 270 Q200 270 220 210 Q240 160 150 30 Z' fill='#f4a822' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='120' cy='190' rx='14' ry='26' fill='#ffe08a'/>",
+   "propPos": "right",
+   "sub": "Georgia Tech, 2017"
+  },
+  {
+   "text": "Para tragar… <span class='hl'>¡hunde los ojos!</span>",
+   "narration": "Para tragar, hunde los ojos y estos empujan la comida a la garganta.",
+   "anim": "left",
+   "prop": "<circle cx='90' cy='90' r='45' fill='#e9b949' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='210' cy='90' r='45' fill='#e9b949' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M90 150 V250 M65 225 L90 250 L115 225 M210 150 V250 M185 225 L210 250 L235 225' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/>",
+   "propPos": "right",
+   "sub": "rayos X, U. de Massachusetts"
+  },
+  {
+   "text": "Sin ojos: <span class='hl'>casi el doble</span> de tragos",
+   "narration": "Sin esa ayuda, necesita casi el doble de tragos por grillo.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='160' rx='95' ry='45' fill='#6b4a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='65' cy='145' r='30' fill='#6b4a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M45 125 Q0 60 20 20 M60 118 Q40 50 70 15 M200 140 L260 80 L270 200 M120 200 L100 250 M160 200 L170 255' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='55' cy='140' r='6' fill='#fff'/>",
+   "propPos": "right",
+   "badge": "+74 %"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "jump",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
