@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-19-manana-grillo-mulan",
+ "style": "classic",
+ "animal": "grillo",
+ "habitat": "night",
+ "rate": "+15%",
+ "caption": "🎬 En Mulán un grillo es de la suerte, y en China lo es desde hace más de 2.500 años. Pero el grillo real esconde algo mejor: sus orejas están en las patas y su canto marca la temperatura (chirridos en 15 s + 40 = °F). ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #grillo #insectos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Grillo real vs Mulán: ¿es un termómetro? 🎬",
+ "ytTitle": "Grillo real: su canto te dice la temperatura (Mulán) 🦗 #Shorts",
+ "animalSvg": "<g class='wiggle' data-cx='470' data-cy='250'><path d='M470 255 Q430 120 300 90 Q200 75 150 120' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M490 258 Q480 130 380 70 Q300 30 230 50' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/></g> <g class='tail' data-cx='130' data-cy='330'><path d='M125 320 Q80 290 45 280 M125 345 Q85 360 45 375' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/></g> <path d='M300 380 L250 470 L290 500 M360 380 L370 480 L405 500' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <ellipse cx='275' cy='335' rx='165' ry='82' fill='#5a3d28' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M120 300 Q200 230 360 250 L380 320 Q250 330 120 320 Z' fill='#8a6240' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M160 300 Q240 270 340 275 M190 315 L230 280 M250 310 L280 275 M300 305 L320 272' fill='none' stroke='#c79a6a' stroke-width='5' stroke-linecap='round'/> <g transform='rotate(-22 230 395)'><ellipse cx='230' cy='395' rx='120' ry='40' fill='#6b4a2f' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 395 L300 395' stroke='#c79a6a' stroke-width='5' stroke-linecap='round'/></g> <path d='M125 445 L105 540 L150 548' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M112 480 L95 470 M108 505 L90 497' fill='none' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/> <ellipse cx='395' cy='315' rx='62' ry='72' fill='#4a3322' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M430 380 L440 470 L470 485 M480 375 L515 460 L545 470' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <ellipse cx='441' cy='430' rx='9' ry='14' fill='#f3ecc8' stroke='#1d2b36' stroke-width='3'/> <circle cx='475' cy='310' r='78' fill='#5a3d28' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <g class='blink' data-cx='490' data-cy='290'><circle cx='490' cy='290' r='30' fill='#fff' stroke='#1d2b36' stroke-width='5'/><circle cx='497' cy='293' r='19' fill='#1d2b36'/><circle cx='490' cy='284' r='7' fill='#fff'/><circle cx='503' cy='300' r='3' fill='#fff'/></g> <ellipse cx='515' cy='345' rx='18' ry='10' fill='#ff9db0' opacity='.8'/> <path d='M520 365 Q535 375 548 362' fill='none' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "Este insecto es un <span class='hl'>termómetro</span>",
+   "narration": "¿Sabías que este grillo es un termómetro?",
+   "anim": "pop"
+  },
+  {
+   "text": "<span class='hl'>Mulán</span>",
+   "narration": "En Mulán, un grillo es un amuleto de la suerte.",
+   "anim": "bob",
+   "sub": "película de 1998"
+  },
+  {
+   "text": "En China: <span class='hl'>símbolo de suerte</span>",
+   "narration": "En China es símbolo de suerte desde hace más de dos mil quinientos años.",
+   "anim": "bob",
+   "badge": "+2.500 años"
+  },
+  {
+   "text": "Lo guardaban <span class='hl'>en jaulitas</span>",
+   "narration": "Hace más de mil años que lo guardan en jaulitas por su canto.",
+   "anim": "left",
+   "prop": "<path d='M60 270 V140 Q60 40 150 40 Q240 40 240 140 V270 Z' fill='#f3d27a' opacity='.25' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M100 270 V70 M150 270 V40 M200 270 V70 M60 160 H240 M60 215 H240' fill='none' stroke='#b5651d' stroke-width='6' stroke-linecap='round'/><path d='M40 270 H260' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='30' r='14' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "desde la dinastía Tang"
+  },
+  {
+   "text": "Solo canta <span class='hl'>el macho</span>",
+   "narration": "Solo canta el macho, frotando un ala contra otra.",
+   "anim": "left",
+   "prop": "<path d='M80 200 V90 L140 75 V185' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='65' cy='200' r='20' fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='125' cy='185' r='20' fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M190 110 Q230 150 190 190 M220 80 Q280 150 220 220' fill='none' stroke='#ffe066' stroke-width='10' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Sus orejas: <span class='hl'>¡en las patas!</span>",
+   "narration": "Y oye con orejas que tiene en las patas delanteras.",
+   "anim": "left",
+   "prop": "<path d='M120 60 Q230 50 230 150 Q230 200 190 220 Q170 235 170 260 Q165 285 135 280' fill='#ffcf9e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 110 Q195 100 195 150 Q190 185 160 180' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Chirridos en 15 s <span class='hl'>+ 40</span> = °F",
+   "narration": "Truco de mil ochocientos noventa y siete: sus chirridos en quince segundos, más cuarenta.",
+   "anim": "left",
+   "prop": "<rect x='120' y='30' width='60' height='190' rx='30' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='235' r='45' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='138' y='110' width='24' height='120' fill='#e63946'/><path d='M180 80 H205 M180 120 H205 M180 160 H205' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Ley de Dolbear · aproximado (NOAA)"
+  },
+  {
+   "text": "30 chirridos → <span class='hl'>70 °F</span>",
+   "narration": "Treinta chirridos: setenta Fahrenheit, unos veintiún grados.",
+   "anim": "jump",
+   "badge": "≈ 21 °C"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "narration": "¿Qué película revisamos?",
+   "anim": "bob",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
