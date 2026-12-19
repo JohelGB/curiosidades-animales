@@ -53,3 +53,4 @@ albatros-laysan|Phoebastria immutabilis|4|5|Laysan albatross
 rana-leopardo|Lithobates pipiens|4|5|leopard frog
 rana-leopardo-b|Lithobates pipiens|4|5|leopard frog Lithobates
 rana-leopardo-c|Rana pipiens|4|5|frog eating
+alce|Alces alces|4|5|moose swimming
