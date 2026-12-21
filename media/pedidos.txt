@@ -55,3 +55,4 @@ rana-leopardo-b|Lithobates pipiens|4|5|leopard frog Lithobates
 rana-leopardo-c|Rana pipiens|4|5|frog eating
 alce|Alces alces|4|5|moose swimming
 oso-negro|Ursus americanus|4|5|american black bear
+oso-negro-b|Ursus americanus|4|5|Ursus americanus
