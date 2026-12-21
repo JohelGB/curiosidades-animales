@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-21-manana-pez-limpiador-espantatiburones",
+ "style": "classic",
+ "animal": "lábrido limpiador",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 El pez de El espantatiburones existe: el lábrido limpiador de raya azul revisa más de 2.000 peces al día comiendo sus parásitos. Y en experimentos se reconoció en un espejo y hasta en fotos de su propia cara. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #peces #animalesmarinos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Pez limpiador real vs El espantatiburones: ¿se reconoce en el espejo? 🎬",
+ "animalSvg": "<defs><linearGradient id='wg' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='#1e6bff'/><stop offset='0.45' stop-color='#5aa8ff'/><stop offset='0.75' stop-color='#dcefff'/><stop offset='1' stop-color='#fff6d8'/></linearGradient><clipPath id='wb'><path d='M120 300 Q140 228 300 222 Q455 220 528 288 Q536 300 528 312 Q455 378 300 376 Q140 372 120 300 Z'/></clipPath></defs><g class='tail' data-cx='125' data-cy='300'><path d='M128 300 Q90 245 58 232 Q74 300 58 368 Q90 355 128 300 Z' fill='#1e6bff' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/><path d='M62 270 L120 296 L120 304 L62 330 Z' fill='#0d1430'/></g><path d='M190 236 Q330 180 470 236 L455 248 Q330 206 205 246 Z' fill='#2f7bff' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M200 236 Q330 196 460 240' fill='none' stroke='#0d1430' stroke-width='6'/><path d='M210 365 Q300 405 390 368 L380 358 Q300 385 220 356 Z' fill='#2f7bff' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/><path d='M120 300 Q140 228 300 222 Q455 220 528 288 Q536 300 528 312 Q455 378 300 376 Q140 372 120 300 Z' fill='url(#wg)'/><g clip-path='url(#wb)'><path d='M110 262 Q300 270 520 293 L535 300 L520 307 Q300 330 110 338 Z' fill='#0d1430'/></g><path d='M120 300 Q140 228 300 222 Q455 220 528 288 Q536 300 528 312 Q455 378 300 376 Q140 372 120 300 Z' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><g class='flap' data-cx='420' data-cy='318'><path d='M420 318 Q380 330 380 360 Q405 358 428 335 Z' fill='#cfe6ff' stroke='#1d2b36' stroke-width='5' stroke-linejoin='round'/></g><path d='M512 312 Q522 318 530 308' fill='none' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/><g class='blink' data-cx='478' data-cy='275'><circle cx='478' cy='275' r='20' fill='#fff' stroke='#1d2b36' stroke-width='5'/><circle cx='482' cy='277' r='12' fill='#111'/><circle cx='486' cy='271' r='4.5' fill='#fff'/></g><ellipse cx='492' cy='328' rx='11' ry='6' fill='#ff5a8a' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "¿Este pez <span class='hl'>se reconoce</span> en el espejo?",
+   "narration": "¿Sabías que el pez de El espantatiburones se reconoce en el espejo?",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película <span class='hl'>lava ballenas</span>",
+   "narration": "En El espantatiburones, ese pez lava ballenas.",
+   "anim": "walk",
+   "sub": "El espantatiburones (2004)"
+  },
+  {
+   "text": "Y sí: es un <span class='hl'>pez limpiador</span> real",
+   "narration": "Y existe: el lábrido limpiador come parásitos de otros peces.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='110' fill='#e8f7ff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><g fill='#b5651d' stroke='#1d2b36' stroke-width='5'><ellipse cx='110' cy='120' rx='22' ry='14'/><ellipse cx='190' cy='130' rx='20' ry='13'/><ellipse cx='140' cy='195' rx='22' ry='14'/><ellipse cx='200' cy='195' rx='16' ry='11'/></g><path d='M95 112 l-14 -10 M125 112 l14 -10 M176 122 l-12 -10 M204 122 l12 -10 M126 188 l-12 -10 M156 188 l12 -10' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "lábrido limpiador de raya azul"
+  },
+  {
+   "text": "Atiende <span class='hl'>muchísimos clientes</span>",
+   "narration": "Cada día revisa a más de dos mil clientes.",
+   "anim": "left",
+   "prop": "<g transform='translate(0 60)'><path d='M50 90 Q150 20 250 90 Q150 160 50 90 Z' fill='#ff9f43' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M50 90 L10 55 L10 125 Z' fill='#ff9f43' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='215' cy='80' r='10' fill='#111'/></g><g transform='translate(40 160) scale(0.7)'><path d='M50 90 Q150 20 250 90 Q150 160 50 90 Z' fill='#9b5de5' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M50 90 L10 55 L10 125 Z' fill='#9b5de5' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='215' cy='80' r='10' fill='#111'/></g>",
+   "propPos": "right",
+   "badge": "+2.000 al día"
+  },
+  {
+   "text": "¡Entra en la <span class='hl'>boca de morenas</span>!",
+   "narration": "Hasta se mete en la boca de las morenas.",
+   "anim": "left",
+   "prop": "<path d='M40 290 Q60 160 140 120 Q230 80 260 140 L270 200 Q230 175 190 200 Q160 230 150 290 Z' fill='#7a8f3a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M140 120 Q220 70 280 110 L262 140 Q220 100 170 140 Z' fill='#7a8f3a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M262 140 L270 200 L190 200 Z' fill='#c0392b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M200 140 l8 12 l8 -12 l8 12 l8 -12 l8 12' fill='none' stroke='#fff' stroke-width='5'/><circle cx='170' cy='125' r='10' fill='#ffe066' stroke='#1d2b36' stroke-width='5'/><circle cx='172' cy='125' r='4' fill='#111'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Y ahora, <span class='hl'>el espejo</span>",
+   "narration": "En dos mil diecinueve, le marcaron la garganta y le pusieron un espejo.",
+   "anim": "left",
+   "prop": "<rect x='80' y='20' width='140' height='220' rx='70' fill='#bfe3ff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M120 60 L170 40 M110 100 L190 60' stroke='#fff' stroke-width='10' stroke-linecap='round'/><rect x='135' y='240' width='30' height='40' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='150' cy='285' rx='70' ry='12' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Masanori Kohda, Japón"
+  },
+  {
+   "text": "¡Intentó <span class='hl'>rascarse la mancha</span>!",
+   "narration": "¡Y al verse, intentó rascarse la mancha!",
+   "anim": "shake",
+   "prop": "<rect x='80' y='20' width='140' height='220' rx='70' fill='#bfe3ff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M120 60 L170 40 M110 100 L190 60' stroke='#fff' stroke-width='10' stroke-linecap='round'/><rect x='135' y='240' width='30' height='40' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='150' cy='285' rx='70' ry='12' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Hasta reconoce <span class='hl'>su cara en fotos</span>",
+   "narration": "Y en dos mil veintitrés, reconoció su cara en fotos, y atacaba las de otros.",
+   "anim": "left",
+   "prop": "<rect x='40' y='40' width='220' height='200' rx='12' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='60' y='60' width='180' height='140' fill='#bfe3ff'/><path d='M85 130 Q130 100 190 115 Q215 128 190 142 Q130 160 85 130 Z' fill='#5aa8ff' stroke='#1d2b36' stroke-width='5'/><path d='M85 130 L65 115 L65 145 Z' fill='#1e6bff' stroke='#1d2b36' stroke-width='5'/><circle cx='188' cy='124' r='6' fill='#111'/><circle cx='170' cy='140' r='9' fill='#8a4b1d'/>",
+   "propPos": "right",
+   "badge": "2023"
+  },
+  {
+   "text": "¿Tú lo <span class='hl'>sabías</span>?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "prop": "<path d='M70 110 H230 L240 250 Q150 285 60 250 Z' fill='#f4a72a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='80' y='70' width='140' height='45' rx='10' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='100' y='160' width='100' height='55' rx='8' fill='#fff3cf' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
