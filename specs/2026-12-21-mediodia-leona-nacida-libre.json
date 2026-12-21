@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-21-mediodia-leona-nacida-libre",
+ "style": "classic",
+ "animal": "leona",
+ "habitat": "savanna",
+ "rate": "+15%",
+ "caption": "🎬 La leona de Nacida libre existió de verdad: Elsa quedó huérfana en Kenia en 1956, la criaron Joy y George Adamson y le enseñaron a vivir en libertad. Ya libre en el Parque Meru, volvió a visitarlos con tres cachorros salvajes. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #leones #leona #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Leona real vs Nacida libre: ¿Elsa existió? 🎬",
+ "animalSvg": "<g class='tail' data-cx='390' data-cy='500'><path d='M390 505 Q480 500 490 430' fill='none' stroke='#2b2420' stroke-width='22' stroke-linecap='round'/><path d='M390 505 Q480 500 490 430' fill='none' stroke='#d9a35a' stroke-width='12' stroke-linecap='round'/><ellipse cx='492' cy='418' rx='18' ry='24' fill='#5a3a20' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/></g><path d='M200 545 Q185 400 300 360 Q415 400 400 545 Z' fill='#d9a35a' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><path d='M255 420 Q300 400 345 420 L340 540 L260 540 Z' fill='#f1d39c'/><ellipse cx='255' cy='545' rx='40' ry='22' fill='#e2b46c' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><ellipse cx='345' cy='545' rx='40' ry='22' fill='#e2b46c' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><path d='M240 535 L241 553 M258 533 L259 555 M276 535 L275 553 M324 535 L325 553 M342 533 L341 555 M360 535 L359 553' stroke='#2b2420' stroke-width='4'/><g class='wiggle' data-cx='235' data-cy='150'><circle cx='228' cy='145' r='26' fill='#d9a35a' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><circle cx='228' cy='145' r='13' fill='#b97a3f'/></g><g class='wiggle' data-cx='365' data-cy='150'><circle cx='372' cy='145' r='26' fill='#d9a35a' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><circle cx='372' cy='145' r='13' fill='#b97a3f'/></g><path d='M215 215 Q220 140 300 138 Q380 140 385 215 Q390 280 350 310 Q325 330 300 330 Q275 330 250 310 Q210 280 215 215 Z' fill='#d9a35a' stroke='#2b2420' stroke-width='6' stroke-linejoin='round'/><ellipse cx='300' cy='290' rx='48' ry='36' fill='#f6e2b8'/><g class='blink' data-cx='262' data-cy='225'><ellipse cx='262' cy='225' rx='19' ry='17' fill='#fff' stroke='#2b2420' stroke-width='5'/><circle cx='264' cy='227' r='12' fill='#8a5a10'/><circle cx='264' cy='227' r='6' fill='#1d1410'/><circle cx='268' cy='221' r='4' fill='#fff'/></g><g class='blink' data-cx='338' data-cy='225'><ellipse cx='338' cy='225' rx='19' ry='17' fill='#fff' stroke='#2b2420' stroke-width='5'/><circle cx='336' cy='227' r='12' fill='#8a5a10'/><circle cx='336' cy='227' r='6' fill='#1d1410'/><circle cx='340' cy='221' r='4' fill='#fff'/></g><path d='M282 268 L318 268 L300 290 Z' fill='#6b3a2a' stroke='#2b2420' stroke-width='4' stroke-linejoin='round'/><path d='M300 290 L300 300 Q288 312 276 304 M300 300 Q312 312 324 304' fill='none' stroke='#2b2420' stroke-width='4' stroke-linecap='round'/><circle cx='272' cy='292' r='3' fill='#2b2420'/><circle cx='262' cy='300' r='3' fill='#2b2420'/><circle cx='328' cy='292' r='3' fill='#2b2420'/><circle cx='338' cy='300' r='3' fill='#2b2420'/><ellipse cx='240' cy='268' rx='14' ry='8' fill='#ff8fa3' opacity='0.5'/><ellipse cx='360' cy='268' rx='14' ry='8' fill='#ff8fa3' opacity='0.5'/>",
+ "scenes": [
+  {
+   "text": "La leona de <span class='hl'>Nacida libre</span> existió",
+   "narration": "¿Sabías que la leona de Nacida libre existió de verdad?",
+   "anim": "pop"
+  },
+  {
+   "text": "Tres cachorras <span class='hl'>huérfanas</span>",
+   "narration": "En Kenia, en mil novecientos cincuenta y seis, quedaron huérfanas tres cachorras.",
+   "anim": "left",
+   "prop": "<g transform='translate(70 190) scale(1.1)'><circle cx='-28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='0' cy='0' r='42' fill='#e2b46c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='0' cy='18' rx='18' ry='13' fill='#f6e2b8'/><circle cx='-14' cy='-4' r='6' fill='#1d2b36'/><circle cx='14' cy='-4' r='6' fill='#1d2b36'/><path d='M-6 12 L6 12 L0 19 Z' fill='#6b3a2a'/><circle cx='-12' cy='-16' r='5' fill='#5a3a20' opacity='0.5'/><circle cx='10' cy='-20' r='5' fill='#5a3a20' opacity='0.5'/></g><g transform='translate(150 150) scale(1.1)'><circle cx='-28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='0' cy='0' r='42' fill='#e2b46c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='0' cy='18' rx='18' ry='13' fill='#f6e2b8'/><circle cx='-14' cy='-4' r='6' fill='#1d2b36'/><circle cx='14' cy='-4' r='6' fill='#1d2b36'/><path d='M-6 12 L6 12 L0 19 Z' fill='#6b3a2a'/><circle cx='-12' cy='-16' r='5' fill='#5a3a20' opacity='0.5'/><circle cx='10' cy='-20' r='5' fill='#5a3a20' opacity='0.5'/></g><g transform='translate(230 190) scale(1.1)'><circle cx='-28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='0' cy='0' r='42' fill='#e2b46c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='0' cy='18' rx='18' ry='13' fill='#f6e2b8'/><circle cx='-14' cy='-4' r='6' fill='#1d2b36'/><circle cx='14' cy='-4' r='6' fill='#1d2b36'/><path d='M-6 12 L6 12 L0 19 Z' fill='#6b3a2a'/><circle cx='-12' cy='-16' r='5' fill='#5a3a20' opacity='0.5'/><circle cx='10' cy='-20' r='5' fill='#5a3a20' opacity='0.5'/></g>",
+   "propPos": "right",
+   "badge": "1956",
+   "sub": "norte de Kenia"
+  },
+  {
+   "text": "Joy Adamson crió a <span class='hl'>Elsa</span>",
+   "narration": "Joy Adamson y su esposo criaron a la más pequeña: Elsa.",
+   "anim": "left",
+   "prop": "<rect x='95' y='60' width='110' height='40' rx='10' fill='#ff8fa3' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M110 100 H190 V150 Q235 170 235 215 V250 Q235 275 210 275 H90 Q65 275 65 250 V215 Q65 170 110 150 Z' fill='#ffffff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M70 205 H230 V250 Q230 270 210 270 H90 Q70 270 70 250 Z' fill='#fff3cf'/><path d='M150 30 L150 60' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "sus hermanas fueron a un zoológico"
+  },
+  {
+   "text": "Le enseñaron a <span class='hl'>ser salvaje</span>",
+   "narration": "Pero no la encerraron: le enseñaron a ser salvaje.",
+   "anim": "walk"
+  },
+  {
+   "text": "Libre en el <span class='hl'>Parque Meru</span>",
+   "narration": "La soltaron en el Parque Meru y aprendió a cazar sola.",
+   "anim": "left",
+   "prop": "<path d='M140 280 L150 150 L160 280 Z' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 170 L90 130 M150 170 L210 125' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='150' cy='110' rx='130' ry='42' fill='#6fb35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='240' cy='60' r='30' fill='#ffd166' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Kenia"
+  },
+  {
+   "text": "¡Volvió con <span class='hl'>3 cachorros</span>!",
+   "narration": "Después volvió a visitarlos con tres cachorros salvajes.",
+   "anim": "jump",
+   "prop": "<g transform='translate(70 190) scale(1.1)'><circle cx='-28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='0' cy='0' r='42' fill='#e2b46c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='0' cy='18' rx='18' ry='13' fill='#f6e2b8'/><circle cx='-14' cy='-4' r='6' fill='#1d2b36'/><circle cx='14' cy='-4' r='6' fill='#1d2b36'/><path d='M-6 12 L6 12 L0 19 Z' fill='#6b3a2a'/><circle cx='-12' cy='-16' r='5' fill='#5a3a20' opacity='0.5'/><circle cx='10' cy='-20' r='5' fill='#5a3a20' opacity='0.5'/></g><g transform='translate(150 150) scale(1.1)'><circle cx='-28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='0' cy='0' r='42' fill='#e2b46c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='0' cy='18' rx='18' ry='13' fill='#f6e2b8'/><circle cx='-14' cy='-4' r='6' fill='#1d2b36'/><circle cx='14' cy='-4' r='6' fill='#1d2b36'/><path d='M-6 12 L6 12 L0 19 Z' fill='#6b3a2a'/><circle cx='-12' cy='-16' r='5' fill='#5a3a20' opacity='0.5'/><circle cx='10' cy='-20' r='5' fill='#5a3a20' opacity='0.5'/></g><g transform='translate(230 190) scale(1.1)'><circle cx='-28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='28' cy='-30' r='16' fill='#d9a35a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='0' cy='0' r='42' fill='#e2b46c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='0' cy='18' rx='18' ry='13' fill='#f6e2b8'/><circle cx='-14' cy='-4' r='6' fill='#1d2b36'/><circle cx='14' cy='-4' r='6' fill='#1d2b36'/><path d='M-6 12 L6 12 L0 19 Z' fill='#6b3a2a'/><circle cx='-12' cy='-16' r='5' fill='#5a3a20' opacity='0.5'/><circle cx='10' cy='-20' r='5' fill='#5a3a20' opacity='0.5'/></g>",
+   "propPos": "right",
+   "badge": "3 cachorros"
+  },
+  {
+   "text": "Su libro: <span class='hl'>25 idiomas</span>",
+   "narration": "Su historia fue libro en veinticinco idiomas y película en mil novecientos sesenta y seis.",
+   "anim": "left",
+   "prop": "<path d='M40 70 Q95 50 150 80 Q205 50 260 70 V240 Q205 220 150 250 Q95 220 40 240 Z' fill='#fff3cf' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 80 V250' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M65 110 H125 M65 140 H125 M65 170 H115 M175 110 H235 M175 140 H235 M175 170 H225' stroke='#8a8a8a' stroke-width='6' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "1960"
+  },
+  {
+   "text": "Los leones actores <span class='hl'>también</span> quedaron libres",
+   "narration": "Y tres leones de la película también volvieron a la vida salvaje.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='110' fill='#3d4a5c' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='150' r='22' fill='#cfd8e3' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='80' r='26' fill='#cfd8e3' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='220' r='26' fill='#cfd8e3' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='80' cy='150' r='26' fill='#cfd8e3' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='220' cy='150' r='26' fill='#cfd8e3' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "George Adamson, 1965"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "jump",
+   "prop": "<path d='M70 110 H230 L240 250 Q150 285 60 250 Z' fill='#f4a72a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='80' y='70' width='140' height='45' rx='10' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='100' y='160' width='100' height='55' rx='8' fill='#fff3cf' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
