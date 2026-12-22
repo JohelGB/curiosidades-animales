@@ -1,0 +1,81 @@
+{
+ "slug": "2026-12-22-mediodia-narval-elf",
+ "style": "classic",
+ "animal": "narval",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 El narval de la película Elf no tiene un cuerno: es un diente. Su colmillo izquierdo atraviesa el labio, mide hasta 2,7 m, tiene miles de terminaciones nerviosas y en 2017 unos drones lo grabaron aturdiendo bacalaos con él. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #narval #animalesmarinos #peliculas #cine #navidad #sabiasque #datoscuriosos #fyp",
+ "title": "Narval real vs Elf: ¿su cuerno es un diente? 🎬",
+ "animalSvg": "<defs><linearGradient id='nb' x1='0' x2='0' y1='0' y2='1'><stop offset='0' stop-color='#6f7f8c'/><stop offset='0.55' stop-color='#a9b6bf'/><stop offset='1' stop-color='#eef2f4'/></linearGradient><clipPath id='nc'><path d='M90 320 Q120 240 250 232 Q360 228 405 290 Q418 320 400 345 Q350 395 240 392 Q130 390 90 320 Z'/></clipPath></defs><g class='tail' data-cx='95' data-cy='320'><path d='M98 320 Q60 300 20 250 Q40 300 30 320 Q40 340 20 392 Q60 340 98 320 Z' fill='#6f7f8c' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/></g><path d='M90 320 Q120 240 250 232 Q360 228 405 290 Q418 320 400 345 Q350 395 240 392 Q130 390 90 320 Z' fill='url(#nb)'/><g clip-path='url(#nc)' fill='#4d5b66' opacity='0.75'><ellipse cx='170' cy='262' rx='12' ry='7'/><ellipse cx='215' cy='252' rx='9' ry='6'/><ellipse cx='260' cy='250' rx='11' ry='7'/><ellipse cx='300' cy='256' rx='8' ry='5'/><ellipse cx='140' cy='290' rx='9' ry='6'/><ellipse cx='195' cy='285' rx='7' ry='5'/><ellipse cx='240' cy='278' rx='10' ry='6'/><ellipse cx='330' cy='268' rx='9' ry='6'/><ellipse cx='120' cy='318' rx='7' ry='5'/><ellipse cx='280' cy='290' rx='7' ry='4'/></g><path d='M90 320 Q120 240 250 232 Q360 228 405 290 Q418 320 400 345 Q350 395 240 392 Q130 390 90 320 Z' fill='none' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'/><path d='M590 262 L406 300 L404 318 Z' fill='#f3ead2' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/><path d='M560 272 l-6 12 M525 280 l-6 13 M490 287 l-6 14 M455 294 l-6 15 M425 301 l-5 13' stroke='#b9a77c' stroke-width='5' stroke-linecap='round'/><g class='flap' data-cx='300' data-cy='360'><path d='M300 358 Q290 400 255 418 Q265 385 285 356 Z' fill='#7d8c97' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/></g><path d='M372 352 Q388 360 400 350' fill='none' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/><g class='blink' data-cx='352' data-cy='315'><circle cx='352' cy='315' r='17' fill='#fff' stroke='#1d2b36' stroke-width='5'/><circle cx='356' cy='317' r='10' fill='#111'/><circle cx='360' cy='312' r='4' fill='#fff'/></g><ellipse cx='345' cy='350' rx='12' ry='6' fill='#ff5a8a' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "¿Este <span class='hl'>cuerno</span> es un diente?",
+   "narration": "¿Sabías que el narval de la película Elf no tiene un cuerno, sino un diente?",
+   "anim": "pop"
+  },
+  {
+   "text": "En Elf vive en el <span class='hl'>Polo Norte</span>",
+   "narration": "En Elf, un narval animado cuadro a cuadro vive en el Polo Norte.",
+   "anim": "left",
+   "prop": "<path d='M150 20 L230 140 H190 L250 230 H50 L110 140 H70 Z' fill='#2e9e5b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='130' y='230' width='40' height='45' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='20' r='14' fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Elf (2003)"
+  },
+  {
+   "text": "Su «cuerno» es un <span class='hl'>diente</span>",
+   "narration": "Pero ese cuerno es su colmillo izquierdo, que atraviesa el labio.",
+   "anim": "left",
+   "prop": "<path d='M90 60 Q150 20 210 60 Q230 130 200 260 Q185 280 170 250 L150 170 L130 250 Q115 280 100 260 Q70 130 90 60 Z' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "narval real"
+  },
+  {
+   "text": "¡Mide hasta <span class='hl'>2,7 metros</span>!",
+   "narration": "Puede medir casi tres metros, más largo que una cama.",
+   "anim": "walk",
+   "badge": "2,7 m"
+  },
+  {
+   "text": "Casi siempre lo llevan <span class='hl'>los machos</span>",
+   "narration": "Y casi siempre lo tienen los machos.",
+   "anim": "bob"
+  },
+  {
+   "text": "Tiene <span class='hl'>miles de nervios</span>",
+   "narration": "Por dentro tiene poros y miles de terminaciones nerviosas.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='115' fill='#e8f7ff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M60 150 H240' stroke='#f3ead2' stroke-width='40' stroke-linecap='round'/><path d='M80 150 q10 -30 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0' fill='none' stroke='#ff5a8a' stroke-width='5'/><g fill='#1d2b36'><circle cx='90' cy='140' r='3'/><circle cx='130' cy='160' r='3'/><circle cx='170' cy='140' r='3'/><circle cx='210' cy='160' r='3'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Siente lo <span class='hl'>salado</span> del mar",
+   "narration": "En un estudio, su corazón cambió de ritmo según lo salado del agua.",
+   "anim": "left",
+   "prop": "<path d='M100 70 H200 L215 260 H85 Z' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='95' y='35' width='110' height='40' rx='10' fill='#9aa5ad' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><g fill='#1d2b36'><circle cx='130' cy='55' r='5'/><circle cx='150' cy='55' r='5'/><circle cx='170' cy='55' r='5'/></g><path d='M120 150 q30 -40 60 0 q-30 40 -60 0 Z' fill='#ff5a8a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Harvard, 2014"
+  },
+  {
+   "text": "¡Lo usa para <span class='hl'>aturdir peces</span>!",
+   "narration": "Y en dos mil diecisiete, unos drones lo grabaron golpeando bacalaos para aturdirlos.",
+   "anim": "shake",
+   "prop": "<g transform='translate(0 70)'><path d='M60 90 Q150 30 240 90 Q150 150 60 90 Z' fill='#c9b37a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M60 90 L20 60 L20 120 Z' fill='#c9b37a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M200 75 l15 15 m0 -15 l-15 15' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/></g><g fill='#ffe066' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'><path d='M230 40 l10 20 l20 2 l-15 14 l5 20 l-20 -10 l-20 10 l5 -20 l-15 -14 l20 -2 Z'/></g>",
+   "propPos": "right",
+   "badge": "2017",
+   "sub": "Nunavut, Canadá"
+  },
+  {
+   "text": "¿Tú lo <span class='hl'>sabías</span>?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "prop": "<path d='M70 110 H230 L240 250 Q150 285 60 250 Z' fill='#f4a72a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='80' y='70' width='140' height='45' rx='10' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='100' y='160' width='100' height='55' rx='8' fill='#fff3cf' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
