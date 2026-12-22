@@ -57,3 +57,4 @@ alce|Alces alces|4|5|moose swimming
 oso-negro|Ursus americanus|4|5|american black bear
 oso-negro-b|Ursus americanus|4|5|Ursus americanus
 mapache|Procyon lotor|4|5|raccoon water paws
+mapache-b|Procyon lotor|4|5|Procyon lotor
