@@ -1,16 +1,3 @@
-== oso-negro Ursus americanus
-  videos encontrados 15
-   video File:Bear inside Mammoth Lakes Library.webm rc 0
-   video File:American black bears (Ursus americanus).webm rc 0
-   video File:Black Bear Cubs Wrestling in Bearizona, Arizona.webm rc 0
-   video File:Bear Shooters (1930).webm rc 0
-   video File:Bears and Bad Men (1918).webm rc 0
-   0 fotos 5 videos
-== oso-negro-b Ursus americanus
-  videos encontrados 15
-   video File:Grizzly bear (Ursus arctos horribilis) in Yellowstone N rc 0
-   video File:Brown bear (Ursus arctos arctos) argument.ogv rc 0
-   video File:YohoNationalpark-Ursus americanus-Amerikanischer Schwar rc 0
-   video File:Ursus americanus PO 1.ogv rc 0
-   video File:Ursus americanus PO 4.ogv rc 0
-   4 fotos 5 videos
+== mapache Procyon lotor
+  videos encontrados 0
+   4 fotos 0 videos
