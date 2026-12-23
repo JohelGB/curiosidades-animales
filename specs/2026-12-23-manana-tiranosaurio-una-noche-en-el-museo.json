@@ -1,0 +1,69 @@
+{
+ "slug": "2026-12-23-manana-tiranosaurio-una-noche-en-el-museo",
+ "style": "classic",
+ "animal": "tiranosaurio rex",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 En Una noche en el museo el esqueleto de T. rex corre y juega a traer como un perro. Pero un estudio de 2017 calculó que el T. rex real no podía correr: se le habrían roto las patas. Caminaba a lo mucho a unos 19 km/h, y su paso normal era de unos 4,6 km/h, como el tuyo. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #tiranosaurio #dinosaurios #prehistoria #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "T. rex real vs Una noche en el museo: ¿podía correr? 🎬",
+ "animalSvg": "<g class='tail' data-cx='190' data-cy='320'><path d='M200 290 Q110 290 30 250 Q110 340 210 360 Z' fill='#94703f' stroke='#3b2a1a' stroke-width='6' stroke-linejoin='round'/></g><path d='M230 360 Q200 440 230 500 L250 540 L210 545 Q205 560 290 560 L285 520 Q300 450 300 380 Z' fill='#7d5c34' stroke='#3b2a1a' stroke-width='6' stroke-linejoin='round'/><ellipse cx='280' cy='330' rx='120' ry='85' fill='#a8834f' stroke='#3b2a1a' stroke-width='6'/><ellipse cx='300' cy='360' rx='80' ry='45' fill='#ead7ad'/><path d='M300 380 Q290 450 320 500 L330 540 L295 545 Q295 560 370 560 L360 510 Q370 440 360 380 Z' fill='#a8834f' stroke='#3b2a1a' stroke-width='6' stroke-linejoin='round'/><path d='M330 270 Q370 240 390 200 L440 260 Q410 320 360 330 Z' fill='#a8834f' stroke='#3b2a1a' stroke-width='6' stroke-linejoin='round'/><g class='wiggle' data-cx='385' data-cy='330'><path d='M385 330 Q420 345 425 370' stroke='#3b2a1a' stroke-width='22' fill='none' stroke-linecap='round'/><path d='M385 330 Q420 345 425 370' stroke='#a8834f' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M425 370 l10 8 M425 370 l-2 12' stroke='#3b2a1a' stroke-width='5' stroke-linecap='round'/></g><path d='M360 210 Q370 130 460 130 Q540 135 560 180 Q565 215 530 222 L430 232 Q385 240 360 210 Z' fill='#a8834f' stroke='#3b2a1a' stroke-width='6' stroke-linejoin='round'/><path d='M400 230 Q470 280 540 238 L530 222 Z' fill='#94703f' stroke='#3b2a1a' stroke-width='6' stroke-linejoin='round'/><path d='M430 228 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 11 l8 -11' fill='#fff' stroke='#fff' stroke-width='2'/><path d='M405 228 Q470 226 532 222' stroke='#3b2a1a' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='545' cy='168' r='4' fill='#3b2a1a'/><circle cx='240' cy='290' r='9' fill='#7d5c34'/><circle cx='280' cy='275' r='7' fill='#7d5c34'/><circle cx='210' cy='325' r='7' fill='#7d5c34'/><circle cx='470' cy='150' r='6' fill='#7d5c34'/><g class='blink' data-cx='470' data-cy='175'><circle cx='470' cy='175' r='20' fill='#fff' stroke='#3b2a1a' stroke-width='4'/><circle cx='476' cy='177' r='11' fill='#222'/><circle cx='480' cy='172' r='4' fill='#fff'/></g><path d='M448 150 Q470 140 492 152' stroke='#3b2a1a' stroke-width='6' fill='none' stroke-linecap='round'/><ellipse cx='455' cy='205' rx='14' ry='8' fill='#ff9aa8' opacity='.7'/>",
+ "scenes": [
+  {
+   "text": "¿El T. rex podía <span class='hl'>correr</span>?",
+   "narration": "¿Sabías que el T. rex real no podía correr como en Una noche en el museo?",
+   "anim": "pop"
+  },
+  {
+   "text": "En <span class='hl'>Una noche en el museo</span>",
+   "narration": "En la película, su esqueleto corre y juega a traer un hueso, como un perro.",
+   "anim": "left",
+   "prop": "<g transform='rotate(-25 150 150)'><rect x='70' y='130' width='160' height='40' rx='18' fill='#f6f0e0' stroke='#1d2b36' stroke-width='8'/><circle cx='70' cy='125' r='26' fill='#f6f0e0' stroke='#1d2b36' stroke-width='8'/><circle cx='70' cy='175' r='26' fill='#f6f0e0' stroke='#1d2b36' stroke-width='8'/><circle cx='230' cy='125' r='26' fill='#f6f0e0' stroke='#1d2b36' stroke-width='8'/><circle cx='230' cy='175' r='26' fill='#f6f0e0' stroke='#1d2b36' stroke-width='8'/><rect x='72' y='135' width='156' height='30' fill='#f6f0e0'/></g>",
+   "propPos": "right",
+   "sub": "Night at the Museum (2006)"
+  },
+  {
+   "text": "Medía como un <span class='hl'>autobús</span>",
+   "narration": "El real vivió hace unos sesenta y seis millones de años y medía doce metros, como un autobús.",
+   "anim": "left",
+   "prop": "<rect x='20' y='110' width='260' height='110' rx='16' fill='#ffd23f' stroke='#1d2b36' stroke-width='8'/><rect x='40' y='130' width='45' height='40' fill='#bfe3ff' stroke='#1d2b36' stroke-width='6'/><rect x='100' y='130' width='45' height='40' fill='#bfe3ff' stroke='#1d2b36' stroke-width='6'/><rect x='160' y='130' width='45' height='40' fill='#bfe3ff' stroke='#1d2b36' stroke-width='6'/><rect x='220' y='130' width='40' height='60' fill='#bfe3ff' stroke='#1d2b36' stroke-width='6'/><circle cx='75' cy='225' r='22' fill='#333' stroke='#1d2b36' stroke-width='6'/><circle cx='225' cy='225' r='22' fill='#333' stroke='#1d2b36' stroke-width='6'/>",
+   "propPos": "right",
+   "badge": "12 m"
+  },
+  {
+   "text": "Si corría, se <span class='hl'>rompía</span> las patas",
+   "narration": "En dos mil diecisiete, una simulación en computadora mostró que si corría, se le rompían los huesos.",
+   "anim": "shake",
+   "prop": "<path d='M150 30 L150 270' stroke='#f6f0e0' stroke-width='60' stroke-linecap='round'/><path d='M150 30 L150 270' stroke='#1d2b36' stroke-width='76' stroke-linecap='round' opacity='0'/><rect x='120' y='30' width='60' height='240' rx='30' fill='#f6f0e0' stroke='#1d2b36' stroke-width='8'/><path d='M120 140 L145 125 L135 155 L165 140 L155 170 L180 158' fill='none' stroke='#e63946' stroke-width='9' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Sellers et al. 2017, PeerJ"
+  },
+  {
+   "text": "Solo podía <span class='hl'>caminar</span>",
+   "narration": "Así que solo caminaba, a lo mucho a unos diecinueve kilómetros por hora.",
+   "anim": "walk",
+   "badge": "~19 km/h"
+  },
+  {
+   "text": "Su paso: <span class='hl'>como el tuyo</span>",
+   "narration": "Y en dos mil veintiuno, usando su cola, calcularon su paseo normal: cuatro coma seis kilómetros por hora, ¡como caminas tú!",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='60' r='30' fill='#f4c99b' stroke='#1d2b36' stroke-width='8'/><path d='M150 90 L150 180 M150 110 L110 150 M150 110 L195 140 M150 180 L115 260 M150 180 L190 255' stroke='#1d2b36' stroke-width='14' stroke-linecap='round' fill='none'/>",
+   "propPos": "right",
+   "badge": "4,6 km/h",
+   "sub": "van Bijlert et al. 2021"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span>?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "prop": "<circle cx='150' cy='150' r='120' fill='#ffd23f' stroke='#1d2b36' stroke-width='8'/><text x='150' y='200' text-anchor='middle' font-size='150' font-weight='900' fill='#1d2b36' font-family='sans-serif'>?</text>",
+   "propPos": "right",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
