@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-23-tarde-pinguino-emperador-la-marcha-de-los-pinguinos",
+ "style": "classic",
+ "animal": "pingüino emperador",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que en La marcha de los pingüinos el papá pasa hasta 4 meses sin comer? El pingüino emperador macho cuida el huevo sobre sus patas 65 a 75 días a -50 °C, solo come nieve y pierde casi la mitad de su peso. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #pinguino #pinguinoemperador #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Pingüino emperador real vs La marcha de los pingüinos: ¿4 meses sin comer? 🎬",
+ "animalSvg": "<defs><linearGradient id='pb' x1='0' x2='0' y1='0' y2='1'><stop offset='0' stop-color='#ffe9a8'/><stop offset='0.35' stop-color='#ffffff'/><stop offset='1' stop-color='#f1f4f6'/></linearGradient><radialGradient id='pe' cx='0.5' cy='0.5' r='0.5'><stop offset='0' stop-color='#ffb300'/><stop offset='1' stop-color='#ffd54a' stop-opacity='0.2'/></radialGradient></defs><ellipse cx='255' cy='528' rx='42' ry='16' fill='#3a4048' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='345' cy='528' rx='42' ry='16' fill='#3a4048' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><g class='flap' data-cx='180' data-cy='280'><path d='M182 270 Q120 330 128 440 Q160 420 190 340 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/></g><g class='flap' data-cx='420' data-cy='280'><path d='M418 270 Q480 330 472 440 Q440 420 410 340 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/></g><path d='M300 90 Q380 90 392 180 Q450 260 445 380 Q440 500 300 520 Q160 500 155 380 Q150 260 208 180 Q220 90 300 90 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M300 205 Q365 210 385 300 Q405 400 380 470 Q345 505 300 506 Q255 505 220 470 Q195 400 215 300 Q235 210 300 205 Z' fill='url(#pb)'/><path d='M228 200 Q200 230 214 268 Q238 250 250 215 Z' fill='url(#pe)'/><path d='M372 200 Q400 230 386 268 Q362 250 350 215 Z' fill='url(#pe)'/><path d='M232 205 Q214 232 222 258 Q238 240 246 214 Z' fill='#ffb300'/><path d='M368 205 Q386 232 378 258 Q362 240 354 214 Z' fill='#ffb300'/><path d='M300 205 Q365 210 385 300 Q405 400 380 470 Q345 505 300 506 Q255 505 220 470 Q195 400 215 300 Q235 210 300 205 Z' fill='none' stroke='#1d2b36' stroke-width='4' opacity='0.35'/><g class='blink' data-cx='265' data-cy='155'><circle cx='265' cy='155' r='19' fill='#fff' stroke='#1d2b36' stroke-width='5'/><circle cx='268' cy='158' r='11' fill='#111'/><circle cx='272' cy='152' r='4.5' fill='#fff'/></g><g class='blink' data-cx='335' data-cy='155'><circle cx='335' cy='155' r='19' fill='#fff' stroke='#1d2b36' stroke-width='5'/><circle cx='332' cy='158' r='11' fill='#111'/><circle cx='336' cy='152' r='4.5' fill='#fff'/></g><path d='M300 172 Q316 180 312 205 Q306 232 300 246 Q294 232 288 205 Q284 180 300 172 Z' fill='#2b2f36' stroke='#1d2b36' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/><path d='M291 205 Q296 228 300 240 Q304 228 309 205 Q300 214 291 205 Z' fill='#ff8a5c'/><ellipse cx='240' cy='190' rx='13' ry='7' fill='#ff5a8a' opacity='0.55'/><ellipse cx='360' cy='190' rx='13' ry='7' fill='#ff5a8a' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "¿4 meses <span class='hl'>sin comer</span>?",
+   "narration": "¿Sabías que el papá pingüino emperador pasa hasta cuatro meses sin comer?",
+   "anim": "pop"
+  },
+  {
+   "text": "Un documental de <span class='hl'>Óscar</span>",
+   "narration": "Lo muestra La marcha de los pingüinos, documental ganador del Óscar.",
+   "anim": "walk",
+   "sub": "La marcha de los pingüinos (2005)"
+  },
+  {
+   "text": "Mamá le pasa <span class='hl'>el huevo</span>",
+   "narration": "La mamá pone un huevo y se lo pasa al papá.",
+   "anim": "left",
+   "prop": "<ellipse cx='105' cy='245' rx='55' ry='22' fill='#3a4048' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='195' cy='245' rx='55' ry='22' fill='#3a4048' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='150' cy='170' rx='62' ry='80' fill='#fbf6ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M118 130 Q130 110 148 106' fill='none' stroke='#fff' stroke-width='9' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Lo cuida <span class='hl'>sobre sus patas</span>",
+   "narration": "Él lo cuida sobre sus patas hasta setenta y cinco días.",
+   "anim": "bob",
+   "badge": "65–75 días"
+  },
+  {
+   "text": "<span class='hl'>-50 °C</span> en el invierno",
+   "narration": "Afuera hace hasta cincuenta bajo cero.",
+   "anim": "shake",
+   "prop": "<path d='M30 90 H200 Q250 90 250 50 Q250 20 220 20' fill='none' stroke='#7fc8ff' stroke-width='16' stroke-linecap='round'/><path d='M30 160 H240 Q280 160 280 200 Q280 230 250 230' fill='none' stroke='#b9e3ff' stroke-width='16' stroke-linecap='round'/><path d='M60 230 H170' stroke='#7fc8ff' stroke-width='16' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "-50 °C"
+  },
+  {
+   "text": "Se turnan <span class='hl'>en el abrazo</span>",
+   "narration": "Se apiñan por miles y se turnan la orilla.",
+   "anim": "left",
+   "prop": "<g transform='translate(80 130) scale(1)'><path d='M0 -60 Q30 -60 34 -25 Q50 10 45 45 Q30 65 0 65 Q-30 65 -45 45 Q-50 10 -34 -25 Q-30 -60 0 -60 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M0 -25 Q25 -20 30 15 Q30 50 0 55 Q-30 50 -30 15 Q-25 -20 0 -25 Z' fill='#fff'/><circle cx='-12' cy='-40' r='5' fill='#fff'/><circle cx='12' cy='-40' r='5' fill='#fff'/><path d='M-26 -25 Q-30 -10 -24 -5 Z M26 -25 Q30 -10 24 -5 Z' fill='#ffb300'/></g><g transform='translate(220 130) scale(1)'><path d='M0 -60 Q30 -60 34 -25 Q50 10 45 45 Q30 65 0 65 Q-30 65 -45 45 Q-50 10 -34 -25 Q-30 -60 0 -60 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M0 -25 Q25 -20 30 15 Q30 50 0 55 Q-30 50 -30 15 Q-25 -20 0 -25 Z' fill='#fff'/><circle cx='-12' cy='-40' r='5' fill='#fff'/><circle cx='12' cy='-40' r='5' fill='#fff'/><path d='M-26 -25 Q-30 -10 -24 -5 Z M26 -25 Q30 -10 24 -5 Z' fill='#ffb300'/></g><g transform='translate(150 110) scale(1.1)'><path d='M0 -60 Q30 -60 34 -25 Q50 10 45 45 Q30 65 0 65 Q-30 65 -45 45 Q-50 10 -34 -25 Q-30 -60 0 -60 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M0 -25 Q25 -20 30 15 Q30 50 0 55 Q-30 50 -30 15 Q-25 -20 0 -25 Z' fill='#fff'/><circle cx='-12' cy='-40' r='5' fill='#fff'/><circle cx='12' cy='-40' r='5' fill='#fff'/><path d='M-26 -25 Q-30 -10 -24 -5 Z M26 -25 Q30 -10 24 -5 Z' fill='#ffb300'/></g><g transform='translate(110 215) scale(1)'><path d='M0 -60 Q30 -60 34 -25 Q50 10 45 45 Q30 65 0 65 Q-30 65 -45 45 Q-50 10 -34 -25 Q-30 -60 0 -60 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M0 -25 Q25 -20 30 15 Q30 50 0 55 Q-30 50 -30 15 Q-25 -20 0 -25 Z' fill='#fff'/><circle cx='-12' cy='-40' r='5' fill='#fff'/><circle cx='12' cy='-40' r='5' fill='#fff'/><path d='M-26 -25 Q-30 -10 -24 -5 Z M26 -25 Q30 -10 24 -5 Z' fill='#ffb300'/></g><g transform='translate(195 215) scale(1)'><path d='M0 -60 Q30 -60 34 -25 Q50 10 45 45 Q30 65 0 65 Q-30 65 -45 45 Q-50 10 -34 -25 Q-30 -60 0 -60 Z' fill='#22272e' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M0 -25 Q25 -20 30 15 Q30 50 0 55 Q-30 50 -30 15 Q-25 -20 0 -25 Z' fill='#fff'/><circle cx='-12' cy='-40' r='5' fill='#fff'/><circle cx='12' cy='-40' r='5' fill='#fff'/><path d='M-26 -25 Q-30 -10 -24 -5 Z M26 -25 Q30 -10 24 -5 Z' fill='#ffb300'/></g><path d='M30 40 q20 -20 40 0 M230 30 q20 -20 40 0' fill='none' stroke='#7fc8ff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Solo come <span class='hl'>nieve</span>",
+   "narration": "Y no come nada, solo nieve.",
+   "anim": "left",
+   "prop": "<line x1='150' y1='150' x2='260' y2='150' stroke='#7fc8ff' stroke-width='14' stroke-linecap='round'/><line x1='150' y1='150' x2='40' y2='150' stroke='#7fc8ff' stroke-width='14' stroke-linecap='round'/><line x1='150' y1='150' x2='205.0' y2='245.7' stroke='#7fc8ff' stroke-width='14' stroke-linecap='round'/><line x1='150' y1='150' x2='95.0' y2='245.7' stroke='#7fc8ff' stroke-width='14' stroke-linecap='round'/><line x1='150' y1='150' x2='205.0' y2='54.3' stroke='#7fc8ff' stroke-width='14' stroke-linecap='round'/><line x1='150' y1='150' x2='95.0' y2='54.3' stroke='#7fc8ff' stroke-width='14' stroke-linecap='round'/><circle cx='150' cy='150' r='22' fill='#fff' stroke='#7fc8ff' stroke-width='8'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Pierde casi <span class='hl'>la mitad</span> de su peso!",
+   "narration": "Al volver la mamá, él perdió casi la mitad de su peso.",
+   "anim": "left",
+   "prop": "<rect x='40' y='180' width='220' height='70' rx='18' fill='#e8eef2' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='150' cy='140' r='75' fill='#fff' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><path d='M100 140 A50 50 0 0 1 200 140' fill='none' stroke='#9aa5ad' stroke-width='6'/><line x1='150' y1='140' x2='115' y2='105' stroke='#ff5a5a' stroke-width='8' stroke-linecap='round'/><circle cx='150' cy='140' r='9' fill='#1d2b36'/>",
+   "propPos": "right",
+   "badge": "≈ 50 %"
+  },
+  {
+   "text": "¿Tú lo <span class='hl'>sabías</span>?",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "jump",
+   "prop": "<path d='M70 110 H230 L240 250 Q150 285 60 250 Z' fill='#f4a72a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='80' y='70' width='140' height='45' rx='10' fill='#8a5a2b' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><rect x='100' y='160' width='100' height='55' rx='8' fill='#fff3cf' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
