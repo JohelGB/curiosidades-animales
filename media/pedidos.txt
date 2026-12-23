@@ -60,3 +60,4 @@ mapache|Procyon lotor|4|5|raccoon water paws
 mapache-b|Procyon lotor|4|5|Procyon lotor
 tarantula-rosa|Grammostola rosea|4|5|tarantula
 tarantula-b|Theraphosidae|4|5|tarantula walking
+pinguino-emperador|Aptenodytes forsteri|4|5|emperor penguin
