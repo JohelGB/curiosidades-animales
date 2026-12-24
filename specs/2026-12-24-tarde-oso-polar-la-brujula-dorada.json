@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-24-tarde-oso-polar-la-brujula-dorada",
+ "style": "classic",
+ "animal": "oso polar",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el oso polar en realidad no es blanco? En La brújula dorada los osos polares ganaron un Óscar de efectos, pero el oso real tiene pelos transparentes y huecos llenos de aire que dispersan la luz, y debajo su piel es negra. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #osopolar #artico #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Oso polar real vs La brújula dorada: ¿de verdad es blanco? 🎬",
+ "animalSvg": "<ellipse cx='300' cy='545' rx='190' ry='22' fill='#000' opacity='0.12'/> <path d='M170 360 Q150 470 190 530 L410 530 Q450 470 430 360 Q410 280 300 275 Q190 280 170 360 Z' fill='#f7f4ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M230 400 Q300 380 370 400 Q380 480 360 520 L240 520 Q220 480 230 400 Z' fill='#e6e0cf' opacity='0.7'/> <path d='M200 470 Q180 530 215 540 Q260 545 268 520 Q270 480 245 460 Z' fill='#f7f4ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M400 470 Q420 530 385 540 Q340 545 332 520 Q330 480 355 460 Z' fill='#f7f4ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <g fill='#2b2f36'><circle cx='222' cy='528' r='5'/><circle cx='238' cy='532' r='5'/><circle cx='254' cy='528' r='5'/><circle cx='346' cy='528' r='5'/><circle cx='362' cy='532' r='5'/><circle cx='378' cy='528' r='5'/></g> <g class='wiggle' data-cx='215' data-cy='150'><circle cx='222' cy='132' r='20' fill='#f7f4ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='222' cy='134' r='8' fill='#d9cfc0'/></g> <g class='wiggle' data-cx='385' data-cy='150'><circle cx='378' cy='132' r='20' fill='#f7f4ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/><circle cx='378' cy='134' r='8' fill='#d9cfc0'/></g> <path d='M300 105 Q392 108 398 190 Q400 230 372 262 Q350 325 300 330 Q250 325 228 262 Q200 230 202 190 Q208 108 300 105 Z' fill='#f7f4ea' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/> <path d='M300 250 Q324 250 326 264 Q324 280 300 282 Q276 280 274 264 Q276 250 300 250 Z' fill='#1b1f24'/> <ellipse cx='292' cy='258' rx='7' ry='4' fill='#fff' opacity='0.6'/> <path d='M300 282 L300 296 M288 304 Q300 311 312 304' fill='none' stroke='#1b1f24' stroke-width='5' stroke-linecap='round'/> <g class='blink' data-cx='258' data-cy='185'><circle cx='258' cy='185' r='13' fill='#1b1f24'/><circle cx='263' cy='181' r='4.5' fill='#fff'/></g> <g class='blink' data-cx='342' data-cy='185'><circle cx='342' cy='185' r='13' fill='#1b1f24'/><circle cx='347' cy='181' r='4.5' fill='#fff'/></g> <ellipse cx='240' cy='240' rx='15' ry='8' fill='#ff8fb0' opacity='0.55'/><ellipse cx='360' cy='240' rx='15' ry='8' fill='#ff8fb0' opacity='0.55'/>",
+ "scenes": [
+  {
+   "text": "¿El oso polar es <span class='hl'>blanco</span>?",
+   "narration": "¿Sabías que el oso polar en realidad no es blanco?",
+   "anim": "pop"
+  },
+  {
+   "text": "Osos con armadura de <span class='hl'>Óscar</span>",
+   "narration": "En La brújula dorada, los osos polares digitales ayudaron a ganar el Óscar de efectos visuales.",
+   "anim": "walk",
+   "sub": "La brújula dorada (2007)"
+  },
+  {
+   "text": "Su pelo es <span class='hl'>transparente</span>",
+   "narration": "Pero el oso real tiene pelos transparentes, sin color.",
+   "anim": "left",
+   "prop": "<rect x='85' y='15' width='130' height='270' rx='60' fill='#ffffff' fill-opacity='0.35' stroke='#7fb7d9' stroke-width='7'/> <rect x='120' y='40' width='60' height='220' rx='30' fill='#dff3ff' stroke='#9fcbe6' stroke-width='4' stroke-dasharray='10 8'/> <circle cx='150' cy='80' r='12' fill='#fff'/><circle cx='150' cy='140' r='15' fill='#fff'/><circle cx='150' cy='200' r='12' fill='#fff'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Pelos <span class='hl'>huecos</span> con aire",
+   "narration": "Por dentro, cada pelo es casi hueco y está lleno de aire.",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='110' fill='#ffffff' fill-opacity='0.4' stroke='#7fb7d9' stroke-width='9'/> <circle cx='150' cy='150' r='55' fill='#dff3ff' stroke='#9fcbe6' stroke-width='6'/> <circle cx='135' cy='140' r='12' fill='#fff'/><circle cx='165' cy='162' r='9' fill='#fff'/><circle cx='160' cy='128' r='6' fill='#fff'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "El aire <span class='hl'>dispersa la luz</span>",
+   "narration": "Ese aire dispersa la luz: por eso se ve blanco.",
+   "anim": "left",
+   "prop": "<circle cx='60' cy='60' r='40' fill='#ffd84a' stroke='#1d2b36' stroke-width='6'/> <g stroke='#ffd84a' stroke-width='10' stroke-linecap='round'><line x1='100' y1='100' x2='150' y2='150'/></g> <rect x='120' y='110' width='70' height='180' rx='35' fill='#ffffff' fill-opacity='0.5' stroke='#7fb7d9' stroke-width='6'/> <g stroke-width='9' stroke-linecap='round'><line x1='160' y1='160' x2='260' y2='110' stroke='#ff6b6b'/><line x1='160' y1='170' x2='270' y2='170' stroke='#ffd84a'/><line x1='160' y1='180' x2='260' y2='235' stroke='#4dabf7'/><line x1='150' y1='175' x2='60' y2='230' stroke='#69db7c'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Debajo: <span class='hl'>piel negra</span>",
+   "narration": "Y debajo de ese pelo, su piel es negra.",
+   "anim": "left",
+   "prop": "<path d='M30 200 Q150 170 270 200 L270 280 L30 280 Z' fill='#1b1f24' stroke='#1d2b36' stroke-width='6'/> <g stroke='#ffffff' stroke-opacity='0.85' stroke-width='6' stroke-linecap='round'><line x1='60' y1='195' x2='45' y2='70'/><line x1='100' y1='188' x2='95' y2='50'/><line x1='140' y1='184' x2='145' y2='60'/><line x1='180' y1='184' x2='195' y2='55'/><line x1='220' y1='188' x2='240' y2='70'/><line x1='255' y1='196' x2='275' y2='95'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Absorbe el <span class='hl'>calor del sol</span>",
+   "narration": "Se cree que esa piel oscura absorbe el calor del sol.",
+   "anim": "bob",
+   "prop": "<circle cx='150' cy='120' r='60' fill='#ffd84a' stroke='#1d2b36' stroke-width='6'/> <g stroke='#ffb300' stroke-width='10' stroke-linecap='round'><line x1='150' y1='20' x2='150' y2='40'/><line x1='60' y1='120' x2='80' y2='120'/><line x1='220' y1='120' x2='240' y2='120'/><line x1='85' y1='55' x2='100' y2='70'/><line x1='215' y1='55' x2='200' y2='70'/></g> <g stroke='#ff7a45' stroke-width='9' stroke-linecap='round' stroke-dasharray='14 12'><line x1='110' y1='190' x2='90' y2='270'/><line x1='150' y1='195' x2='150' y2='275'/><line x1='190' y1='190' x2='210' y2='270'/></g>",
+   "propPos": "top"
+  },
+  {
+   "text": "¡Hasta puede verse <span class='hl'>verde</span>!",
+   "narration": "Y si le crecen algas dentro de los pelos huecos, ¡se ve verde!",
+   "anim": "shake",
+   "prop": "<rect x='85' y='15' width='130' height='270' rx='60' fill='#ffffff' fill-opacity='0.35' stroke='#5fbf6a' stroke-width='7'/> <rect x='120' y='40' width='60' height='220' rx='30' fill='#8fd694' stroke='#4caf50' stroke-width='4'/> <g fill='#2e9e48'><circle cx='150' cy='70' r='14'/><circle cx='140' cy='110' r='11'/><circle cx='160' cy='150' r='15'/><circle cx='142' cy='195' r='12'/><circle cx='156' cy='235' r='10'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Tú lo <span class='hl'>sabías</span>?",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "jump",
+   "prop": "<path d='M70 110 H230 L240 250 Q150 285 60 250 Z' fill='#f4a72a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'/><rect x='80' y='70' width='140' height='45' rx='10' fill='#2b2f36' stroke='#1d2b36' stroke-width='6'/><g stroke='#fff' stroke-width='8'><line x1='105' y1='75' x2='90' y2='110'/><line x1='145' y1='75' x2='130' y2='110'/><line x1='185' y1='75' x2='170' y2='110'/></g>",
+   "propPos": "right",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
