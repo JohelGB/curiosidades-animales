@@ -1,0 +1,9 @@
+{"slug":"2026-12-24-clip-oso-polar","style":"real","rate":"+15%","animal":"oso polar",
+ "credit":"Videos: Brocken Inaglory · Wikimedia Commons (CC BY-SA 3.0)",
+ "scenes":[
+  {"media":"media/oso-polar/v01.mp4","start":0,"text":"¿Oso blanco? ¡No!","narration":"El oso polar en realidad no es blanco."},
+  {"media":"media/oso-polar/v02.mp4","start":0,"narration":"Sus pelos son transparentes y casi huecos, llenos de aire."},
+  {"media":"media/oso-polar/v01.mp4","start":4,"narration":"Ese aire dispersa la luz, y por eso lo vemos blanco."},
+  {"media":"media/oso-polar/v02.mp4","start":4,"badge":"piel negra","narration":"Y debajo de todo ese pelo, su piel es negra."},
+  {"media":"media/oso-polar/v01.mp4","start":2,"narration":"Así que la próxima vez que veas a un oso polar, recuerda…"}
+ ]}
