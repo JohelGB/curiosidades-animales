@@ -1,0 +1,76 @@
+{
+ "slug": "2026-12-24-manana-beagle-snoopy",
+ "style": "classic",
+ "animal": "beagle",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que Snoopy es un beagle… y que los beagles reales trabajan en aeropuertos? Desde 1984, el Departamento de Agricultura de EE. UU. usa la Brigada Beagle para oler fruta, verduras y carne en las maletas: su nariz tiene más de 225 millones de receptores de olor, contra unos 5 millones de la tuya (AKC). ¿Tú qué llevarías en la maleta esta Navidad? 👇 #curiosidades #animales #beagle #perros #snoopy #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Beagle real vs Snoopy: ¿por qué trabaja en aeropuertos? 🎬",
+ "ytTitle": "Beagle real: el perro de Snoopy trabaja en aeropuertos (Peanuts) 🎬 #Shorts",
+ "ytText": "¿Sabías que Snoopy, de Snoopy y Charlie Brown: Peanuts, la película (2015), es un beagle? Los beagles reales tienen más de 225 millones de receptores de olor y, desde 1984, el Departamento de Agricultura de Estados Unidos los usa en aeropuertos para encontrar fruta, verduras y carne en las maletas. Curiosidades y datos de perros en el cine.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #beagle #perros #snoopy #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<g class='tail' data-cx='400' data-cy='450'><path d='M395 455 Q440 420 452 360 Q456 340 444 336 Q432 336 428 356 Q418 408 385 432 Z' fill='#2b2420' stroke='#4a2e14' stroke-width='5' stroke-linejoin='round'/><path d='M452 360 Q456 336 444 334 Q432 336 430 352 Z' fill='#fff'/></g><ellipse cx='300' cy='465' rx='112' ry='90' fill='#c98a3f' stroke='#4a2e14' stroke-width='5'/><path d='M196 440 Q200 395 240 385 Q232 440 250 520 Q205 505 196 440 Z' fill='#2b2420'/><path d='M404 440 Q400 395 360 385 Q368 440 350 520 Q395 505 404 440 Z' fill='#2b2420'/><ellipse cx='300' cy='488' rx='55' ry='62' fill='#ffffff'/><rect x='238' y='500' width='34' height='72' rx='15' fill='#fff' stroke='#4a2e14' stroke-width='5'/><rect x='328' y='500' width='34' height='72' rx='15' fill='#fff' stroke='#4a2e14' stroke-width='5'/><ellipse cx='255' cy='570' rx='25' ry='12' fill='#fff' stroke='#4a2e14' stroke-width='5'/><ellipse cx='345' cy='570' rx='25' ry='12' fill='#fff' stroke='#4a2e14' stroke-width='5'/><ellipse cx='300' cy='262' rx='118' ry='110' fill='#c98a3f' stroke='#4a2e14' stroke-width='5'/><path d='M285 165 Q300 158 315 165 L325 290 L275 290 Z' fill='#fff'/><g class='wiggle' data-cx='200' data-cy='220'><path d='M205 200 Q160 205 150 270 Q142 345 178 360 Q206 362 214 320 Q222 260 214 205 Z' fill='#8a4f1d' stroke='#4a2e14' stroke-width='5' stroke-linejoin='round'/></g><g class='wiggle' data-cx='400' data-cy='220'><path d='M395 200 Q440 205 450 270 Q458 345 422 360 Q394 362 386 320 Q378 260 386 205 Z' fill='#8a4f1d' stroke='#4a2e14' stroke-width='5' stroke-linejoin='round'/></g><ellipse cx='300' cy='318' rx='68' ry='50' fill='#fff' stroke='#4a2e14' stroke-width='5'/><g class='blink' data-cx='255' data-cy='245'><ellipse cx='255' cy='245' rx='22' ry='24' fill='#2b1d16'/><circle cx='264' cy='235' r='8' fill='#fff'/><circle cx='248' cy='255' r='4' fill='#fff'/></g><g class='blink' data-cx='345' data-cy='245'><ellipse cx='345' cy='245' rx='22' ry='24' fill='#2b1d16'/><circle cx='354' cy='235' r='8' fill='#fff'/><circle cx='338' cy='255' r='4' fill='#fff'/></g><path d='M270 290 Q300 278 330 290 Q328 314 300 318 Q272 314 270 290 Z' fill='#1e1410'/><ellipse cx='289' cy='292' rx='7' ry='3' fill='#fff' opacity='.6'/><path d='M300 318 L300 330 M300 330 Q286 344 270 334 M300 330 Q314 344 330 334' stroke='#1e1410' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M289 338 Q300 366 311 338 Z' fill='#ff7b93' stroke='#c94a63' stroke-width='3'/><ellipse cx='225' cy='300' rx='16' ry='9' fill='#ff8fab' opacity='.6'/><ellipse cx='375' cy='300' rx='16' ry='9' fill='#ff8fab' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "Perros como Snoopy… <span class='hl'>¡en aeropuertos!</span>",
+   "narration": "¿Sabías que perros como Snoopy trabajan en aeropuertos?",
+   "anim": "pop",
+   "sub": "Snoopy y Charlie Brown (2015)"
+  },
+  {
+   "text": "Snoopy es un <span class='hl'>beagle</span>",
+   "narration": "En Peanuts, la película, Snoopy es un beagle.",
+   "anim": "bob"
+  },
+  {
+   "text": "<span class='hl'>225 millones</span> de receptores de olor",
+   "badge": "225 M",
+   "sub": "tú: unos 5 millones",
+   "narration": "Un beagle real tiene doscientos veinticinco millones de receptores de olor; tú, unos cinco.",
+   "anim": "left",
+   "prop": "<g fill='none' stroke='#7c4dff' stroke-width='10' stroke-linecap='round'><path d='M60 80 q40 -30 80 0 t80 0'/><path d='M40 150 q40 -30 80 0 t80 0 t60 0'/><path d='M60 220 q40 -30 80 0 t80 0'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Desde <span class='hl'>1984</span> en aeropuertos",
+   "sub": "la Brigada Beagle de EE. UU.",
+   "badge": "1984",
+   "narration": "Desde mil novecientos ochenta y cuatro, Estados Unidos los usa en aeropuertos.",
+   "anim": "left",
+   "prop": "<g transform='rotate(-20 150 150)'><ellipse cx='150' cy='150' rx='120' ry='26' fill='#e8eef7' stroke='#2b4a7a' stroke-width='8'/><path d='M140 150 L95 60 L125 60 L185 150 Z' fill='#9fb8dc' stroke='#2b4a7a' stroke-width='7' stroke-linejoin='round'/><path d='M140 150 L95 240 L125 240 L185 150 Z' fill='#9fb8dc' stroke='#2b4a7a' stroke-width='7' stroke-linejoin='round'/><path d='M40 150 L25 105 L50 105 L70 140 Z' fill='#9fb8dc' stroke='#2b4a7a' stroke-width='6'/><circle cx='230' cy='145' r='7' fill='#2b4a7a'/><circle cx='205' cy='145' r='7' fill='#2b4a7a'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Huelen <span class='hl'>fruta y carne</span>",
+   "sub": "que puede traer plagas y enfermedades",
+   "narration": "Huelen maletas buscando fruta y carne que podrían traer plagas.",
+   "anim": "walk",
+   "prop": "<circle cx='95' cy='170' r='55' fill='#e63946' stroke='#7a1a22' stroke-width='7'/><path d='M95 115 q5 -25 25 -28' stroke='#4a2e14' stroke-width='7' fill='none'/><path d='M100 110 q30 -20 50 0 q-25 15 -50 0Z' fill='#43aa3f'/><path d='M150 230 Q160 130 230 120 Q275 130 265 190 Q250 250 175 250 Z' fill='#d9776b' stroke='#7a2e22' stroke-width='7' stroke-linejoin='round'/><ellipse cx='225' cy='175' rx='20' ry='14' fill='#f6d3c8'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Lo encontró? <span class='hl'>¡Se sienta!</span>",
+   "narration": "Si encuentra algo, se sienta junto a la maleta.",
+   "anim": "jump",
+   "prop": "<circle cx='150' cy='150' r='110' fill='#2ec27e' stroke='#156b43' stroke-width='9'/><path d='M95 152 L135 192 L210 110' fill='none' stroke='#fff' stroke-width='22' stroke-linecap='round' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Pequeño y amigable: <span class='hl'>no asusta</span>",
+   "narration": "Los eligieron por pequeños y amigables: no asustan a nadie.",
+   "anim": "bob"
+  },
+  {
+   "text": "Ojo con tu maleta <span class='hl'>esta Navidad</span>",
+   "sub": "¿Tú qué llevarías en la maleta? 👇",
+   "narration": "Si viajas esta Navidad con fruta en la maleta… un beagle te descubre. ¿Qué llevarías tú?",
+   "anim": "left",
+   "prop": "<rect x='45' y='95' width='210' height='160' rx='18' fill='#3a7bd5' stroke='#1d3f70' stroke-width='8'/><path d='M115 95 V65 Q115 50 130 50 H170 Q185 50 185 65 V95' fill='none' stroke='#1d3f70' stroke-width='10'/><line x1='100' y1='95' x2='100' y2='255' stroke='#1d3f70' stroke-width='8'/><line x1='200' y1='95' x2='200' y2='255' stroke='#1d3f70' stroke-width='8'/><circle cx='150' cy='175' r='30' fill='#ff9f1c' stroke='#a35a00' stroke-width='6'/><path d='M150 145 q8 -16 20 -14' stroke='#2f8f3a' stroke-width='6' fill='none'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
