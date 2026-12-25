@@ -1,0 +1,70 @@
+{
+ "slug": "2026-12-25-manana-perro-mestizo-grinch",
+ "style": "classic",
+ "animal": "perro mestizo",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que el perrito del Grinch (2000) no era un solo perro? Lo interpretaron seis perros mestizos, todos rescatados de refugios por el entrenador Roger Schumacher, que los entrenó tres meses y medio; cada uno tenía su truco y ninguno volvió al refugio (American Humane). ¿Adoptarías a un perro de refugio? 👇 #curiosidades #animales #perros #adopta #grinch #navidad #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Perro real vs El Grinch: ¿6 perros de refugio? 🎬",
+ "ytTitle": "Perros reales: el perro del Grinch eran 6 perros rescatados (El Grinch) 🎬 #Shorts",
+ "ytText": "¿Sabías que el perrito de El Grinch (2000) lo interpretaron seis perros mestizos rescatados de refugios? El entrenador Roger Schumacher los entrenó tres meses y medio, cada uno tenía su especialidad y ninguno volvió al refugio. Curiosidades y datos de perros en el cine para esta Navidad.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #perros #grinch #navidad #adopta #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<g class='tail' data-cx='395' data-cy='445'><path d='M392 450 Q445 430 462 380 Q468 362 455 360 Q442 360 438 378 Q425 420 382 432 Z' fill='#f3e3c3' stroke='#5a3a1e' stroke-width='5' stroke-linejoin='round'/></g><ellipse cx='300' cy='465' rx='112' ry='90' fill='#f3e3c3' stroke='#5a3a1e' stroke-width='5'/><ellipse cx='350' cy='440' rx='45' ry='38' fill='#b86b2e'/><ellipse cx='300' cy='490' rx='52' ry='58' fill='#fffaf0'/><rect x='238' y='500' width='34' height='72' rx='15' fill='#f3e3c3' stroke='#5a3a1e' stroke-width='5'/><rect x='328' y='500' width='34' height='72' rx='15' fill='#f3e3c3' stroke='#5a3a1e' stroke-width='5'/><ellipse cx='255' cy='570' rx='25' ry='12' fill='#fffaf0' stroke='#5a3a1e' stroke-width='5'/><ellipse cx='345' cy='570' rx='25' ry='12' fill='#fffaf0' stroke='#5a3a1e' stroke-width='5'/><path d='M262 372 Q300 392 338 372 L334 392 Q300 410 266 392 Z' fill='#e63946' stroke='#7a1a22' stroke-width='4'/><circle cx='300' cy='402' r='10' fill='#ffd23f' stroke='#a37a00' stroke-width='3'/><g class='wiggle' data-cx='215' data-cy='200'><path d='M222 195 Q190 140 200 100 Q232 120 252 178 Z' fill='#b86b2e' stroke='#5a3a1e' stroke-width='5' stroke-linejoin='round'/><path d='M222 180 Q206 145 210 122 Q228 140 238 175 Z' fill='#ffb3c1'/></g><ellipse cx='300' cy='262' rx='115' ry='108' fill='#f3e3c3' stroke='#5a3a1e' stroke-width='5'/><path d='M318 165 Q390 170 400 240 Q385 285 340 275 Q310 230 318 165 Z' fill='#b86b2e'/><g class='wiggle' data-cx='390' data-cy='200'><path d='M375 185 Q430 175 445 225 Q455 280 420 300 Q400 300 398 270 Q395 230 372 210 Z' fill='#b86b2e' stroke='#5a3a1e' stroke-width='5' stroke-linejoin='round'/></g><ellipse cx='300' cy='318' rx='66' ry='48' fill='#fffaf0' stroke='#5a3a1e' stroke-width='5'/><g class='blink' data-cx='255' data-cy='245'><ellipse cx='255' cy='245' rx='22' ry='24' fill='#2b1d16'/><circle cx='264' cy='235' r='8' fill='#fff'/><circle cx='248' cy='255' r='4' fill='#fff'/></g><g class='blink' data-cx='345' data-cy='245'><ellipse cx='345' cy='245' rx='22' ry='24' fill='#2b1d16'/><circle cx='354' cy='235' r='8' fill='#fff'/><circle cx='338' cy='255' r='4' fill='#fff'/></g><path d='M274 292 Q300 280 326 292 Q324 312 300 316 Q276 312 274 292 Z' fill='#1e1410'/><ellipse cx='290' cy='294' rx='7' ry='3' fill='#fff' opacity='.6'/><path d='M300 316 L300 328 M300 328 Q286 342 270 332 M300 328 Q314 342 330 332' stroke='#1e1410' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M289 336 Q300 364 311 336 Z' fill='#ff7b93' stroke='#c94a63' stroke-width='3'/><ellipse cx='225' cy='298' rx='16' ry='9' fill='#ff8fab' opacity='.6'/><ellipse cx='375' cy='298' rx='16' ry='9' fill='#ff8fab' opacity='.6'/>",
+ "scenes": [
+  {
+   "text": "El perro del Grinch eran… <span class='hl'>¡6 perros!</span>",
+   "narration": "¿Sabías que el perrito del Grinch en realidad eran seis perros rescatados?",
+   "anim": "pop",
+   "sub": "El Grinch (2000)"
+  },
+  {
+   "text": "En la película: <span class='hl'>un solo perrito</span>",
+   "narration": "En El Grinch, del año dos mil, un perrito fiel acompaña al Grinch.",
+   "anim": "bob"
+  },
+  {
+   "text": "Seis <span class='hl'>mestizos</span> de refugio",
+   "badge": "6",
+   "narration": "Pero lo interpretaron seis perros mestizos, todos rescatados de refugios.",
+   "anim": "left",
+   "prop": "<path d='M60 150 L150 70 L240 150' fill='none' stroke='#8a4f1d' stroke-width='14' stroke-linejoin='round' stroke-linecap='round'/><rect x='80' y='145' width='140' height='110' rx='10' fill='#ffd8a8' stroke='#8a4f1d' stroke-width='9'/><path d='M150 230 C110 200 105 170 128 165 C140 163 148 172 150 180 C152 172 160 163 172 165 C195 170 190 200 150 230 Z' fill='#e63946' stroke='#7a1a22' stroke-width='5'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Los eligió <span class='hl'>en refugios</span>",
+   "sub": "entrenador: Roger Schumacher",
+   "narration": "El entrenador Roger Schumacher los encontró en refugios de la zona.",
+   "anim": "walk"
+  },
+  {
+   "text": "<span class='hl'>3 meses y medio</span> de entrenamiento",
+   "badge": "3,5 meses",
+   "narration": "Y los entrenó durante tres meses y medio.",
+   "anim": "jump"
+  },
+  {
+   "text": "Cada uno, <span class='hl'>su truco</span>",
+   "sub": "rascarse · ladrar · colgarse",
+   "narration": "Cada uno tenía su especialidad: una se rascaba, otra ladraba, otro se colgaba.",
+   "anim": "shake"
+  },
+  {
+   "text": "¿El trineo? <span class='hl'>Hidráulico</span>",
+   "sub": "los perros no lo arrastraban",
+   "narration": "Y el trineo no lo jalaban ellos: lo movía un sistema hidráulico.",
+   "anim": "left",
+   "prop": "<path d='M40 190 H230 Q270 190 270 150' fill='none' stroke='#5a3a1e' stroke-width='12' stroke-linecap='round'/><rect x='60' y='110' width='160' height='60' rx='12' fill='#c0392b' stroke='#6e1a12' stroke-width='8'/><path d='M80 170 V190 M200 170 V190' stroke='#5a3a1e' stroke-width='10'/><rect x='100' y='70' width='60' height='45' rx='6' fill='#2ec27e' stroke='#156b43' stroke-width='6'/><path d='M100 92 H160 M130 70 V115' stroke='#ffd23f' stroke-width='6'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Ninguno volvió <span class='hl'>al refugio</span>",
+   "sub": "¿Adoptarías a un perro de refugio? 👇",
+   "narration": "Al final, ninguno volvió al refugio. ¿Tú adoptarías a uno?",
+   "anim": "jump"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
