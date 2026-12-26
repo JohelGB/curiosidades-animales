@@ -1,0 +1,72 @@
+{
+ "slug": "2026-12-25-tarde-gato-aristogatos",
+ "style": "classic",
+ "animal": "gato",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 ¿Cómo ronronea un gato? En Los aristogatos (1970) unos gatos heredan una fortuna, pero el gato real tenía un misterio mayor: en 2023 la Universidad de Viena hizo ronronear laringes de gato sin cerebro ni músculos, gracias a unas almohadillas en sus cuerdas vocales. ¿Tu gato ronronea mucho? 👇 #curiosidades #animales #gatos #aristogatos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Gato real vs Los aristogatos: ¿cómo ronronea? 🎬",
+ "animalSvg": "<g class='tail' data-cx='390' data-cy='480'><path d='M380 485 Q500 500 505 400 Q508 330 460 320' fill='none' stroke='#2e3338' stroke-width='52' stroke-linecap='round'/><path d='M380 485 Q500 500 505 400 Q508 330 460 320' fill='none' stroke='#a3abb3' stroke-width='38' stroke-linecap='round'/><path d='M492 430 l26 4 M500 380 l26 -2 M490 343 l22 -10' stroke='#555e68' stroke-width='9' stroke-linecap='round'/></g><path d='M190 520 Q170 360 230 290 L370 290 Q430 360 410 520 Q300 545 190 520 Z' fill='#a3abb3' stroke='#2e3338' stroke-width='8' stroke-linejoin='round'/><path d='M245 345 Q300 330 355 345 Q370 430 330 500 Q300 512 270 500 Q230 430 245 345 Z' fill='#f4f3ee'/><path d='M200 400 l34 6 M196 440 l36 2 M402 400 l-34 6 M406 440 l-36 2' stroke='#555e68' stroke-width='10' stroke-linecap='round'/><ellipse cx='245' cy='518' rx='42' ry='24' fill='#f4f3ee' stroke='#2e3338' stroke-width='7'/><ellipse cx='355' cy='518' rx='42' ry='24' fill='#f4f3ee' stroke='#2e3338' stroke-width='7'/><path d='M232 506 v14 M248 504 v16 M342 504 v16 M358 506 v14' stroke='#2e3338' stroke-width='4' stroke-linecap='round'/><g class='wiggle' data-cx='215' data-cy='170'><path d='M190 185 L180 70 L270 140 Z' fill='#a3abb3' stroke='#2e3338' stroke-width='8' stroke-linejoin='round'/><path d='M200 165 L195 100 L245 140 Z' fill='#ffb3c1'/></g><g class='wiggle' data-cx='385' data-cy='170'><path d='M410 185 L420 70 L330 140 Z' fill='#a3abb3' stroke='#2e3338' stroke-width='8' stroke-linejoin='round'/><path d='M400 165 L405 100 L355 140 Z' fill='#ffb3c1'/></g><ellipse cx='300' cy='210' rx='135' ry='115' fill='#a3abb3' stroke='#2e3338' stroke-width='8'/><path d='M300 100 v34 M272 104 l8 30 M328 104 l-8 30' stroke='#555e68' stroke-width='10' stroke-linecap='round'/><path d='M168 200 l30 6 M170 230 l28 0 M432 200 l-30 6 M430 230 l-28 0' stroke='#555e68' stroke-width='9' stroke-linecap='round'/><ellipse cx='300' cy='262' rx='68' ry='50' fill='#f4f3ee'/><g class='blink' data-cx='250' data-cy='200'><ellipse cx='250' cy='200' rx='30' ry='34' fill='#ffffff' stroke='#2e3338' stroke-width='6'/><ellipse cx='252' cy='204' rx='20' ry='26' fill='#4c9a2a'/><ellipse cx='252' cy='206' rx='8' ry='20' fill='#1b1b1b'/><circle cx='243' cy='192' r='7' fill='#fff'/></g><g class='blink' data-cx='350' data-cy='200'><ellipse cx='350' cy='200' rx='30' ry='34' fill='#ffffff' stroke='#2e3338' stroke-width='6'/><ellipse cx='348' cy='204' rx='20' ry='26' fill='#4c9a2a'/><ellipse cx='348' cy='206' rx='8' ry='20' fill='#1b1b1b'/><circle cx='339' cy='192' r='7' fill='#fff'/></g><ellipse cx='205' cy='255' rx='22' ry='13' fill='#ff8fa3' opacity='0.7'/><ellipse cx='395' cy='255' rx='22' ry='13' fill='#ff8fa3' opacity='0.7'/><path d='M288 245 L312 245 L300 259 Z' fill='#ff6f91' stroke='#2e3338' stroke-width='4' stroke-linejoin='round'/><path d='M300 259 Q300 275 284 278 M300 259 Q300 275 316 278' fill='none' stroke='#2e3338' stroke-width='5' stroke-linecap='round'/><path d='M250 262 L160 250 M250 272 L162 282 M350 262 L440 250 M350 272 L438 282' stroke='#2e3338' stroke-width='3' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿Cómo ronronea <span class='hl'>un gato</span>?",
+   "narration": "¿Cómo ronronea un gato? Se descubrió apenas en 2023.",
+   "anim": "pop"
+  },
+  {
+   "text": "En la película, <span class='hl'>gatos herederos</span>",
+   "narration": "En Los aristogatos, unos gatos heredan una fortuna.",
+   "anim": "bob",
+   "sub": "Los aristogatos (Disney, 1970)"
+  },
+  {
+   "text": "El gato real guarda <span class='hl'>un misterio</span>",
+   "narration": "Pero el gato real guardaba otro misterio: su ronroneo.",
+   "anim": "sleep"
+  },
+  {
+   "text": "Más grave que <span class='hl'>la voz humana</span>",
+   "narration": "Vibra unas veinticinco veces por segundo, más grave que tu voz.",
+   "anim": "left",
+   "badge": "20–30 Hz",
+   "prop": "<g fill='none' stroke='#ffe066' stroke-width='12' stroke-linecap='round'><path d='M40 150 Q70 100 100 150 T160 150 T220 150 T280 150'/><path d='M40 200 Q70 160 100 200 T160 200 T220 200 T280 200' opacity='0.6'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Se creía: <span class='hl'>el cerebro</span> lo mueve",
+   "narration": "Se creía que el cerebro movía sus músculos sin parar.",
+   "anim": "shake"
+  },
+  {
+   "text": "En Viena, <span class='hl'>una prueba</span>",
+   "narration": "En Viena soplaron aire por laringes de gatos ya muertos.",
+   "anim": "left",
+   "prop": "<g><rect x='110' y='40' width='80' height='220' rx='40' fill='#f2a7a7' stroke='#1d2b36' stroke-width='8'/><path d='M150 90 L120 200 M150 90 L180 200' stroke='#c0392b' stroke-width='14' stroke-linecap='round'/><ellipse cx='126' cy='170' rx='14' ry='22' fill='#ffe066' stroke='#1d2b36' stroke-width='5'/><ellipse cx='174' cy='170' rx='14' ry='22' fill='#ffe066' stroke='#1d2b36' stroke-width='5'/></g>",
+   "propPos": "right",
+   "sub": "Universidad de Viena, 2023"
+  },
+  {
+   "text": "¡Ronronearon <span class='hl'>solas</span>!",
+   "narration": "¡Y ronronearon solas, sin cerebro ni músculos!",
+   "anim": "jump",
+   "badge": "25–30 Hz"
+  },
+  {
+   "text": "El secreto: <span class='hl'>almohadillas</span>",
+   "narration": "El secreto: almohadillas en sus cuerdas vocales.",
+   "anim": "zoom",
+   "sub": "Current Biology, 2023"
+  },
+  {
+   "text": "¿Tu gato <span class='hl'>ronronea mucho</span>?",
+   "narration": "¿Tu gato ronronea mucho? Cuéntanos.",
+   "anim": "bob",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
