@@ -1,0 +1,36 @@
+{
+ "slug": "2026-12-25-clip-gato",
+ "style": "real",
+ "rate": "+15%",
+ "animal": "gato",
+ "credit": "Videos y fotos: Grendelkhan, Alvesgaspar, Basile Morin, Anil Öztas · Wikimedia Commons (CC BY-SA 3.0 / 4.0)",
+ "scenes": [
+  {
+   "media": "media/gato/v05.mp4",
+   "start": 0,
+   "text": "El ronroneo, sin cerebro",
+   "narration": "Una laringe de gato puede ronronear sin cerebro."
+  },
+  {
+   "media": "media/gato/f01.jpg",
+   "move": "in",
+   "narration": "Científicos soplaron aire por laringes de gatos ya muertos."
+  },
+  {
+   "media": "media/gato/f04.jpg",
+   "move": "right",
+   "badge": "25–30 Hz",
+   "narration": "Y vibraron solas, sin músculos."
+  },
+  {
+   "media": "media/gato/f03.jpg",
+   "move": "left",
+   "narration": "El secreto: almohadillas en sus cuerdas vocales."
+  },
+  {
+   "media": "media/gato/v05.mp4",
+   "start": 4,
+   "narration": "Así que, la próxima vez que tu gato ronronee, recuerda…"
+  }
+ ]
+}
