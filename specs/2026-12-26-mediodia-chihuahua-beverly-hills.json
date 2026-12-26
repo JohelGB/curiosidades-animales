@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-26-mediodia-chihuahua-beverly-hills",
+ "style": "classic",
+ "animal": "chihuahua",
+ "habitat": "desert",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que hay un perro adulto más bajito que un palito de paleta? En Beverly Hills Chihuahua (Disney, 2008) una chihuahua mimada se pierde en México, la tierra de su raza. La chihuahua real Pearl mide 9,14 cm y pesa 553 g (Guinness), ¡y la récord anterior era su tía! ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #chihuahua #perros #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Chihuahua real vs Beverly Hills Chihuahua: ¿qué tan chiquito es? 🎬",
+ "ytTitle": "Chihuahua real: el perro más bajito mide 9 cm (Beverly Hills Chihuahua) 🎬 #Shorts",
+ "ytText": "¿Sabías que el perro más bajito del mundo es una chihuahua que mide 9,14 cm, menos que un palito de paleta? En Beverly Hills Chihuahua (2008) una chihuahua se pierde en México, la tierra de su raza: su nombre viene del estado de Chihuahua. Curiosidades y datos de perros que la película no te contó: la récord anterior, Miracle Milly, era la tía de Pearl.\n\nSíguenos para más curiosidades animales.\n\n#Shorts #chihuahua #perros #peliculas #cine #curiosidades #animales #sabiasque #datoscuriosos",
+ "animalSvg": "<g class='tail' data-cx='385' data-cy='470'><path d='M380 470 Q450 460 455 400 Q458 380 470 388 Q478 470 392 492 Z' fill='#3b2f2f'/></g><ellipse cx='300' cy='470' rx='100' ry='80' fill='#3b2f2f'/><ellipse cx='300' cy='485' rx='52' ry='58' fill='#e0a96d'/><rect x='238' y='515' width='28' height='55' rx='13' fill='#e0a96d'/><rect x='334' y='515' width='28' height='55' rx='13' fill='#e0a96d'/><ellipse cx='252' cy='568' rx='22' ry='12' fill='#e0a96d'/><ellipse cx='348' cy='568' rx='22' ry='12' fill='#e0a96d'/><g class='wiggle' data-cx='215' data-cy='200'><path d='M235 195 L120 55 Q110 45 112 62 L170 250 Z' fill='#3b2f2f'/><path d='M218 200 L135 85 L178 230 Z' fill='#ffb3c1'/></g><g class='wiggle' data-cx='385' data-cy='200'><path d='M365 195 L480 55 Q490 45 488 62 L430 250 Z' fill='#3b2f2f'/><path d='M382 200 L465 85 L422 230 Z' fill='#ffb3c1'/></g><ellipse cx='300' cy='275' rx='125' ry='112' fill='#3b2f2f'/><ellipse cx='300' cy='325' rx='62' ry='45' fill='#e0a96d'/><ellipse cx='245' cy='215' rx='13' ry='9' fill='#e0a96d'/><ellipse cx='355' cy='215' rx='13' ry='9' fill='#e0a96d'/><ellipse cx='248' cy='264' rx='37' ry='39' fill='#e0a96d'/><ellipse cx='352' cy='264' rx='37' ry='39' fill='#e0a96d'/><g class='blink' data-cx='248' data-cy='262'><ellipse cx='248' cy='262' rx='30' ry='32' fill='#1a1210'/><circle cx='258' cy='250' r='11' fill='#fff'/><circle cx='240' cy='274' r='4.5' fill='#fff'/></g><g class='blink' data-cx='352' data-cy='262'><ellipse cx='352' cy='262' rx='30' ry='32' fill='#1a1210'/><circle cx='362' cy='250' r='11' fill='#fff'/><circle cx='344' cy='274' r='4.5' fill='#fff'/></g><path d='M282 305 Q300 297 318 305 Q316 322 300 326 Q284 322 282 305 Z' fill='#1a1210'/><ellipse cx='294' cy='307' rx='5' ry='3' fill='#fff' opacity='.6'/><path d='M300 326 L300 336 M300 336 Q288 347 276 339 M300 336 Q312 347 324 339' stroke='#1a1210' stroke-width='5' fill='none' stroke-linecap='round'/><ellipse cx='205' cy='318' rx='18' ry='11' fill='#ff8fab' opacity='.75'/><ellipse cx='395' cy='318' rx='18' ry='11' fill='#ff8fab' opacity='.75'/>",
+ "scenes": [
+  {
+   "text": "¿Un perro más bajito que <span class='hl'>un palito de paleta</span>?",
+   "narration": "¿Sabías que hay un perro más bajito que un palito de paleta?",
+   "anim": "left",
+   "prop": "<rect x='125' y='20' width='50' height='265' rx='25' fill='#e9c98f' stroke='#9c7440' stroke-width='8'/><path d='M140 60 L140 250 M160 70 L160 240' stroke='#c9a46a' stroke-width='4' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En la película: <span class='hl'>se pierde en México</span>",
+   "sub": "Beverly Hills Chihuahua (Disney, 2008)",
+   "narration": "En Beverly Hills Chihuahua, una chihuahua mimada se pierde en México.",
+   "anim": "walk"
+  },
+  {
+   "text": "Su nombre viene de <span class='hl'>un estado de México</span>",
+   "sub": "Chihuahua, México",
+   "narration": "Y es que la raza es mexicana: su nombre viene del estado de Chihuahua.",
+   "anim": "left",
+   "prop": "<path d='M150 285 L150 70 Q150 40 175 40 Q200 40 200 70 L200 285 Z' fill='#3aa35b' stroke='#1f6b38' stroke-width='8'/><path d='M150 170 L110 170 Q85 170 85 145 L85 105 Q85 85 102 85 Q118 85 118 105 L118 140 L150 140 Z' fill='#3aa35b' stroke='#1f6b38' stroke-width='8' stroke-linejoin='round'/><path d='M200 200 L240 200 Q262 200 262 178 L262 130 Q262 112 247 112 Q232 112 232 130 L232 170 L200 170 Z' fill='#3aa35b' stroke='#1f6b38' stroke-width='8' stroke-linejoin='round'/><circle cx='175' cy='38' r='14' fill='#ff6b9a'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "La raza <span class='hl'>más pequeña</span>",
+   "badge": "< 2,7 kg",
+   "sub": "según el American Kennel Club",
+   "narration": "Es la raza más pequeña del Kennel Club: menos de tres kilos.",
+   "anim": "zoom"
+  },
+  {
+   "text": "Récord Guinness: <span class='hl'>Pearl</span>",
+   "sub": "la perrita más bajita del mundo",
+   "narration": "Pero la campeona es Pearl, con récord Guinness.",
+   "anim": "left",
+   "prop": "<path d='M90 40 L210 40 L200 140 Q150 190 100 140 Z' fill='#ffd166' stroke='#b8860b' stroke-width='9' stroke-linejoin='round'/><path d='M92 60 Q40 60 50 105 Q60 135 100 130 M208 60 Q260 60 250 105 Q240 135 200 130' stroke='#b8860b' stroke-width='9' fill='none'/><rect x='135' y='170' width='30' height='50' fill='#ffd166' stroke='#b8860b' stroke-width='8'/><rect x='95' y='220' width='110' height='40' rx='8' fill='#ffd166' stroke='#b8860b' stroke-width='9'/><path d='M150 70 L160 95 L186 95 L165 110 L173 135 L150 120 L127 135 L135 110 L114 95 L140 95 Z' fill='#fff3b0'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Mide <span class='hl'>9 centímetros</span>",
+   "badge": "9,14 cm",
+   "sub": "y pesa 553 gramos",
+   "narration": "Mide nueve centímetros y pesa poco más de medio kilo.",
+   "anim": "tiny"
+  },
+  {
+   "text": "La récord anterior… ¡era <span class='hl'>su tía</span>!",
+   "sub": "Miracle Milly, 9,65 cm",
+   "narration": "¿Y la récord anterior, Miracle Milly? ¡Era su tía! ¿Lo sabías?",
+   "anim": "jump"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
