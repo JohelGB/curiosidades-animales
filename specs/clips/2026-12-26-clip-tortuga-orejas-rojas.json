@@ -1,0 +1,13 @@
+{
+ "slug": "2026-12-26-clip-tortuga-orejas-rojas",
+ "style": "real",
+ "rate": "+15%",
+ "animal": "tortuga de orejas rojas",
+ "credit": "Fotos: Charles J. Sharp, Grendelkhan, Diego Delso · Wikimedia Commons (CC BY-SA 3.0 / 4.0)",
+ "scenes": [
+  {"media": "media/tortuga-orejas-rojas/f01.jpg", "move": "in", "text": "Tortugas de Rocky: 42 años", "narration": "Estas tortugas salieron en Rocky… y volvieron cuarenta y dos años después."},
+  {"media": "media/tortuga-orejas-rojas/f02.jpg", "move": "left", "narration": "Eran tortugas de orejas rojas, como esta."},
+  {"media": "media/tortuga-orejas-rojas/f04.jpg", "move": "right", "badge": "2018", "narration": "En Creed Dos, Stallone las mostró otra vez en el set."},
+  {"media": "media/tortuga-orejas-rojas/f03.jpg", "move": "up", "badge": "+40 años", "narration": "Viven más de cuarenta años. Así que, si ves una, recuerda…"}
+ ]
+}
