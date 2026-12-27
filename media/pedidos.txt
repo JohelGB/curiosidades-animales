@@ -63,3 +63,4 @@ tarantula-b|Theraphosidae|4|5|tarantula walking
 pinguino-emperador|Aptenodytes forsteri|4|5|emperor penguin
 oso-polar|Ursus maritimus|4|5|polar bear
 gato|Felis catus|4|5|cat purring
+tortuga-orejas-rojas|Trachemys scripta elegans|4|5|red-eared slider turtle
