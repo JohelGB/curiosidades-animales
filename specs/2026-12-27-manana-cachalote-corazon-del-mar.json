@@ -1,0 +1,81 @@
+{
+ "slug": "2026-12-27-manana-cachalote-corazon-del-mar",
+ "style": "classic",
+ "animal": "cachalote",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que un cachalote real hundió el barco que inspiró Moby Dick? En 1820 un cachalote de unas 80 toneladas embistió dos veces al ballenero Essex, la historia de En el corazón del mar (2015); de 20 marineros solo 8 sobrevivieron. Y en 2016 simulaciones mostraron que su frente absorbe golpes como un ariete. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #cachalote #ballenas #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Cachalote real vs En el corazón del mar: ¿hundió un barco? 🎬",
+ "ytTitle": "Cachalote real: hundió el barco que inspiró Moby Dick (En el corazón del mar) 🎬 #Shorts",
+ "animalSvg": "<g><ellipse cx='300' cy='470' rx='230' ry='14' fill='#000' opacity='.10'/><g class='tail' data-cx='95' data-cy='330'><path d='M100 330 Q70 290 20 255 Q45 320 40 330 Q45 345 20 410 Q70 370 100 340 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='7' stroke-linejoin='round'/></g><path d='M90 335 Q150 290 250 245 Q300 215 420 215 Q560 215 565 300 Q565 390 470 400 Q330 410 200 380 Q130 365 90 335 Z' fill='#6a7d98' stroke='#1f2a3a' stroke-width='8' stroke-linejoin='round'/><path d='M330 395 Q440 405 520 385 Q510 370 470 368 Q400 372 330 380 Z' fill='#d9e1ec' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/><g fill='#d9e1ec' fill-opacity='.85'><path d='M340 360 L520 352' stroke='#1f2a3a' stroke-width='4'/></g><g fill='none' stroke='#9fb2c8' stroke-width='4'><circle cx='420' cy='255' r='9'/><circle cx='445' cy='240' r='7'/><circle cx='470' cy='258' r='8'/><circle cx='495' cy='245' r='6'/><path d='M200 300 q20 -8 40 0 M230 320 q20 -8 40 0'/></g><g class='flap' data-cx='300' data-cy='385'><path d='M300 385 Q285 435 250 455 Q320 445 335 390 Z' fill='#4d5f78' stroke='#1f2a3a' stroke-width='6' stroke-linejoin='round'/></g><circle cx='440' cy='335' r='13' fill='#ff9aa2' opacity='.75'/><g class='blink' data-cx='405' data-cy='310'><circle cx='405' cy='310' r='19' fill='#fff' stroke='#2b2b2b' stroke-width='4'/><circle cx='409' cy='312' r='11' fill='#2b2b2b'/><circle cx='413' cy='306' r='4.5' fill='#fff'/></g><path d='M530 200 q10 -30 0 -50 M545 200 q20 -25 25 -45' fill='none' stroke='#bfe6ff' stroke-width='7' stroke-linecap='round'/></g>",
+ "scenes": [
+  {
+   "text": "Una ballena <span class='hl'>hundió un barco</span>",
+   "narration": "¿Sabías que un cachalote real hundió el barco que inspiró Moby Dick?",
+   "anim": "pop"
+  },
+  {
+   "text": "<span class='hl'>En el corazón del mar</span>",
+   "narration": "Es la historia de la película En el corazón del mar.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><rect x='146' y='40' width='9' height='160' fill='#6b4423'/><path d='M155 55 L235 150 L155 150 Z' fill='#fff7e0'/><path d='M146 70 L80 150 L146 150 Z' fill='#fff7e0'/><path d='M40 170 L260 170 L230 225 L70 225 Z' fill='#8b5a2b'/><path d='M60 190 H240' stroke='#5a3a1c'/></g><path d='M20 240 Q60 225 100 240 T180 240 T260 240 T300 240' fill='none' stroke='#9fd8ff' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "película de 2015"
+  },
+  {
+   "text": "Un cachalote de <span class='hl'>80 toneladas</span>",
+   "narration": "En mil ochocientos veinte, un cachalote de unas ochenta toneladas embistió al ballenero Essex.",
+   "anim": "zoom",
+   "badge": "80 t",
+   "sub": "20 de noviembre de 1820"
+  },
+  {
+   "text": "¡Lo golpeó <span class='hl'>dos veces</span>!",
+   "narration": "Lo golpeó dos veces con la cabeza y lo hundió.",
+   "anim": "left",
+   "prop": "<g transform='rotate(18 150 150)'><g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><rect x='146' y='40' width='9' height='160' fill='#6b4423'/><path d='M155 55 L235 150 L155 150 Z' fill='#fff7e0'/><path d='M146 70 L80 150 L146 150 Z' fill='#fff7e0'/><path d='M40 170 L260 170 L230 225 L70 225 Z' fill='#8b5a2b'/><path d='M60 190 H240' stroke='#5a3a1c'/></g><path d='M20 240 Q60 225 100 240 T180 240 T260 240 T300 240' fill='none' stroke='#9fd8ff' stroke-width='8' stroke-linecap='round'/></g><g fill='#ffd23f' stroke='#1d2b36' stroke-width='5'><path d='M30 120 L60 135 L40 150 L70 160 L35 175 Z'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "20 marineros, <span class='hl'>3 botes</span>",
+   "narration": "De veinte marineros, solo ocho sobrevivieron.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='6' stroke-linejoin='round' fill='#a0703c'><path d='M20 120 L110 120 L95 145 L35 145 Z'/><path d='M150 170 L250 170 L235 195 L165 195 Z'/><path d='M60 220 L160 220 L145 245 L75 245 Z'/></g><path d='M10 160 Q50 150 90 160 T170 160 T290 160 M10 260 Q50 250 90 260 T170 260 T290 260' fill='none' stroke='#9fd8ff' stroke-width='7' stroke-linecap='round'/>",
+   "propPos": "right",
+   "badge": "8 de 20"
+  },
+  {
+   "text": "Inspiró <span class='hl'>Moby Dick</span>",
+   "narration": "Esa tragedia inspiró en parte la novela Moby Dick.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='8' stroke-linejoin='round'><path d='M150 80 Q100 60 40 70 L40 230 Q100 220 150 240 Z' fill='#fff7e0'/><path d='M150 80 Q200 60 260 70 L260 230 Q200 220 150 240 Z' fill='#f2e6c4'/></g><g stroke='#9aa7b8' stroke-width='6' stroke-linecap='round'><path d='M65 110 H125 M65 140 H125 M65 170 H125 M175 110 H235 M175 140 H235 M175 170 H235'/></g>",
+   "propPos": "right",
+   "sub": "Herman Melville, 1851"
+  },
+  {
+   "text": "Su cabeza: <span class='hl'>un ariete</span>",
+   "narration": "Y en dos mil dieciséis, simulaciones mostraron que su frente parece hecha para embestir:",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><path d='M30 110 Q40 60 120 60 L250 70 Q285 90 280 150 Q275 210 230 225 L60 220 Q25 190 30 110 Z' fill='#5d6f8a'/><path d='M60 95 Q140 80 230 95 L230 190 Q140 205 60 190 Z' fill='#f6c87a' opacity='.9'/></g><g stroke='#c98a2c' stroke-width='5'><path d='M90 100 V190 M120 95 V195 M150 93 V197 M180 94 V196 M210 96 V192'/></g>",
+   "propPos": "right",
+   "sub": "PeerJ, 2016"
+  },
+  {
+   "text": "Tabiques que <span class='hl'>protegen el cráneo</span>",
+   "narration": "unos tabiques de tejido absorben el golpe y protegen su cráneo.",
+   "anim": "shake",
+   "sub": "se cree que lo usan en peleas"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
