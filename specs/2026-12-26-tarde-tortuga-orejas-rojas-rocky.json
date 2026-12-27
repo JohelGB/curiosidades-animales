@@ -1,0 +1,72 @@
+{
+ "slug": "2026-12-26-tarde-tortuga-orejas-rojas-rocky",
+ "style": "classic",
+ "animal": "tortuga de orejas rojas",
+ "habitat": "jungle",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que las tortugas de Rocky volvieron al cine 42 años después? En Rocky (1976) Cuff y Link eran tortugas de orejas rojas reales, prestadas por una tienda de mascotas, y en 2018 Stallone las mostró en el set de Creed II. Esta especie puede vivir más de 40 años. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #tortuga #tortugas #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Tortuga real vs Rocky: ¿volvieron 42 años después? 🎬",
+ "animalSvg": "<g class='flap' data-cx='200' data-cy='420'><ellipse cx='185' cy='445' rx='34' ry='48' fill='#6f8f3a' transform='rotate(25 185 445)'/><path d='M168 470 L172 488 M184 476 L186 494 M200 472 L204 488' stroke='#3e5220' stroke-width='5' stroke-linecap='round'/></g><g class='flap' data-cx='380' data-cy='420'><ellipse cx='395' cy='445' rx='34' ry='48' fill='#6f8f3a' transform='rotate(-25 395 445)'/><path d='M390 476 L388 494 M406 470 L408 488 M374 472 L372 488' stroke='#3e5220' stroke-width='5' stroke-linecap='round'/></g><g class='tail' data-cx='95' data-cy='395'><path d='M100 380 Q55 390 48 418 Q80 412 105 405 Z' fill='#6f8f3a'/><path d='M95 390 L60 410' stroke='#e8d44d' stroke-width='4'/></g><path d='M80 400 Q90 210 280 190 Q440 195 470 390 Q300 420 80 400 Z' fill='#4f7a2b' stroke='#2f4a18' stroke-width='9' stroke-linejoin='round'/><path d='M140 360 Q170 260 230 235 M280 205 Q290 300 280 400 M330 225 Q390 270 410 380 M110 330 Q280 300 455 330' stroke='#e8d44d' stroke-width='7' fill='none' stroke-linecap='round' opacity='.85'/><path d='M130 370 Q180 330 240 350 M320 350 Q380 320 430 360' stroke='#9fc24a' stroke-width='6' fill='none' stroke-linecap='round' opacity='.7'/><path d='M70 398 Q275 445 480 392 L476 412 Q275 470 74 418 Z' fill='#d9c44a' stroke='#2f4a18' stroke-width='6'/><path d='M440 360 Q470 300 500 290 L520 330 Q500 380 460 395 Z' fill='#6f8f3a'/><path d='M455 360 Q480 320 505 305 M462 380 Q490 350 515 335' stroke='#e8d44d' stroke-width='5' fill='none' stroke-linecap='round'/><ellipse cx='515' cy='270' rx='68' ry='56' fill='#6f8f3a' stroke='#3e5220' stroke-width='6'/><path d='M470 295 Q500 315 545 305' stroke='#e8d44d' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M455 250 Q470 240 490 245 L488 268 Q470 266 455 272 Z' fill='#d62f2f'/><g class='blink' data-cx='520' data-cy='250'><circle cx='520' cy='250' r='22' fill='#fff8d6'/><circle cx='524' cy='251' r='15' fill='#1a1210'/><circle cx='530' cy='244' r='6' fill='#fff'/><circle cx='519' cy='257' r='2.5' fill='#fff'/></g><path d='M545 290 Q565 296 578 286' stroke='#2f3a14' stroke-width='5' fill='none' stroke-linecap='round'/><ellipse cx='548' cy='300' rx='13' ry='8' fill='#ff8fab' opacity='.7'/><ellipse cx='572' cy='262' rx='4' ry='3' fill='#2f3a14'/><path d='M330 455 Q340 500 360 505 M250 455 Q240 500 222 505' stroke='none'/>",
+ "scenes": [
+  {
+   "text": "¿Dos tortugas de <span class='hl'>Rocky</span> volvieron 42 años después?",
+   "narration": "¿Sabías que las tortugas de Rocky volvieron al cine cuarenta y dos años después?",
+   "anim": "left",
+   "prop": "<rect x='50' y='110' width='200' height='150' rx='12' fill='#2b2b2b' stroke='#111' stroke-width='8'/><g transform='rotate(-14 50 110)'><rect x='50' y='65' width='200' height='42' fill='#fff' stroke='#111' stroke-width='8'/><path d='M80 65 L60 107 M130 65 L110 107 M180 65 L160 107 M230 65 L210 107' stroke='#111' stroke-width='14'/></g><rect x='50' y='112' width='200' height='34' fill='#fff' stroke='#111' stroke-width='6'/><path d='M80 112 L60 146 M130 112 L110 146 M180 112 L160 146 M230 112 L210 146' stroke='#111' stroke-width='12'/><path d='M80 190 L220 190 M80 225 L180 225' stroke='#bbb' stroke-width='10' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En la película: <span class='hl'>Cuff y Link</span>",
+   "sub": "Rocky (1976)",
+   "narration": "En Rocky, el boxeador tiene dos tortuguitas: Cuff y Link.",
+   "anim": "walk"
+  },
+  {
+   "text": "Son <span class='hl'>tortugas de orejas rojas</span>",
+   "sub": "Trachemys scripta elegans",
+   "narration": "Son tortugas de orejas rojas, por la mancha detrás del ojo.",
+   "anim": "zoom"
+  },
+  {
+   "text": "Las prestó <span class='hl'>una tienda de mascotas</span>",
+   "sub": "y volvieron a la tienda tras el rodaje",
+   "narration": "Las prestó una tienda de mascotas.",
+   "anim": "left",
+   "prop": "<rect x='40' y='110' width='220' height='170' fill='#ffe3a3' stroke='#9c7440' stroke-width='8'/><path d='M30 110 L60 50 L240 50 L270 110 Z' fill='#ff6b6b' stroke='#a33' stroke-width='8' stroke-linejoin='round'/><path d='M90 50 L80 110 M150 50 L150 110 M210 50 L220 110' stroke='#fff' stroke-width='12'/><rect x='70' y='150' width='160' height='100' rx='10' fill='#9fdcff' stroke='#1f6fa0' stroke-width='7'/><path d='M100 205 Q125 185 150 205 Q125 225 100 205 Z M150 205 L165 192 L165 218 Z' fill='#ff9f1c'/><circle cx='195' cy='190' r='6' fill='#fff'/><circle cx='205' cy='172' r='4' fill='#fff'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "2018: ¡otra vez <span class='hl'>en el set</span>!",
+   "badge": "42 años después",
+   "sub": "en el rodaje de Creed II",
+   "narration": "En dos mil dieciocho, Stallone las mostró en el set de Creed Dos.",
+   "anim": "jump"
+  },
+  {
+   "text": "Pueden vivir <span class='hl'>más de 40 años</span>",
+   "badge": "+40 años",
+   "sub": "récord en libertad: 42 años",
+   "narration": "Esta especie puede vivir más de cuarenta años.",
+   "anim": "bob"
+  },
+  {
+   "text": "En inglés: <span class='hl'>slider</span>, la que se desliza",
+   "sub": "al agua, al menor susto",
+   "narration": "En inglés son slider: se deslizan al agua al menor susto.",
+   "anim": "left",
+   "prop": "<path d='M20 200 Q60 175 100 200 T180 200 T260 200 T300 200 L300 290 L20 290 Z' fill='#4fb3e8' stroke='#1f6fa0' stroke-width='7'/><path d='M60 240 Q90 225 120 240 M170 250 Q200 235 230 250' stroke='#fff' stroke-width='7' fill='none' stroke-linecap='round'/><circle cx='150' cy='150' r='14' fill='#bfe7ff'/><circle cx='120' cy='110' r='10' fill='#bfe7ff'/><circle cx='185' cy='120' r='9' fill='#bfe7ff'/><circle cx='150' cy='70' r='7' fill='#bfe7ff'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Y las dos eran <span class='hl'>hembras</span>!",
+   "sub": "según su dueño, en 2006",
+   "narration": "¿Y lo mejor? Según su dueño, las dos eran hembras. ¿Lo sabías?",
+   "anim": "pop"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
