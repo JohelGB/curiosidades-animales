@@ -1,0 +1,72 @@
+{
+ "slug": "2026-12-27-tarde-ganso-canadiense-fly-away-home",
+ "style": "classic",
+ "animal": "ganso canadiense",
+ "habitat": "sky",
+ "rate": "+15%",
+ "caption": "🎬 ¿Gansos que aprendieron a migrar siguiendo a un avión? Fly Away Home (1996) se basa en Bill Lishman: en 1993 guió con su ultraligero a 18 gansos canadienses de Ontario a Virginia, unos 676 km en 3 días, ¡y en primavera 13 volvieron solos! ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #ganso #aves #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Ganso canadiense real vs Fly Away Home: ¿siguieron a un avión? 🎬",
+ "animalSvg": "<ellipse cx='290' cy='505' rx='170' ry='16' fill='#000' opacity='0.12'/>\n<g stroke='#1a1a1a' stroke-width='9' stroke-linecap='round'><line x1='265' y1='445' x2='260' y2='495'/><line x1='315' y1='445' x2='320' y2='495'/></g>\n<path d='M235 497 L285 497 L262 485 Z M295 497 L345 497 L322 485 Z' fill='#1a1a1a' stroke='#1a1a1a' stroke-width='6' stroke-linejoin='round'/>\n<g class='tail' data-cx='120' data-cy='350'><path d='M125 320 L55 300 L68 345 L60 385 L130 380 Z' fill='#222' stroke='#111' stroke-width='5' stroke-linejoin='round'/></g>\n<ellipse cx='275' cy='365' rx='175' ry='100' fill='#8c6d4f' stroke='#3b2a1a' stroke-width='6'/>\n<ellipse cx='370' cy='375' rx='90' ry='78' fill='#e3d0b0'/>\n<ellipse cx='150' cy='410' rx='38' ry='20' fill='#ffffff' stroke='#ccc' stroke-width='3'/>\n<g class='flap' data-cx='350' data-cy='320'><path d='M140 335 Q250 255 375 315 Q310 405 165 400 Z' fill='#6b4f35' stroke='#3b2a1a' stroke-width='5' stroke-linejoin='round'/>\n<path d='M190 345 Q250 330 330 330 M180 370 Q250 360 320 355' fill='none' stroke='#d9c3a0' stroke-width='5' stroke-linecap='round'/></g>\n<path d='M378 335 Q395 240 440 185' fill='none' stroke='#1d1d1d' stroke-width='52' stroke-linecap='round'/>\n<ellipse cx='455' cy='165' rx='52' ry='40' fill='#1d1d1d'/>\n<path d='M495 152 Q535 158 536 170 Q520 182 494 180 Z' fill='#3a3a3a' stroke='#000' stroke-width='4' stroke-linejoin='round'/>\n<path d='M478 196 Q440 214 416 184 Q412 160 428 146 Q434 176 478 196 Z' fill='#ffffff'/>\n<ellipse cx='445' cy='192' rx='12' ry='7' fill='#ff8fa3' opacity='0.6'/>\n<g class='blink' data-cx='470' data-cy='150'><circle cx='470' cy='150' r='15' fill='#ffffff'/><circle cx='473' cy='151' r='9' fill='#000'/><circle cx='476' cy='147' r='3.5' fill='#fff'/></g>",
+ "scenes": [
+  {
+   "text": "¿Gansos que siguen a un <span class='hl'>avión</span>?",
+   "narration": "¿Gansos que aprendieron a migrar siguiendo un avión?",
+   "anim": "left",
+   "prop": "<path d='M25 115 L150 55 L275 115 Q150 98 25 115 Z' fill='#ffcc33' stroke='#7a5a00' stroke-width='6' stroke-linejoin='round'/>\n<line x1='150' y1='90' x2='150' y2='175' stroke='#555' stroke-width='6'/><line x1='150' y1='100' x2='105' y2='190' stroke='#555' stroke-width='5'/>\n<circle cx='150' cy='160' r='13' fill='#f2c48d' stroke='#333' stroke-width='3'/><path d='M137 156 Q150 138 163 156 Z' fill='#e8453c'/>\n<ellipse cx='150' cy='192' rx='48' ry='22' fill='#e8453c' stroke='#8a1f19' stroke-width='5'/>\n<ellipse cx='205' cy='192' rx='6' ry='32' fill='#666'/>\n<line x1='115' y1='205' x2='108' y2='228' stroke='#333' stroke-width='5'/><line x1='185' y1='205' x2='192' y2='228' stroke='#333' stroke-width='5'/>\n<circle cx='108' cy='232' r='14' fill='#333'/><circle cx='192' cy='232' r='14' fill='#333'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En la película: <span class='hl'>Fly Away Home</span>",
+   "sub": "(1996)",
+   "narration": "En Fly Away Home, una niña guía gansos en ultraligero.",
+   "anim": "left",
+   "prop": "<path d='M25 115 L150 55 L275 115 Q150 98 25 115 Z' fill='#ffcc33' stroke='#7a5a00' stroke-width='6' stroke-linejoin='round'/>\n<line x1='150' y1='90' x2='150' y2='175' stroke='#555' stroke-width='6'/><line x1='150' y1='100' x2='105' y2='190' stroke='#555' stroke-width='5'/>\n<circle cx='150' cy='160' r='13' fill='#f2c48d' stroke='#333' stroke-width='3'/><path d='M137 156 Q150 138 163 156 Z' fill='#e8453c'/>\n<ellipse cx='150' cy='192' rx='48' ry='22' fill='#e8453c' stroke='#8a1f19' stroke-width='5'/>\n<ellipse cx='205' cy='192' rx='6' ry='32' fill='#666'/>\n<line x1='115' y1='205' x2='108' y2='228' stroke='#333' stroke-width='5'/><line x1='185' y1='205' x2='192' y2='228' stroke='#333' stroke-width='5'/>\n<circle cx='108' cy='232' r='14' fill='#333'/><circle cx='192' cy='232' r='14' fill='#333'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¡Pasó <span class='hl'>de verdad</span>!",
+   "sub": "Bill Lishman, Canadá",
+   "narration": "¡Y pasó de verdad, con Bill Lishman, en Canadá!",
+   "anim": "pop"
+  },
+  {
+   "text": "Siguen lo primero que ven: <span class='hl'>impronta</span>",
+   "sub": "la descubrió Konrad Lorenz",
+   "narration": "Los gansitos siguen lo primero que ven moverse: impronta.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='170' rx='70' ry='90' fill='#f3ead6' stroke='#a89270' stroke-width='6'/><path d='M85 170 L110 150 L130 175 L150 148 L170 175 L190 150 L215 170' fill='none' stroke='#a89270' stroke-width='6' stroke-linejoin='round'/><circle cx='150' cy='110' r='30' fill='#f2d64b' stroke='#9c8420' stroke-width='5'/><circle cx='160' cy='104' r='5' fill='#000'/><path d='M176 112 L192 116 L176 120 Z' fill='#e89a2a'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "1988: ¡volando <span class='hl'>en formación</span>!",
+   "sub": "12 gansos tras su ultraligero",
+   "narration": "En mil novecientos ochenta y ocho, doce gansos volaron tras él.",
+   "anim": "fly"
+  },
+  {
+   "text": "1993: de Canadá a <span class='hl'>Virginia</span>",
+   "badge": "18 gansos",
+   "narration": "En el noventa y tres, guió a dieciocho de Ontario a Virginia.",
+   "anim": "walk"
+  },
+  {
+   "text": "Unos <span class='hl'>676 km</span> en 3 días",
+   "badge": "420 millas",
+   "sub": "para pasar el invierno en el sur",
+   "narration": "Unos seiscientos setenta kilómetros en solo tres días.",
+   "anim": "fly"
+  },
+  {
+   "text": "¡<span class='hl'>13</span> volvieron solos!",
+   "badge": "13 de 18",
+   "sub": "sin avión, en primavera",
+   "narration": "Y en primavera, ¡trece volvieron solos! ¿Lo sabías?",
+   "anim": "jump"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
