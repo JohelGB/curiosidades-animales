@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-28-tarde-pardela-sombria-los-pajaros",
+ "style": "classic",
+ "animal": "pardela sombría",
+ "habitat": "sky",
+ "rate": "+15%",
+ "caption": "🎬 Los pájaros de Hitchcock se inspiró en algo real: el 18 de agosto de 1961, miles de pardelas sombrías cayeron de madrugada sobre Capitola, California, chocando contra casas y autos. Hitchcock pidió una copia del periódico, y en 2012 científicos hallaron la causa: un alga tóxica que produce ácido domoico, un veneno que confunde el cerebro. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #pardela #avesmarinas #peliculas #cine #hitchcock #sabiasque #datoscuriosos #fyp",
+ "title": "Pardela real vs Los pájaros: ¿pasó de verdad? 🎬",
+ "animalSvg": "<g class='tail' data-cx='170' data-cy='330'><path d='M175 315 L85 290 L100 330 L80 365 L175 350 Z' fill='#3b332d' stroke='#1d1814' stroke-width='6' stroke-linejoin='round'/></g><path d='M150 335 Q170 250 290 245 Q400 245 430 300 Q440 380 330 405 Q210 420 150 335 Z' fill='#4b423a' stroke='#1d1814' stroke-width='6' stroke-linejoin='round'/><path d='M215 360 Q300 400 400 350 Q380 395 320 402 Q250 408 215 360 Z' fill='#6e645b'/><path d='M260 400 L250 440 M250 440 L232 452 M250 440 L262 455 M320 402 L318 442 M318 442 L300 454 M318 442 L332 456' stroke='#5a6a8a' stroke-width='8' stroke-linecap='round' fill='none'/><g class='flap' data-cx='300' data-cy='285'><path d='M300 285 Q230 170 90 140 Q170 200 200 250 Q240 300 300 300 Z' fill='#3b332d' stroke='#1d1814' stroke-width='6' stroke-linejoin='round'/><path d='M280 288 Q220 210 130 165 Q200 220 225 262 Q250 290 280 292 Z' fill='#b9c0c7' opacity='.9'/></g><circle cx='415' cy='245' r='78' fill='#4b423a' stroke='#1d1814' stroke-width='6'/><path d='M470 250 Q540 245 560 262 Q562 278 548 282 L545 270 Q520 272 472 278 Z' fill='#2b2a2c' stroke='#1d1814' stroke-width='5' stroke-linejoin='round'/><path d='M478 248 Q500 238 515 246 L512 256 Q495 254 480 258 Z' fill='#4a4a4f' stroke='#1d1814' stroke-width='3'/><g class='blink' data-cx='430' data-cy='228'><ellipse cx='430' cy='228' rx='24' ry='25' fill='#fff' stroke='#1d1814' stroke-width='4'/><circle cx='434' cy='231' r='15' fill='#1d1814'/><circle cx='440' cy='223' r='6' fill='#fff'/></g><ellipse cx='420' cy='275' rx='16' ry='9' fill='#ff8fa3' opacity='.55'/>",
+ "scenes": [
+  {
+   "text": "<span class='hl'>Los pájaros</span> de Hitchcock: ¡pasó de verdad!",
+   "narration": "¿Sabías que Los pájaros, de Hitchcock, se inspiró en algo real?",
+   "anim": "pop"
+  },
+  {
+   "text": "Miles de pardelas <span class='hl'>cayeron del cielo</span>",
+   "narration": "En mil novecientos sesenta y uno, miles de pardelas cayeron del cielo en California.",
+   "anim": "shake",
+   "badge": "18 ago 1961",
+   "sub": "Capitola, California"
+  },
+  {
+   "text": "Chocaban contra <span class='hl'>casas y autos</span>",
+   "narration": "Chocaban contra casas y autos.",
+   "anim": "left",
+   "propPos": "right",
+   "prop": "<path d='M40 150 L130 70 L220 150 Z' fill='#e63946' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'/><rect x='60' y='150' width='140' height='110' fill='#ffe8b0' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'/><rect x='80' y='170' width='40' height='35' fill='#9fd3ff' stroke='#1d2b36' stroke-width='6'/><rect x='140' y='195' width='40' height='65' fill='#8a5a2b' stroke='#1d2b36' stroke-width='6'/><path d='M235 60 L270 95 M270 60 L235 95' stroke='#ffd166' stroke-width='9' stroke-linecap='round'/><circle cx='252' cy='78' r='8' fill='#ffd166'/>"
+  },
+  {
+   "text": "Hitchcock pidió <span class='hl'>el periódico</span>",
+   "narration": "Hitchcock pidió una copia del periódico local.",
+   "anim": "left",
+   "propPos": "right",
+   "sub": "Santa Cruz Sentinel",
+   "prop": "<rect x='50' y='50' width='200' height='210' rx='8' fill='#f5f1e6' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'/><rect x='70' y='70' width='160' height='30' fill='#1d2b36'/><rect x='70' y='115' width='70' height='60' fill='#b9c0c7' stroke='#1d2b36' stroke-width='4'/><path d='M155 120 H230 M155 140 H230 M155 160 H230 M70 195 H230 M70 215 H230 M70 235 H200' stroke='#1d2b36' stroke-width='6' stroke-linecap='round'/>"
+  },
+  {
+   "text": "La pista: <span class='hl'>plancton guardado</span>",
+   "narration": "En dos mil doce, revisaron plancton de ese verano.",
+   "anim": "left",
+   "propPos": "right",
+   "badge": "2012",
+   "sub": "Nature Geoscience",
+   "prop": "<rect x='120' y='40' width='60' height='180' rx='26' fill='#cdeffd' stroke='#1d2b36' stroke-width='7'/><rect x='120' y='130' width='60' height='90' rx='0' fill='#7ed6a5' stroke='#1d2b36' stroke-width='7'/><rect x='108' y='30' width='84' height='26' rx='8' fill='#5a6f8f' stroke='#1d2b36' stroke-width='7'/><circle cx='140' cy='165' r='8' fill='#2b9348'/><circle cx='160' cy='190' r='6' fill='#2b9348'/><rect x='80' y='230' width='140' height='30' rx='8' fill='#ffe066' stroke='#1d2b36' stroke-width='7'/>"
+  },
+  {
+   "text": "Un <span class='hl'>alga tóxica</span> las confundió",
+   "narration": "Tenía un alga tóxica, con un veneno que confunde el cerebro.",
+   "anim": "spin",
+   "propPos": "right",
+   "sub": "ácido domoico",
+   "prop": "<g fill='#7ed6a5' stroke='#1d2b36' stroke-width='6'><rect x='40' y='80' width='150' height='26' rx='13' transform='rotate(-20 115 93)'/><rect x='90' y='140' width='160' height='26' rx='13' transform='rotate(15 170 153)'/><rect x='50' y='200' width='150' height='26' rx='13' transform='rotate(-8 125 213)'/></g><text x='250' y='90' font-size='70' font-weight='900' fill='#e63946' font-family='sans-serif' text-anchor='middle'>!</text>"
+  },
+  {
+   "text": "Su viaje: <span class='hl'>65.000 km</span>",
+   "narration": "Y en su migración, una pardela vuela sesenta y cinco mil kilómetros.",
+   "anim": "fly",
+   "badge": "65.000 km",
+   "sub": "en forma de 8 sobre el Pacífico"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span> ahora?",
+   "narration": "¿Qué película revisamos ahora?",
+   "anim": "jump",
+   "sub": "te leo en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
