@@ -1,0 +1,13 @@
+{
+ "slug": "2026-12-27-clip-ganso-canadiense",
+ "style": "real",
+ "rate": "+15%",
+ "animal": "ganso canadiense",
+ "credit": "Videos y fotos: Darren Wyn Rees, Alan D. Wilson, Paul Danese · Wikimedia Commons (CC BY-SA)",
+ "scenes": [
+  {"media": "media/ganso-canadiense/v05.mp4", "text": "Gansos que siguieron un avión", "narration": "Estos gansos aprendieron a migrar siguiendo un avión."},
+  {"media": "media/ganso-canadiense/f01.jpg", "move": "left", "badge": "18 gansos", "narration": "En mil novecientos noventa y tres, Bill Lishman guió a dieciocho con su ultraligero."},
+  {"media": "media/ganso-canadiense/f02.jpg", "move": "in", "badge": "676 km", "narration": "De Canadá a Virginia, en solo tres días."},
+  {"media": "media/ganso-canadiense/f03.jpg", "move": "up", "badge": "13 de 18", "narration": "Y en primavera, trece volvieron solos. Así que…"}
+ ]
+}
