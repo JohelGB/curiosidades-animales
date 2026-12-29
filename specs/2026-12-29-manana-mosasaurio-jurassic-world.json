@@ -1,0 +1,76 @@
+{
+ "slug": "2026-12-29-manana-mosasaurio-jurassic-world",
+ "style": "classic",
+ "animal": "mosasaurio",
+ "habitat": "ocean",
+ "rate": "+15%",
+ "caption": "🎬 ¿El monstruo marino de Jurassic World existió? Sí, pero el mosasaurio real no era un dinosaurio: era un reptil marino pariente de los lagartos, de hace 82 a 66 millones de años. El más grande medía unos 12 metros, tenía dientes en el paladar y una cola con aleta como de tiburón. Sus fósiles de 1764 ayudaron a demostrar que las especies se extinguen. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #mosasaurio #prehistoria #dinosaurios #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Mosasaurio real vs Jurassic World: ¿era un dinosaurio? 🎬",
+ "ytTitle": "Mosasaurio real: no era dinosaurio y tenía dientes en el paladar (Jurassic World) 🎬 #Shorts",
+ "animalSvg": "<g><ellipse cx='310' cy='470' rx='240' ry='14' fill='#000' opacity='.10'/><g class='tail' data-cx='115' data-cy='320'><path d='M118 318 Q90 300 62 250 Q80 300 78 318 Q70 345 30 420 Q95 380 120 330 Z' fill='#3f5f7a' stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'/></g><g class='flap' data-cx='230' data-cy='335'><path d='M235 335 Q215 385 175 400 Q215 405 260 340 Z' fill='#3f5f7a' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/></g><path d='M112 322 Q170 295 240 278 Q320 252 395 258 Q450 262 490 275 Q545 283 578 302 Q555 318 495 330 Q430 348 330 352 Q220 352 160 338 Q128 331 112 322 Z' fill='#5b86a8' stroke='#1d2b36' stroke-width='8' stroke-linejoin='round'/><path d='M170 336 Q240 330 330 330 Q430 326 500 318 Q555 312 570 306 Q545 320 495 331 Q430 348 330 352 Q220 352 170 336 Z' fill='#e6eef4'/><path d='M490 312 L574 303' stroke='#1d2b36' stroke-width='5' stroke-linecap='round'/><g fill='#fff' stroke='#1d2b36' stroke-width='2'><path d='M505 311 l5 7 l4 -8 Z M525 309 l5 7 l4 -8 Z M545 307 l4 6 l4 -7 Z'/></g><g class='flap' data-cx='400' data-cy='338'><path d='M405 338 Q390 390 345 408 Q395 410 430 340 Z' fill='#3f5f7a' stroke='#1d2b36' stroke-width='6' stroke-linejoin='round'/></g><g fill='none' stroke='#86aac6' stroke-width='5' stroke-linecap='round'><path d='M260 290 q15 -6 30 0 M310 282 q15 -6 30 0 M360 278 q15 -6 30 0'/></g><circle cx='478' cy='318' r='11' fill='#ff9aa2' opacity='.75'/><g class='blink' data-cx='462' data-cy='290'><circle cx='462' cy='290' r='18' fill='#fff' stroke='#2b2b2b' stroke-width='4'/><circle cx='466' cy='292' r='10' fill='#2b2b2b'/><circle cx='470' cy='286' r='4' fill='#fff'/></g></g>",
+ "scenes": [
+  {
+   "text": "¿Existió el monstruo de <span class='hl'>Jurassic World</span>?",
+   "narration": "El monstruo marino de Jurassic World existió, pero no era dinosaurio.",
+   "anim": "pop"
+  },
+  {
+   "text": "Salta y devora <span class='hl'>un tiburón</span>",
+   "narration": "En la película salta del agua y devora un tiburón blanco.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><path d='M30 160 Q90 110 180 115 L205 70 L215 118 Q260 125 280 150 Q250 175 200 182 L215 215 L180 185 Q100 190 30 160 Z' fill='#9aa7b4'/><path d='M60 165 Q130 180 200 178 Q250 172 278 152' fill='#eef2f5' stroke='none'/><path d='M30 160 L5 120 L15 160 L5 200 Z' fill='#9aa7b4'/></g><circle cx='240' cy='140' r='6' fill='#1d2b36'/>",
+   "propPos": "right",
+   "sub": "Jurassic World, 2015"
+  },
+  {
+   "text": "Un <span class='hl'>reptil marino</span>, no un dinosaurio",
+   "narration": "El real era un reptil marino, pariente de los lagartos.",
+   "anim": "bob",
+   "sub": "vivió hace 82 a 66 millones de años"
+  },
+  {
+   "text": "Largo como <span class='hl'>un autobús</span>",
+   "narration": "El más grande medía unos doce metros, como un autobús.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><rect x='20' y='100' width='260' height='120' rx='18' fill='#ffd23f'/><g fill='#bfe6ff'><rect x='40' y='120' width='45' height='40' rx='6'/><rect x='100' y='120' width='45' height='40' rx='6'/><rect x='160' y='120' width='45' height='40' rx='6'/><rect x='220' y='120' width='45' height='40' rx='6'/></g><circle cx='75' cy='225' r='22' fill='#3a3a3a'/><circle cx='225' cy='225' r='22' fill='#3a3a3a'/></g>",
+   "propPos": "right",
+   "badge": "≈ 12 m",
+   "sub": "según estimaciones recientes"
+  },
+  {
+   "text": "¡Dientes en <span class='hl'>el paladar</span>!",
+   "narration": "Tenía otra fila de dientes en el paladar, para no soltar a su presa.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><path d='M40 90 Q150 40 260 90 L260 210 Q150 260 40 210 Z' fill='#ff9fb0'/></g><g fill='#fff' stroke='#1d2b36' stroke-width='4' stroke-linejoin='round'><path d='M60 95 l12 25 l12 -28 Z M100 80 l12 25 l12 -28 Z M140 72 l12 25 l12 -28 Z M180 78 l12 25 l12 -28 Z M220 92 l12 25 l12 -28 Z'/><path d='M110 150 l10 22 l10 -24 Z M145 145 l10 22 l10 -24 Z M180 150 l10 22 l10 -24 Z' fill='#fff3c4'/></g>",
+   "propPos": "right"
+  },
+  {
+   "text": "Cola con aleta <span class='hl'>de tiburón</span>",
+   "narration": "Un fósil de Jordania mostró su cola con aleta, como de tiburón.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='8' stroke-linejoin='round'><path d='M20 170 Q110 150 180 160 Q215 110 230 40 Q240 120 235 165 Q255 220 280 270 Q220 230 180 185 Q100 190 20 170 Z' fill='#5b86a8'/></g><path d='M185 162 Q220 200 270 262' fill='none' stroke='#ffd23f' stroke-width='6' stroke-dasharray='10 8'/>",
+   "propPos": "right",
+   "sub": "Nature Communications, 2013"
+  },
+  {
+   "text": "Ayudó a descubrir <span class='hl'>la extinción</span>",
+   "narration": "Y sus fósiles, hallados en mil setecientos sesenta y cuatro, ayudaron a probar que las especies se extinguen.",
+   "anim": "left",
+   "prop": "<g stroke='#1d2b36' stroke-width='7' stroke-linejoin='round'><rect x='15' y='60' width='270' height='190' rx='20' fill='#e8dcc0'/><path d='M50 170 Q80 120 160 125 L260 140 Q240 165 160 170 L240 180 Q200 205 120 200 Q70 200 50 170 Z' fill='#fffaf0'/></g><circle cx='105' cy='150' r='14' fill='#5a4a3a'/><g fill='#fff' stroke='#1d2b36' stroke-width='3'><path d='M150 168 l5 10 l5 -10 Z M180 170 l5 10 l5 -10 Z M210 172 l5 10 l5 -10 Z'/></g>",
+   "propPos": "right",
+   "badge": "1764",
+   "sub": "Maastricht, Países Bajos"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos?",
+   "narration": "¿Qué otra película quieres que revisemos?",
+   "anim": "jump",
+   "sub": "cuéntame en los comentarios"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
