@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-29-tarde-cucaracha-wall-e",
+ "style": "classic",
+ "animal": "cucaracha",
+ "habitat": "desert",
+ "rate": "+15%",
+ "caption": "🎬 En WALL-E (2008) una cucaracha es la única compañera del robot en una Tierra abandonada. La real puede vivir hasta una semana sin cabeza: respira por agujeritos en el cuerpo y al final muere de sed. Y en MythBusters 1 de cada 10 aguantó 10 veces la radiación mortal para una persona. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #cucaracha #insectos #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Cucaracha real vs WALL-E: ¿una semana sin cabeza? 🎬",
+ "ytTitle": "Cucaracha real: vive una semana sin cabeza (WALL-E) 🪳 #Shorts",
+ "animalSvg": "<ellipse cx='300' cy='545' rx='170' ry='20' fill='#000' opacity='0.15'/><path d='M355 300 L427.0 273.0 L475 260' fill='none' stroke='#5a2e12' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M355 345 L436.0 333.0 L490 355' fill='none' stroke='#5a2e12' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M355 390 L427.0 396.0 L475 460' fill='none' stroke='#5a2e12' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M245 300 L173.0 273.0 L125 260' fill='none' stroke='#5a2e12' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M245 345 L164.0 333.0 L110 355' fill='none' stroke='#5a2e12' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M245 390 L173.0 396.0 L125 460' fill='none' stroke='#5a2e12' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><g class='wiggle' data-cx='280' data-cy='180'><path d='M275 175 Q220 90 150 60' fill='none' stroke='#5a2e12' stroke-width='9' stroke-linecap='round'/></g><g class='wiggle' data-cx='320' data-cy='180'><path d='M325 175 Q380 90 450 60' fill='none' stroke='#5a2e12' stroke-width='9' stroke-linecap='round'/></g><g class='flap' data-cx='300' data-cy='270'><path d='M300 265 Q215 280 220 400 Q230 500 300 520 Q370 500 380 400 Q385 280 300 265 Z' fill='#a0522d' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M300 270 L300 515' stroke='#6b3416' stroke-width='6'/></g><path d='M300 205 Q225 210 220 265 Q235 290 300 290 Q365 290 380 265 Q375 210 300 205 Z' fill='#d9a35b' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><path d='M300 222 Q260 228 255 262 Q275 278 300 278 Q325 278 345 262 Q340 228 300 222 Z' fill='#7a3b17'/><ellipse cx='300' cy='190' rx='52' ry='42' fill='#8b4513' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/><g class='blink' data-cx='278' data-cy='185'><circle cx='278' cy='185' r='16' fill='#fff' stroke='#2b2d42' stroke-width='5'/><circle cx='281' cy='187' r='9' fill='#1b1b2f'/><circle cx='284' cy='183' r='3.5' fill='#fff'/></g><g class='blink' data-cx='322' data-cy='185'><circle cx='322' cy='185' r='16' fill='#fff' stroke='#2b2d42' stroke-width='5'/><circle cx='319' cy='187' r='9' fill='#1b1b2f'/><circle cx='322' cy='183' r='3.5' fill='#fff'/></g><ellipse cx='262' cy='208' rx='9' ry='5' fill='#ff8fa3' opacity='0.8'/><ellipse cx='338' cy='208' rx='9' ry='5' fill='#ff8fa3' opacity='0.8'/><path d='M290 214 Q300 222 310 214' fill='none' stroke='#2b2d42' stroke-width='4' stroke-linecap='round'/>",
+ "scenes": [
+  {
+   "text": "¿Una semana <span class='hl'>sin cabeza</span>?",
+   "badge": "1 semana",
+   "narration": "¿Sabías que una cucaracha puede vivir hasta una semana sin cabeza?",
+   "anim": "shake"
+  },
+  {
+   "text": "En <span class='hl'>WALL-E</span> (2008)",
+   "sub": "su única compañera en la Tierra",
+   "narration": "En WALL-E, una cucaracha es la única compañera del robot en la Tierra.",
+   "anim": "left",
+   "prop": "<rect x='40' y='120' width='220' height='150' rx='12' fill='#2b2d42' stroke='#2b2d42' stroke-width='8'/><path d='M40 70 L250 40 L258 95 L48 125 Z' fill='#ffffff' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M85 64 L105 117 M135 57 L155 110 M185 50 L205 103' stroke='#2b2d42' stroke-width='16'/><rect x='70' y='160' width='160' height='12' rx='6' fill='#8d99ae'/><rect x='70' y='200' width='110' height='12' rx='6' fill='#8d99ae'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Respira por <span class='hl'>agujeritos</span>",
+   "sub": "espiráculos en cada segmento",
+   "narration": "La real respira por agujeritos en el cuerpo, no por la cabeza.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='150' rx='80' ry='120' fill='#a0522d' stroke='#2b2d42' stroke-width='8'/><circle cx='95' cy='80' r='9' fill='#1b1b2f'/><circle cx='205' cy='80' r='9' fill='#1b1b2f'/><circle cx='95' cy='125' r='9' fill='#1b1b2f'/><circle cx='205' cy='125' r='9' fill='#1b1b2f'/><circle cx='95' cy='170' r='9' fill='#1b1b2f'/><circle cx='205' cy='170' r='9' fill='#1b1b2f'/><circle cx='95' cy='215' r='9' fill='#1b1b2f'/><circle cx='205' cy='215' r='9' fill='#1b1b2f'/><path d='M20 125 Q50 110 70 125 M230 125 Q250 110 280 125' fill='none' stroke='#90e0ef' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "El cuello <span class='hl'>se sella solo</span>",
+   "sub": "con un coágulo",
+   "narration": "Sin cabeza, el cuello se sella con un coágulo.",
+   "anim": "bob"
+  },
+  {
+   "text": "Muere <span class='hl'>de sed</span>",
+   "sub": "sin boca no puede beber",
+   "narration": "Al final muere de sed, porque sin boca no puede beber agua.",
+   "anim": "left",
+   "prop": "<path d='M150 40 Q230 150 230 195 Q230 260 150 260 Q70 260 70 195 Q70 150 150 40 Z' fill='#4cc9f0' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M40 40 L260 260 M260 40 L40 260' stroke='#e63946' stroke-width='18' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Y la <span class='hl'>radiación</span>?",
+   "narration": "¿Y es verdad que aguantaría una guerra nuclear?",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='125' fill='#ffd60a' stroke='#2b2d42' stroke-width='8'/><path d='M150 150 L97.50000000000003 59.06733260263394 A105 105 0 0 1 202.5 59.067332602633954 Z' fill='#1b1b2f'/><path d='M150 150 L255.0 150.0 A105 105 0 0 1 202.5 240.93266739736606 Z' fill='#1b1b2f'/><path d='M150 150 L97.50000000000003 240.93266739736606 A105 105 0 0 1 45.0 150.0 Z' fill='#1b1b2f'/><circle cx='150' cy='150' r='32' fill='#ffd60a'/><circle cx='150' cy='150' r='20' fill='#1b1b2f'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>10 veces</span> la dosis mortal humana",
+   "badge": "1 de cada 10",
+   "sub": "MythBusters, 2008",
+   "narration": "En MythBusters, con diez veces la dosis mortal humana, una de cada diez sobrevivió.",
+   "anim": "zoom"
+  },
+  {
+   "text": "Pero <span class='hl'>no es inmortal</span>",
+   "sub": "con 100 veces: ninguna",
+   "narration": "Pero con cien veces más, ninguna sobrevivió. ¿Qué película revisamos ahora?",
+   "anim": "sleep"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
