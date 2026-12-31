@@ -1,0 +1,81 @@
+{
+ "slug": "2026-12-30-tarde-husky-sajalin-bajo-cero",
+ "style": "classic",
+ "animal": "husky de Sajalín",
+ "habitat": "arctic",
+ "rate": "+15%",
+ "caption": "🎬 ¿Sabías que Bajo cero (Eight Below) se basa en una historia real? En 1958, el hielo obligó a una expedición japonesa a dejar 15 perros encadenados en la Antártida. Ocho se soltaron y, 11 meses después, dos hermanos husky de Sajalín, Taro y Jiro, seguían vivos. Se cree que cazaban pingüinos y focas. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #husky #perros #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Husky de Sajalín real vs Bajo cero: ¿11 meses solos en la Antártida? 🎬",
+ "ytTitle": "Husky de Sajalín real: 11 meses solos en la Antártida (Bajo cero) 🎬 #Shorts",
+ "animalSvg": "<ellipse cx='300' cy='555' rx='200' ry='18' fill='#000' opacity='0.15'/><g class='tail' data-cx='175' data-cy='300'><path d='M180 300 Q110 260 135 200 Q160 150 215 185 Q190 215 200 250' fill='#4a3b33' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M150 210 Q170 180 200 195' fill='none' stroke='#d9c3a5' stroke-width='10' stroke-linecap='round'/></g><path d='M205 380 L200 535 L236 535 L245 380 Z' fill='#3d302a' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/><path d='M360 380 L358 535 L392 535 L398 380 Z' fill='#3d302a' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/><path d='M165 300 Q160 250 220 245 L360 240 Q440 240 445 310 Q448 385 395 400 L215 402 Q160 395 165 300 Z' fill='#4a3b33' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M215 395 Q240 410 260 395 Q285 412 305 395 Q330 412 350 395 Q370 410 392 395' fill='none' stroke='#2b2d42' stroke-width='6' stroke-linecap='round'/><path d='M400 280 Q450 320 430 385 Q395 360 392 310 Z' fill='#d9c3a5'/><path d='M178 330 L182 535 L216 535 L222 340 Z' fill='#4a3b33' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M392 340 L390 535 L424 535 L430 340 Z' fill='#4a3b33' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><ellipse cx='199' cy='538' rx='26' ry='12' fill='#d9c3a5' stroke='#2b2d42' stroke-width='6'/><ellipse cx='407' cy='538' rx='26' ry='12' fill='#d9c3a5' stroke='#2b2d42' stroke-width='6'/><path d='M370 300 Q365 215 410 175 L470 190 Q470 260 445 320 Z' fill='#4a3b33' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><g class='wiggle' data-cx='430' data-cy='120'><path d='M408 128 L418 58 L458 112 Z' fill='#4a3b33' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/><path d='M418 115 L422 80 L442 108 Z' fill='#ff8fab'/><path d='M462 112 L492 50 L510 120 Z' fill='#4a3b33' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/><path d='M478 108 L492 76 L500 112 Z' fill='#ff8fab'/></g><ellipse cx='460' cy='160' rx='62' ry='54' fill='#4a3b33' stroke='#2b2d42' stroke-width='8'/><path d='M470 160 L535 168 Q556 176 552 196 Q540 214 500 214 Q470 210 462 195 Z' fill='#d9c3a5' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/><path d='M500 204 Q522 212 546 200' fill='none' stroke='#2b2d42' stroke-width='5' stroke-linecap='round'/><ellipse cx='546' cy='176' rx='13' ry='10' fill='#2b2d42'/><circle cx='542' cy='172' r='4' fill='#fff'/><ellipse cx='470' cy='196' rx='13' ry='7' fill='#ff8fab' opacity='0.6'/><g class='blink' data-cx='478' data-cy='145'><circle cx='478' cy='145' r='15' fill='#fff' stroke='#2b2d42' stroke-width='4'/><circle cx='482' cy='146' r='9' fill='#3a2a1a'/><circle cx='485' cy='142' r='4' fill='#fff'/></g>",
+ "scenes": [
+  {
+   "text": "2 perros, <span class='hl'>solos en la Antártida</span>",
+   "badge": "11 meses",
+   "narration": "¿Sabías que dos perros sobrevivieron casi un año solos en la Antártida?",
+   "anim": "shake"
+  },
+  {
+   "text": "La historia real de <span class='hl'>Bajo cero</span>",
+   "sub": "Eight Below (Disney, 2006)",
+   "narration": "Esa historia real inspiró Bajo cero, de Disney.",
+   "anim": "bob"
+  },
+  {
+   "text": "1958: <span class='hl'>el hielo atrapó al barco</span>",
+   "sub": "expedición japonesa, base Showa",
+   "narration": "En mil novecientos cincuenta y ocho, el hielo atrapó al barco japonés del relevo.",
+   "anim": "left",
+   "prop": "<path d='M40 170 H260 L230 220 H70 Z' fill='#e63946' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='110' y='110' width='80' height='60' fill='#fff' stroke='#2b2d42' stroke-width='7'/><rect x='140' y='70' width='20' height='40' fill='#ffb703' stroke='#2b2d42' stroke-width='6'/><path d='M20 230 L80 200 L130 235 L180 195 L230 235 L280 205 L290 260 H10 Z' fill='#caf0f8' stroke='#2b2d42' stroke-width='7' stroke-linejoin='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Rescataron a las personas…",
+   "badge": "15 perros",
+   "sub": "se quedaron encadenados",
+   "narration": "Rescataron a las personas, y quince perros quedaron encadenados.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='160' rx='80' ry='45' fill='#ffb703' stroke='#2b2d42' stroke-width='8'/><path d='M225 155 H285' stroke='#2b2d42' stroke-width='12' stroke-linecap='round'/><path d='M40 90 H260' stroke='#2b2d42' stroke-width='10' stroke-linecap='round'/><path d='M150 90 V115' stroke='#2b2d42' stroke-width='10'/><ellipse cx='120' cy='150' rx='30' ry='22' fill='#caf0f8' stroke='#2b2d42' stroke-width='6'/><path d='M100 215 H200' stroke='#2b2d42' stroke-width='9' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "<span class='hl'>Ocho</span> rompieron la cadena",
+   "narration": "Ocho lograron soltarse.",
+   "anim": "left",
+   "prop": "<ellipse cx='60' cy='150' rx='28' ry='18' fill='none' stroke='#8d99ae' stroke-width='11'/><ellipse cx='105' cy='160' rx='28' ry='18' fill='none' stroke='#8d99ae' stroke-width='11'/><ellipse cx='150' cy='150' rx='28' ry='18' fill='none' stroke='#8d99ae' stroke-width='11'/><ellipse cx='195' cy='160' rx='28' ry='18' fill='none' stroke='#8d99ae' stroke-width='11'/><ellipse cx='240' cy='150' rx='28' ry='18' fill='none' stroke='#8d99ae' stroke-width='11'/><path d='M190 70 L250 130 M250 70 L190 130' stroke='#e63946' stroke-width='14' stroke-linecap='round'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "1959: <span class='hl'>¡Taro y Jiro vivos!</span>",
+   "sub": "dos hermanos husky de Sajalín",
+   "narration": "Once meses después, encontraron vivos a dos hermanos: Taro y Jiro.",
+   "anim": "jump"
+  },
+  {
+   "text": "¿Cómo? <span class='hl'>Se cree que cazaban</span>",
+   "sub": "pingüinos y focas",
+   "narration": "Se cree que cazaban pingüinos y focas.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='170' rx='65' ry='95' fill='#2b2d42'/><ellipse cx='150' cy='185' rx='42' ry='70' fill='#fff'/><circle cx='132' cy='115' r='8' fill='#fff'/><circle cx='168' cy='115' r='8' fill='#fff'/><circle cx='133' cy='116' r='4' fill='#2b2d42'/><circle cx='169' cy='116' r='4' fill='#2b2d42'/><path d='M140 130 L160 130 L150 148 Z' fill='#ffb703' stroke='#2b2d42' stroke-width='4' stroke-linejoin='round'/><ellipse cx='125' cy='265' rx='22' ry='9' fill='#ffb703'/><ellipse cx='175' cy='265' rx='22' ry='9' fill='#ffb703'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Jiro está en un <span class='hl'>museo de Tokio</span>",
+   "sub": "donde también está Hachiko",
+   "narration": "Hoy Jiro está disecado en un museo de Tokio, igual que Hachiko.",
+   "anim": "left",
+   "prop": "<path d='M40 110 L150 40 L260 110 Z' fill='#e9ecef' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><rect x='50' y='110' width='200' height='20' fill='#e9ecef' stroke='#2b2d42' stroke-width='7'/><rect x='70' y='135' width='25' height='105' fill='#fff' stroke='#2b2d42' stroke-width='6'/><rect x='115' y='135' width='25' height='105' fill='#fff' stroke='#2b2d42' stroke-width='6'/><rect x='160' y='135' width='25' height='105' fill='#fff' stroke='#2b2d42' stroke-width='6'/><rect x='205' y='135' width='25' height='105' fill='#fff' stroke='#2b2d42' stroke-width='6'/><rect x='40' y='240' width='220' height='25' fill='#e9ecef' stroke='#2b2d42' stroke-width='7'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "¿Qué otra <span class='hl'>película</span> revisamos? 👇",
+   "narration": "¿Qué otra película revisamos?",
+   "anim": "pop"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
