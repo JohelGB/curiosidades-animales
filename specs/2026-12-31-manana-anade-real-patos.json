@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-31-manana-anade-real-patos",
+ "style": "classic",
+ "animal": "ánade real",
+ "habitat": "farm",
+ "rate": "+15%",
+ "caption": "🎬 En ¡Patos! (Migration, 2023) una familia de ánades reales vuela a Jamaica. En la vida real, estos patos duermen con medio cerebro: los que quedan en las orillas de una fila dejan abierto el ojo de afuera para vigilar depredadores. ¿Qué otra película quieres que revisemos? 👇 #curiosidades #animales #pato #aves #peliculas #cine #sabiasque #datoscuriosos #fyp",
+ "title": "Pato real vs ¡Patos!: ¿duerme con un ojo abierto? 🎬",
+ "ytTitle": "Pato real: duerme con medio cerebro y un ojo abierto (¡Patos! / Migration) 🎬 #Shorts",
+ "animalSvg": "<ellipse cx='290' cy='505' rx='170' ry='16' fill='#000' opacity='0.12'/>\n<g stroke='#f28c28' stroke-width='10' stroke-linecap='round'><line x1='265' y1='440' x2='260' y2='492'/><line x1='315' y1='440' x2='320' y2='492'/></g>\n<path d='M232 497 L288 497 L262 482 Z M292 497 L348 497 L322 482 Z' fill='#f28c28' stroke='#c96a10' stroke-width='6' stroke-linejoin='round'/>\n<g class='tail' data-cx='120' data-cy='350'><path d='M130 325 L70 335 L75 360 L135 378 Z' fill='#f4f4f4' stroke='#9a9a9a' stroke-width='5' stroke-linejoin='round'/><path d='M120 330 Q95 300 112 285 Q126 280 124 296' fill='none' stroke='#111' stroke-width='9' stroke-linecap='round'/><path d='M110 345 Q80 320 92 305' fill='none' stroke='#111' stroke-width='8' stroke-linecap='round'/></g>\n<ellipse cx='270' cy='370' rx='165' ry='92' fill='#c9c9c4' stroke='#5a5a55' stroke-width='6'/>\n<path d='M150 330 Q130 370 160 420 L130 405 Q110 365 140 330 Z' fill='#222'/>\n<ellipse cx='375' cy='365' rx='80' ry='78' fill='#7a3b22' stroke='#4a2414' stroke-width='5'/>\n<g class='flap' data-cx='340' data-cy='320'><path d='M140 335 Q250 260 370 315 Q305 400 165 395 Z' fill='#8f8a80' stroke='#4b4740' stroke-width='5' stroke-linejoin='round'/>\n<path d='M200 352 L290 350 L285 372 L205 375 Z' fill='#3b5bdb' stroke='#ffffff' stroke-width='5' stroke-linejoin='round'/></g>\n<path d='M390 300 Q405 250 430 215' fill='none' stroke='#1f6b3a' stroke-width='60' stroke-linecap='round'/>\n<path d='M372 300 Q395 315 425 300' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round'/>\n<ellipse cx='445' cy='180' rx='60' ry='50' fill='#1f6b3a' stroke='#0f3d20' stroke-width='5'/>\n<ellipse cx='430' cy='160' rx='22' ry='12' fill='#3fa864' opacity='0.7'/>\n<path d='M495 172 Q545 170 556 185 Q548 200 496 198 Z' fill='#f2d43b' stroke='#a88f12' stroke-width='5' stroke-linejoin='round'/>\n<ellipse cx='550' cy='184' rx='5' ry='4' fill='#333'/>\n<ellipse cx='455' cy='205' rx='12' ry='7' fill='#ff8fa3' opacity='0.55'/>\n<g class='blink' data-cx='468' data-cy='168'><circle cx='468' cy='168' r='15' fill='#ffffff'/><circle cx='471' cy='169' r='9' fill='#2a1a10'/><circle cx='474' cy='165' r='3.5' fill='#fff'/></g>",
+ "scenes": [
+  {
+   "text": "Duerme con <span class='hl'>un ojo abierto</span> 👁️",
+   "narration": "¿Sabías que este pato duerme con un ojo abierto?",
+   "anim": "left",
+   "prop": "<circle cx='150' cy='150' r='110' fill='#fff' stroke='#2b2d42' stroke-width='10'/><circle cx='150' cy='150' r='55' fill='#5a3a1a'/><circle cx='150' cy='150' r='28' fill='#111'/><circle cx='168' cy='132' r='12' fill='#fff'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "En <span class='hl'>¡Patos!</span> (Migration)…",
+   "narration": "En Patos, una familia de ánades reales vuela hasta Jamaica.",
+   "anim": "fly",
+   "sub": "Illumination, 2023"
+  },
+  {
+   "text": "¿Patos reales <span class='hl'>en Jamaica</span>? 🤔",
+   "narration": "Pero los de Jamaica quizá los llevaron personas.",
+   "anim": "bob",
+   "sub": "Audubon"
+  },
+  {
+   "text": "El papá <span class='hl'>se va antes</span> 🥚",
+   "narration": "Y el papá real suele irse antes.",
+   "anim": "left",
+   "prop": "<ellipse cx='150' cy='170' rx='70' ry='90' fill='#dfe8d0' stroke='#2b2d42' stroke-width='8'/><ellipse cx='125' cy='130' rx='14' ry='22' fill='#fff' opacity='.7'/>",
+   "propPos": "right",
+   "sub": "USGS vía Audubon"
+  },
+  {
+   "text": "Duerme con <span class='hl'>medio cerebro</span> 🧠",
+   "narration": "Su superpoder: duerme con medio cerebro, y la otra mitad vigila.",
+   "anim": "left",
+   "prop": "<path d='M150 60 Q90 55 70 100 Q35 120 50 165 Q45 215 100 230 Q130 250 150 235 Z' fill='#9aa5c7' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><path d='M150 60 Q210 55 230 100 Q265 120 250 165 Q255 215 200 230 Q170 250 150 235 Z' fill='#ffb3c1' stroke='#2b2d42' stroke-width='8' stroke-linejoin='round'/><text x='95' y='160' font-size='44' fill='#2b2d42' font-family='sans-serif'>z</text><circle cx='200' cy='150' r='16' fill='#fff' stroke='#2b2d42' stroke-width='5'/><circle cx='203' cy='150' r='7' fill='#111'/>",
+   "propPos": "right"
+  },
+  {
+   "text": "Patos <span class='hl'>en fila</span> 🦆🦆🦆",
+   "narration": "Científicos pusieron patos en fila.",
+   "anim": "left",
+   "prop": "<g transform='translate(45 150)'><ellipse cx='0' cy='20' rx='30' ry='20' fill='#c9c9c4' stroke='#2b2d42' stroke-width='5'/><circle cx='18' cy='-8' r='16' fill='#1f6b3a' stroke='#2b2d42' stroke-width='4'/><path d='M30 -10 L46 -6 L30 0 Z' fill='#f2d43b'/></g><g transform='translate(110 150)'><ellipse cx='0' cy='20' rx='30' ry='20' fill='#c9c9c4' stroke='#2b2d42' stroke-width='5'/><circle cx='18' cy='-8' r='16' fill='#1f6b3a' stroke='#2b2d42' stroke-width='4'/><path d='M30 -10 L46 -6 L30 0 Z' fill='#f2d43b'/></g><g transform='translate(175 150)'><ellipse cx='0' cy='20' rx='30' ry='20' fill='#c9c9c4' stroke='#2b2d42' stroke-width='5'/><circle cx='18' cy='-8' r='16' fill='#1f6b3a' stroke='#2b2d42' stroke-width='4'/><path d='M30 -10 L46 -6 L30 0 Z' fill='#f2d43b'/></g><g transform='translate(240 150)'><ellipse cx='0' cy='20' rx='30' ry='20' fill='#c9c9c4' stroke='#2b2d42' stroke-width='5'/><circle cx='18' cy='-8' r='16' fill='#1f6b3a' stroke='#2b2d42' stroke-width='4'/><path d='M30 -10 L46 -6 L30 0 Z' fill='#f2d43b'/></g><circle cx='52' cy='137' r='4' fill='#111'/><path d='M228 137 h14' stroke='#111' stroke-width='4'/><path d='M50 210 L20 250 M250 210 L280 250' stroke='#e8453c' stroke-width='8' stroke-linecap='round'/>",
+   "propPos": "right",
+   "sub": "Rattenborg y col., Nature 1999"
+  },
+  {
+   "text": "Los de las orillas: <span class='hl'>¡guardias!</span>",
+   "narration": "Los de las orillas dormían con un ojo abierto mucho más.",
+   "anim": "zoom",
+   "badge": "+150 %",
+   "sub": "que los del centro"
+  },
+  {
+   "text": "El ojo mira <span class='hl'>hacia afuera</span>",
+   "narration": "Y ese ojo miraba afuera, buscando depredadores.",
+   "anim": "shake",
+   "badge": "86 % del tiempo",
+   "sub": "el ojo de afuera, abierto"
+  },
+  {
+   "text": "¿Qué película <span class='hl'>revisamos</span>? 👇",
+   "narration": "¿Qué película revisamos?",
+   "anim": "hover",
+   "sub": "cuéntame en los comentarios 👇"
+  },
+  {
+   "text": "Síguenos para más <span class='hl'>curiosidades animales</span>",
+   "narration": "Síguenos para más curiosidades animales.",
+   "cta": true
+  }
+ ]
+}
