@@ -13,9 +13,16 @@ Se publica en TikTok con Buffer usando el enlace `raw.githubusercontent.com` del
 ## Procedimiento de una publicación (tarea programada)
 1. `cd` al clon del repo y `git pull --rebase origin main`.
 2. `bash engine/setup.sh` (instala edge-tts y confía en el proxy). Debe imprimir `setup ok`.
-3. **Desde el 27 nov 2026 el tema es "ANIMALES FAMOSOS DEL CINE"** (ver esa sección; manda sobre las reglas de elección de abajo). Lee `publicados.md`.
-   **Con el tema de cine: un animal protagonista por video (el dúo es opcional) y la especie puede repetirse si la curiosidad
-   es distinta; las reglas de este paso sobre dúo obligatorio y "nunca repetir animal" ya NO aplican.** (Reglas anteriores:) Desde el 5 nov 2026 **cada video lleva DOS animales** (ver "Formato dúo"). Elige **dos animales que no
+3. **Desde el 31 dic 2026 (pedido de Johel: "que sean de animales normales") se TERMINÓ el tema de cine**: los videos vuelven a ser
+   curiosidades de animales reales, sin películas ni series (no menciones películas, personajes ni animales actores). Lee `publicados.md`.
+   **Formato actual: un animal protagonista por video (el dúo es opcional, solo si la historia compara dos animales).
+   Prefiere animales que todavía no aparezcan en `publicados.md`; si repites especie, que la curiosidad sea totalmente distinta.**
+   Varía el hábitat y el tipo de animal respecto a los últimos 3, y aplica la regla de prehistóricos de abajo.
+   **Guion con un solo animal**: gancho con cifra o comparación → presenta el rasgo → el porqué (adaptación) → dato extra →
+   remate sorprendente → pregunta al público ("¿Lo sabías? 👇") → CTA. Caption: "<emoji> <gancho> <dato en 1–2 frases>. ¿<pregunta>? 👇
+   #curiosidades #animales #<animal> #<grupo> #sabiasque #datoscuriosos #fyp". Título TikTok: "¿<pregunta con el nombre del animal>? <emoji>".
+   Título YouTube: "<Animal>: <dato sorprendente> <emoji> #Shorts" (máx. 100 caracteres). En la columna tema de `publicados.md` va la curiosidad.
+   (Reglas anteriores:) Desde el 5 nov 2026 **cada video lleva DOS animales** (ver "Formato dúo"). Elige **dos animales que no
    aparezcan ahí** (nunca repetir animal). Varía el hábitat y el tipo
    de animal respecto a los últimos 3 (mamífero, ave, insecto, pez, reptil, anfibio, marino, prehistórico…).
    **Animales prehistóricos**: también valen (dinosaurios, mamut, megalodón, tigre dientes de sable, pterosaurios,
@@ -31,7 +38,7 @@ Se publica en TikTok con Buffer usando el enlace `raw.githubusercontent.com` del
    "Formato del spec (estilo clásico)") con el guion de "Formato historia". El formato dúo es opcional (úsalo si la historia
    compara dos animales). **NO uses el estilo canción.**
 6. `python3 engine/build.py specs/<slug>.json --frames` y **mira** `work/<slug>/sheet.jpg` con Read.
-   Revisa: el animal se reconoce como la especie real y se ve bonito, **no se parece al personaje de la película**, nada tapa el
+   Revisa: el animal se reconoce como la especie real y se ve bonito, nada tapa el
    texto, ningún texto se sale. Corrige y repite.
 7. `python3 engine/build.py specs/<slug>.json` → `videos/<slug>.mp4` (30–45 s; si pasa de 45 s, acorta narraciones y repite).
 8. Agrega una línea a `publicados.md`, luego `git add specs videos publicados.md && git commit && git push origin main`.
@@ -55,7 +62,7 @@ Pasos (después de publicar el video de la tarde en TikTok):
    `<carpeta>|<nombre científico>|4|5|<búsqueda en inglés para videos>` (ej. `pez-payaso|Amphiprion ocellaris|4|5|clownfish anemone`),
    commit + push (dispara la acción "Descargar fotos y videos reales"). Espera con
    `gh api repos/JohelGB/curiosidades-animales/actions/runs?per_page=1` hasta `completed` (máx. ~12 min), `git pull` y mira
-   `media/<carpeta>/hoja.jpg` con Read. Usa solo tomas donde se vea bien la especie real (nada del personaje de la película).
+   `media/<carpeta>/hoja.jpg` con Read. Usa solo tomas donde se vea bien la especie real .
 3. Spec `specs/clips/<AAAA-MM-DD>-clip-<animal>.json` para `engine/build_real.py` (modelo: `specs/clips/2026-12-02-clip-pez-payaso.json`):
    `"style":"real"`, `"rate":"+15%"`, `"credit"` con los autores de `creditos.json` + "Wikimedia Commons (CC BY-SA)".
    4–6 escenas, **12–20 s**, empieza con un clip `.mp4` (movimiento en el primer segundo); gancho en la 1.ª frase y `text` ≤ 5 palabras
@@ -88,7 +95,7 @@ Cada video debe enganchar en 1–2 segundos y dejar algo aprendido. Al elegir te
 - **Duración**: apunta a 25–35 s (mejor retención); escenas ágiles, sin relleno.
 - Siempre exacto y verificado: nada de exageraciones que no sean ciertas.
 
-## 🎬 ANIMALES FAMOSOS DEL CINE (desde el 2026-11-27; tema actual de TODOS los videos)
+## 🎬 ANIMALES FAMOSOS DEL CINE (TERMINADO: fue del 2026-11-27 al 2026-12-31; NO aplica, Johel pidió volver a animales normales)
 Cada video cuenta una **curiosidad real y verificada** de un animal famoso por una película, serie o el cine en general.
 Dos tipos de tema (alterna):
 - **La especie real detrás de la película**: lo que la película no te contó o contó mal. Ej.: en la vida real, cuando muere
