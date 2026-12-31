@@ -67,3 +67,4 @@ tortuga-orejas-rojas|Trachemys scripta elegans|4|5|red-eared slider turtle
 ganso-canadiense|Canada goose|4|5|Canada geese
 pardela-sombria|Ardenna grisea|4|5|sooty shearwater
 cucaracha|Periplaneta americana|4|5|cockroach
+husky-sajalin|Sakhalin husky|4|5|sled dogs snow
