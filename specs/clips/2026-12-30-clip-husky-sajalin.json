@@ -1,0 +1,37 @@
+{
+ "slug": "2026-12-30-clip-husky-sajalin",
+ "style": "real",
+ "rate": "+15%",
+ "animal": "husky de Sajalín",
+ "credit": "Videos y fotos: Manfred Werner (Tsui), 武藏 · Wikimedia Commons (CC BY-SA)",
+ "scenes": [
+  {
+   "media": "media/husky-sajalin/v02.mp4",
+   "start": 0,
+   "text": "11 meses solos",
+   "narration": "Dos perros sobrevivieron once meses solos en la Antártida."
+  },
+  {
+   "media": "media/husky-sajalin/f02.jpg",
+   "move": "in",
+   "narration": "Eran huskies de Sajalín, perros de trineo."
+  },
+  {
+   "media": "media/husky-sajalin/v03.mp4",
+   "start": 0,
+   "badge": "15 perros",
+   "narration": "En mil novecientos cincuenta y ocho, el hielo obligó a dejar quince perros encadenados."
+  },
+  {
+   "media": "media/husky-sajalin/f01.jpg",
+   "move": "left",
+   "badge": "Jiro",
+   "narration": "Este es Jiro, uno de los dos que seguían vivos un año después."
+  },
+  {
+   "media": "media/husky-sajalin/v03.mp4",
+   "start": 0,
+   "narration": "Se cree que cazaban pingüinos y focas. Así que…"
+  }
+ ]
+}
