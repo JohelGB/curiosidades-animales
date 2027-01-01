@@ -66,19 +66,45 @@ def pluck(f,t0,dd=0.6,vol=0.25):
     i0=int(t0*sr);m=int(dd*sr);tt=np.arange(m)/sr
     s=(np.sin(2*np.pi*f*tt)+0.35*np.sin(4*np.pi*f*tt)+0.12*np.sin(6*np.pi*f*tt))*np.exp(-tt*6)*vol
     e=min(n,i0+m);out[i0:e]+=s[:e-i0]
+if spec.get('mood')=='suspenso':
+    def pad(fs,t0,dd,vol):
+        i0=int(t0*sr);m=min(int(dd*sr),n-i0)
+        if m<=0:return
+        tt=np.arange(m)/sr;env=np.minimum(1,tt/0.8)*np.minimum(1,(dd-tt)/0.8)
+        sig=sum(np.sin(2*np.pi*f*tt)+0.3*np.sin(2*np.pi*f*2.003*tt) for f in fs)*env*vol*(0.8+0.2*np.sin(2*np.pi*0.5*tt))
+        out[i0:i0+m]+=sig
+    prog=[[110.0,130.81,164.81],[87.31,110.0,130.81],[73.42,87.31,110.0],[82.41,103.83,123.47]]
+    tt0=0.0;k=0
+    while tt0<D:
+        pad(prog[k%4],tt0,4.4,0.07);pad([prog[k%4][0]/2],tt0,4.4,0.09);tt0+=4.0;k+=1
+    hb=0.0
+    while hb<D-1:
+        for dt,v in ((0,0.5),(0.22,0.35)):
+            i0=int((hb+dt)*sr);m=int(0.18*sr);tt=np.arange(m)/sr;seg=np.sin(2*np.pi*(55+40*np.exp(-tt*30))*tt)*np.exp(-tt*22)*v
+            out[i0:i0+m]+=seg[:len(out[i0:i0+m])]
+        hb+=1.4
+    notes=[659.25,523.25,493.88,440.0,523.25,659.25,587.33,493.88];k=0;tt0=1.0
+    while tt0<D-1:
+        pluck(notes[k%8],tt0,1.8,0.05);k+=1;tt0+=2.0
+    for sc in spec['scenes']:
+        i0=int(sc['s']*sr);m=int(0.5*sr);tt=np.arange(m)/sr
+        seg=np.random.RandomState(1).randn(m)*np.exp(-((tt-0.2)/0.12)**2)*0.08;out[i0:i0+m]+=seg[:len(out[i0:i0+m])]
+    fo=int(1.5*sr);out[-fo:]*=np.linspace(1,0,fo);out=out/np.max(np.abs(out))*0.6
+    w=wave.open(os.path.join(wd,'music.wav'),'w');w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((out*32767).astype(np.int16).tobytes());w.close()
 beat=60/104;scale=[261.63,293.66,329.63,392.0,440.0,523.25,587.33]
 chords=[[130.81,196.0],[110.0,164.81],[87.31,130.81],[98.0,146.83]];mel=[0,2,4,2,5,4,2,1,0,2,4,5,6,5,4,2]
 k=0;tt0=0.0
-while tt0<D-1:
+while tt0<D-1 and spec.get('mood')!='suspenso':
     if (k%8)==0:
         for f in chords[(k//8)%4]:pluck(f,tt0,1.6,0.18)
     if k%3!=1:pluck(scale[mel[k%16]]*2,tt0,0.45,0.10)
     k+=1;tt0+=beat/2
-for sc in spec['scenes']:
+for sc in (spec['scenes'] if spec.get('mood')!='suspenso' else []):
     i0=int(sc['s']*sr);m=int(0.12*sr);tt=np.arange(m)/sr;f=600+2400*np.exp(-tt*40)
     seg=np.sin(2*np.pi*np.cumsum(f)/sr)*np.exp(-tt*30)*0.35;out[i0:i0+m]+=seg[:len(out[i0:i0+m])]
-fo=int(1.5*sr);out[-fo:]*=np.linspace(1,0,fo);out=out/np.max(np.abs(out))*0.6
-w=wave.open(os.path.join(wd,'music.wav'),'w');w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((out*32767).astype(np.int16).tobytes());w.close()
+if spec.get('mood')!='suspenso':
+    fo=int(1.5*sr);out[-fo:]*=np.linspace(1,0,fo);out=out/np.max(np.abs(out))*0.6
+    w=wave.open(os.path.join(wd,'music.wav'),'w');w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((out*32767).astype(np.int16).tobytes());w.close()
 # 5) render
 vid=os.path.join(wd,'video_tmp.mp4')
 subprocess.run(['node',os.path.join(ENG,'render.js'),wd,str(D),vid],check=True)
